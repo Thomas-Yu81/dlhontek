@@ -79,6 +79,7 @@ const input =
         status.className = 'text-sm text-stone-500';
         return;
       }
+      status.textContent = '';
       data.delete('_ts');
 
       if (!endpoint) {
