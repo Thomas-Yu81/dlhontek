@@ -1,8 +1,7 @@
 User-agent: *
 Allow: /
 
-# 站内搜索页是纯前端空壳，没有独立内容，避免被索引
-Disallow: /search/
-Disallow: /en/search/
+# 站内搜索页用 <meta name="robots" content="noindex"> 排除索引，并且不进 sitemap；
+# 这里不能 Disallow，否则爬虫读不到 noindex
 
 Sitemap: https://www.dlhontek.com/sitemap-index.xml

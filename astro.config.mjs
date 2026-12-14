@@ -14,6 +14,7 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
+      filter: (page) => !/\/search\/$/.test(page),
       i18n: { defaultLocale: 'zh', locales: { zh: 'zh-CN', en: 'en-US' } },
     }),
   ],

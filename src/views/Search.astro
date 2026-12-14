@@ -10,7 +10,7 @@ const { lang } = Astro.props;
 const t = useT(lang);
 ---
 
-<Base lang={lang} title={t('search.title')}>
+<Base lang={lang} title={t('search.title')} noindex>
   <PageHero title={t('search.title')} crumbs={[{ href: localePath(lang, '/'), label: t('nav.home') }]} />
   <section class="container-x py-band">
     <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
