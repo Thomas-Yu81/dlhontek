@@ -1,4 +1,4 @@
-export const categoryIds = ['concentration', 'water-quality', 'flow', 'level', 'analyzer'] as const;
+export const categoryIds = ['concentration', 'water-quality', 'flow', 'level', 'gas'] as const;
 export type CategoryId = (typeof categoryIds)[number];
 
 export interface Category {
@@ -11,7 +11,7 @@ export interface Category {
 export const categories: Category[] = [
   {
     id: 'concentration',
-    name: { zh: '浓度测量仪表', en: 'Concentration Meters' },
+    name: { zh: '专用浓度', en: 'Concentration Meters' },
     desc: {
       zh: '超声波矿浆浓度计、超声波污泥浓度计',
       en: 'Ultrasonic slurry and sludge concentration meters',
@@ -20,39 +20,39 @@ export const categories: Category[] = [
   },
   {
     id: 'water-quality',
-    name: { zh: '水质分析仪表', en: 'Water Quality Analyzers' },
+    name: { zh: '水质分析', en: 'Water Quality Analyzers' },
     desc: {
-      zh: 'pH/ORP、溶解氧、余氯、浊度/MLSS、泥水界面在线及便携式分析仪',
-      en: 'Online and portable pH/ORP, DO, residual chlorine, turbidity/MLSS and sludge blanket analyzers',
+      zh: 'pH/ORP、荧光法溶解氧、悬浮物、浊度、电导率、泥水界面、余氯在线分析仪',
+      en: 'Online pH/ORP, optical DO, suspended solids, turbidity, conductivity, sludge blanket and residual chlorine analyzers',
     },
     placeholder: '/images/placeholders/water-quality.svg',
   },
   {
     id: 'flow',
-    name: { zh: '流量测量仪表', en: 'Flow Meters' },
+    name: { zh: '流量检测', en: 'Flow Meters' },
     desc: {
-      zh: '超声波、电磁、涡街、涡轮流量计，明渠流量计及超声波热量计',
-      en: 'Ultrasonic, electromagnetic, vortex and turbine flowmeters, open channel flowmeters and heat meters',
+      zh: '超声波（固定/便携/手持）、电磁、涡轮、涡街流量计及超声波明渠流量计',
+      en: 'Ultrasonic (fixed, portable, handheld), electromagnetic, turbine and vortex flowmeters, and open channel flowmeters',
     },
     placeholder: '/images/placeholders/flow.svg',
   },
   {
     id: 'level',
-    name: { zh: '液位测量仪表', en: 'Level Meters' },
+    name: { zh: '液位检测', en: 'Level Meters' },
     desc: {
-      zh: '超声波液（物）位计、液位差计、高频雷达水位计',
-      en: 'Ultrasonic level and level difference meters, high-frequency radar level meters',
+      zh: '一体式/分体式超声波液位计、液位差计、导波雷达及 80G 雷达液位计',
+      en: 'Integrated and split ultrasonic level meters, level difference meters, guided wave radar and 80 GHz radar level meters',
     },
     placeholder: '/images/placeholders/level.svg',
   },
   {
-    id: 'analyzer',
-    name: { zh: '分析仪表', en: 'Analyzers' },
+    id: 'gas',
+    name: { zh: '气体检测', en: 'Gas Detection' },
     desc: {
-      zh: '在线及便携式过程分析仪表，适用于工业监测与实验室',
-      en: 'Online and portable process analyzers for industrial monitoring and laboratory use',
+      zh: '气体涡轮流量计、硫化氢检测仪、甲烷报警仪、四合一在线及便携式气体探测器',
+      en: 'Gas turbine flowmeters, H2S detectors, methane alarms, 4-in-1 online and portable gas detectors',
     },
-    placeholder: '/images/placeholders/analyzer.svg',
+    placeholder: '/images/placeholders/gas.svg',
   },
 ];
 

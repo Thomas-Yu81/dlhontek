@@ -15,6 +15,7 @@ const aboutCopy = await getEntry('about', 'about');
 if (!aboutCopy) throw new Error('缺少 src/content/pages/about.yaml');
 const stats = aboutCopy.data.stats.map((s) => [s.value[lang], s.label[lang]] as const);
 const paragraphs = aboutCopy.data.paragraphs[lang];
+const culture = aboutCopy.data.culture.map((c) => ({ title: c.title[lang], items: c.items[lang] }));
 ---
 
 <Base lang={lang} title={t('nav.about')}>
@@ -38,4 +39,23 @@ const paragraphs = aboutCopy.data.paragraphs[lang];
       }
     </dl>
   </section>
+  {
+    culture.length > 0 && (
+      <section class="container-x py-block">
+        <h2 class="section-title">{t('about.culture')}</h2>
+        <div class="mt-8 grid gap-5 md:grid-cols-3">
+          {culture.map((c) => (
+            <div class="card border-t-2 border-t-brand-600 p-6">
+              <h3 class="font-medium text-stone-900">{c.title}</h3>
+              <ul class="mt-3 space-y-2 text-sm leading-relaxed text-stone-600">
+                {c.items.map((i) => (
+                  <li>{i}</li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+    )
+  }
 </Base>

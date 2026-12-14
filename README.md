@@ -45,7 +45,7 @@ scripts/*.test.mjs          回归测试（npm test）
 
 新增产品：在 `src/content/products/` 下新建 `<slug>.yaml`（可复制已有文件），文件名即 URL：
 `/products/<slug>/`。`category` 只用于分类页归类和筛选，不进入 URL——产品改分类时地址不变，不会产生死链。
-文件名**不能与分类名相同**（`concentration`、`water-quality`、`flow`、`level`、`analyzer`），否则会和分类页 `/products/<分类>/` 抢同一个网址，构建时会直接报错。
+文件名**不能与分类名相同**（`concentration`、`water-quality`、`flow`、`level`、`gas`），否则会和分类页 `/products/<分类>/` 抢同一个网址，构建时会直接报错。
 `featured`（常用产品）字段保留，但首页目前不展示「常用产品」区块。
 
 ### 分类

@@ -1,0 +1,75 @@
+model: "HT-MLSS"
+category: water-quality
+featured: false
+order: 30
+name:
+  zh: "悬浮物浓度计"
+  en: "Suspended Solids Concentration Meter"
+summary:
+  zh: "HT-MLSS悬浮物浓度计采用创新的多光束相互补偿技术，明显地提高测量精度，减少了维护工作量，提高了工作可靠性，特别适用于污水处理领域恶劣的工况。"
+  en: "The HT-MLSS suspended solids concentration meter adopts innovative multi-beam mutual compensation technology, significantly improving measurement accuracy, reducing maintenance workload, and enhancing operational reliability. It is particularly suitable for harsh working conditions in the wastewater treatment field."
+features:
+  zh:
+    - "创新的多光束相互补偿技术，消除光窗粘污造成的测量误差"
+    - "测量方式自动转换适应大量程范围"
+    - "大屏幕液晶显示，可显示趋势线"
+    - "中文菜单，操作简便"
+    - "4-20mA隔离电流输出"
+  en:
+    - "Innovative multi-beam mutual compensation technology eliminates measurement errors caused by contamination on the optical window"
+    - "Measurement mode automatically switches to adapt to a wide range"
+    - "Large-screen LCD display with trend line"
+    - "Chinese menu for easy operation"
+    - "4-20mA isolated current output"
+applications:
+  zh:
+    - "自来水厂及污水处理厂：二沉池、浓缩池、污泥脱水，污水排放监测等"
+  en:
+    - "Waterworks and wastewater treatment plants: secondary sedimentation tanks, thickening tanks, sludge dewatering, wastewater discharge monitoring, etc."
+specs:
+  - label: { zh: "产品型号", en: "Product Model" }
+    value: { zh: "HT-MLSS", en: "HT-MLSS" }
+  - label: { zh: "测量范围", en: "Measuring Range" }
+    value: { zh: "0～5000mg/l，0～20g/l，0～50g/l", en: "0～5000mg/l, 0～20g/l, 0～50g/l" }
+  - label: { zh: "测量单位", en: "Measuring Unit" }
+    value: { zh: "mg/l，g/l", en: "mg/l, g/l" }
+  - label: { zh: "精确度", en: "Accuracy" }
+    value: { zh: "+1%FS", en: "+1%FS" }
+  - label: { zh: "分辨率", en: "Resolution" }
+    value: { zh: "1mg/l或0.001g/l", en: "1mg/l or 0.001g/l" }
+  - label: { zh: "重复性", en: "Repeatability" }
+    value: { zh: "±1.0%", en: "±1.0%" }
+  - label: { zh: "功率", en: "Power" }
+    value: { zh: "≤15 W", en: "≤15 W" }
+  - label: { zh: "信号输出", en: "Output Signal" }
+    value: { zh: "4-20mA、RS485", en: "4-20mA, RS485" }
+  - label: { zh: "供电电源", en: "Power Supply" }
+    value: { zh: "AC220V±10%", en: "AC220V±10%" }
+  - label: { zh: "开关输出", en: "Switch Output" }
+    value: { zh: "2个继电器、容量220V/ 2 A", en: "2 relays, capacity 220V/2 A" }
+  - label: { zh: "显示方式", en: "Display" }
+    value: { zh: "LCD液晶显示日期时间，测量值，历史趋势线", en: "LCD display of date and time, measured value, historical trend line" }
+  - label: { zh: "传感器·介质温度", en: "Sensor · Medium Temperature" }
+    value: { zh: "0℃～60℃", en: "0℃～60℃" }
+  - label: { zh: "传感器·材质", en: "Sensor · Material" }
+    value: { zh: "304不锈钢线缆：屏蔽双绞线", en: "304 stainless steel; cable: shielded twisted pair" }
+  - label: { zh: "传感器·防护等级", en: "Sensor · Protection Class" }
+    value: { zh: "IP68", en: "IP68" }
+  - label: { zh: "传感器·压力", en: "Sensor · Pressure" }
+    value: { zh: "≤4 bar", en: "≤4 bar" }
+  - label: { zh: "传感器·信号线缆", en: "Sensor · Signal Cable" }
+    value: { zh: "10m（标配）可延长", en: "10m (standard), extendable" }
+  - label: { zh: "传感器·过程连接", en: "Sensor · Process Connection" }
+    value: { zh: "G1管螺纹", en: "G1 pipe thread" }
+  - label: { zh: "传感器·安装方式", en: "Sensor · Installation Method" }
+    value: { zh: "浸没式、管段式和插入式", en: "Submersible, pipe-section, and insertion types" }
+tags: ["4-20mA", "RS485", "IP68"]
+images:
+  - "/images/products/ht-mlss/ht-mlss-1.jpg"
+body:
+  zh: |-
+    <h2>浸没式安装方式</h2>
+    <p>浸没式传感器的最小浸没深度为30cm，或者浸没至取样时通常所达到的深度，并避免强光直射。</p>
+  en: |-
+    <h2>Submersible Installation</h2>
+    <p>The minimum immersion depth of the submersible sensor is 30cm, or immerse to the depth typically reached during sampling, and avoid direct strong light.</p>

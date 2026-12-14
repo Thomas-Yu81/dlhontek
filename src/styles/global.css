@@ -98,8 +98,12 @@
   .prose-product :where(ul) {
     @apply list-disc pl-6;
   }
+  /* Word 里的插图原尺寸差别很大，统一限高并排显示 */
   .prose-product :where(img) {
-    @apply my-4 max-w-full;
+    @apply my-4 mr-4 inline-block max-h-64 w-auto max-w-full align-top;
+  }
+  .prose-product :where(td img) {
+    @apply my-1 max-h-28;
   }
   .prose-product :where(table) {
     @apply w-full border-collapse text-sm;

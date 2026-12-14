@@ -51,7 +51,7 @@ content:
         label: 型号
         type: string
         required: true
-        description: 新建时型号会作为文件名和网址 /products/<文件名>/；不能与分类名（concentration、water-quality、flow、level、analyzer）相同。
+        description: 新建时型号会作为文件名和网址 /products/<文件名>/；不能与分类名（concentration、water-quality、flow、level、gas）相同。
       - name: category
         label: 分类
         type: select
@@ -59,11 +59,11 @@ content:
         options:
           # 与 src/data/categories.ts 保持一致（npm test 会校验）
           values: &categoryValues
-            - { name: concentration, label: 浓度测量仪表 }
-            - { name: water-quality, label: 水质分析仪表 }
-            - { name: flow, label: 流量测量仪表 }
-            - { name: level, label: 液位测量仪表 }
-            - { name: analyzer, label: 分析仪表 }
+            - { name: concentration, label: 专用浓度 }
+            - { name: water-quality, label: 水质分析 }
+            - { name: flow, label: 流量检测 }
+            - { name: level, label: 液位检测 }
+            - { name: gas, label: 气体检测 }
       - name: featured
         label: 常用产品（首页展示）
         type: boolean
@@ -152,6 +152,21 @@ content:
         fields:
           - { name: value, label: 数字, component: zhEn }
           - { name: label, label: 说明, component: zhEn }
+      - name: culture
+        label: 企业文化
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.title.zh}"
+        fields:
+          - { name: title, label: 标题, component: zhEn }
+          - name: items
+            label: 条目
+            type: object
+            fields:
+              - { name: zh, label: 中文, type: string, list: true }
+              - { name: en, label: English, type: string, list: true }
 
   - name: solutions
     label: 解决方案文案
@@ -202,3 +217,32 @@ content:
         fields:
           - { name: title, label: 标题, component: zhEn }
           - { name: desc, label: 说明, component: zhEnText }
+      - name: commitments
+        label: 服务承诺（数字 + 说明）
+        type: object
+        list: true
+        fields:
+          - { name: value, label: 数字, component: zhEn }
+          - { name: label, label: 说明, component: zhEn }
+      - name: flow
+        label: 售后服务流程图
+        type: object
+        fields:
+          - { name: root, label: 起点, component: zhEn }
+          - name: branches
+            label: 分支
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{fields.title.zh}"
+            fields:
+              - { name: title, label: 分支标题, component: zhEn }
+              - { name: steps, label: 步骤, component: zhEn, list: true }
+              - name: children
+                label: 子分支（有子分支时不填步骤）
+                type: object
+                list: true
+                fields:
+                  - { name: title, label: 子分支标题, component: zhEn }
+                  - { name: steps, label: 步骤, component: zhEn, list: true }

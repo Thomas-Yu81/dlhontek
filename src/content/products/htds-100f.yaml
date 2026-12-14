@@ -1,57 +1,110 @@
 model: "HTDS-100F"
 category: flow
 featured: true
-order: 170
+order: 10
 name:
-  zh: "HTDS-100F固定式超声波流量计"
-  en: "HTDS-100F Fixed Ultrasonic Flowmeter"
+  zh: "固定式超声波流量计"
+  en: "Fixed Ultrasonic Flowmeter"
 summary:
-  zh: "HTDS-100F固定式超声波流量计广泛应用于工业现场中各种液体的在线流量计量，该款产品主机分为标准壁挂型、标准盘装型、壁挂防爆型，传感器分为外缚式、插入式、管段式等，以满足用户不同现场的使用需要。"
-  en: "The HTDS-100F fixed ultrasonic flowmeter is widely used for online flow metering of liquids in industry. Transmitters come in wall-mount, panel-mount and explosion-proof wall-mount versions; sensors in clamp-on, insertion and spool types to suit different sites."
+  zh: "当超声波束在液体中传播时，液体的流动将使传播时间产生微小变化，其传播时间的变化正比于液体的流速。零流量时，两个传感器发射和接收声波所需的时间完全相同（唯一可实际测量零流量的技术），液体流动时，逆流方向的声波传输时间大于顺流方向的声波传输时间。"
+  en: "When an ultrasonic beam propagates through a liquid, the flow of the liquid causes a slight change in the propagation time, and this change is proportional to the flow velocity. At zero flow, the time required for the two sensors to transmit and receive sound waves is exactly the same (the only technology that can actually measure zero flow). When the liquid flows, the sound wave transmission time in the upstream direction is greater than that in the downstream direction."
 features:
   zh:
-    - "自动记忆前512天、前128个月、前10年正/负/净累积"
-    - "自动记忆前30次上、断电时间和流量并可实现流量的自动或手动补加，可通过MODBUS协议读出"
-    - "可编程批量（定量）控制器，故障自诊断功能"
-    - "固定式超声波流量计广泛应用于工业现场中各种液体的在线流量测量，该款产品主机分为标准壁挂型、标准盘装型、壁挂防爆型，传感器分为外缚式、插入式、管段式等，以满足用户不同现场的使用需要"
+    - "高精度测量，精度优于1.0%，线性度优于0.5%，重复性0.2%"
+    - "测量范围宽,可测量流速范围0～32m/s"
+    - "管道内无可动部件，无阻流部件，无压损"
+    - "多种机型，实现多种功能，适用于现场不同的使用要求"
+    - "自动记忆前64日、前32个月、前2年的累积流量和工作状态"
+    - "自动记忆前16次上、断电时间和流量并可实现自动或手动补加"
+    - "高清晰度背光LCD显示，全中文菜单操作，使用方便，操作简单，易学易懂"
+    - "具有RS232、RS485、Modbus、M-BUS等数字通讯信号输出"
+    - "具有自检与自诊断功能"
+    - "有三种传感器可选配，标准外夹式传感器，插入式传感器及管段式传感器"
   en:
-    - "Stores forward/reverse/net totals for the last 512 days, 128 months and 10 years"
-    - "Logs the last 30 power on/off events with flow, supports automatic or manual flow compensation, readable via MODBUS"
-    - "Programmable batch controller and fault self-diagnosis"
-    - "Wall-mount, panel-mount and explosion-proof transmitters with clamp-on, insertion or spool sensors for different sites"
+    - "High-precision measurement, accuracy better than 1.0%, linearity better than 0.5%, repeatability 0.2%"
+    - "Wide measurement range, flow velocity range 0～32m/s"
+    - "No moving parts inside the pipe, no obstruction to flow, no pressure loss"
+    - "Multiple models to achieve various functions, suitable for different on-site requirements"
+    - "Automatically remembers the cumulative flow and working status for the previous 64 days, 32 months, and 2 years"
+    - "Automatically remembers the time and flow of the previous 16 power-on/off events and can automatically or manually compensate"
+    - "High-definition backlit LCD display, full Chinese menu operation, easy to use, simple to operate, easy to learn and understand"
+    - "Equipped with RS232, RS485, Modbus, M-BUS and other digital communication signal outputs"
+    - "Self-check and self-diagnosis functions"
+    - "Three types of sensors available: standard clamp-on, insertion, and spool-piece sensors"
 applications:
-  zh: []
-  en: []
+  zh:
+    - "广泛应用于工业现场中各种液体的在线流量计量，要求液体均匀单一无杂质，能传导声波"
+  en:
+    - "Widely used for online flow measurement of various liquids in industrial sites, requiring the liquid to be uniform, single-phase, free of impurities, and capable of conducting sound waves"
 specs:
-  - label: { zh: "测量精度", en: "Accuracy" }
-    value: { zh: "优于1%，重复性：优于0.2%", en: "Better than 1%; repeatability better than 0.2%" }
-  - label: { zh: "测量周期", en: "Measuring cycle" }
-    value: { zh: "500ms(每秒2次，每个周期采集128组数据)", en: "500 ms (2 per second, 128 samples per cycle)" }
-  - label: { zh: "工作电源", en: "Power supply" }
-    value: { zh: "85～264VAC/隔离24VDC", en: "85-264VAC / isolated 24VDC" }
+  - label: { zh: "产品型号", en: "Product Model" }
+    value: { zh: "HTDS-100F", en: "HTDS-100F" }
+  - label: { zh: "测量精度", en: "Measurement Accuracy" }
+    value: { zh: "优于1%，重复性优于0.2%", en: "Better than 1%, repeatability better than 0.2%" }
+  - label: { zh: "测量周期", en: "Measurement Cycle" }
+    value: { zh: "500ms(每秒2次，每个周期采集128组数据)", en: "500ms (2 times per second, 128 sets of data collected per cycle)" }
+  - label: { zh: "测量范围", en: "Measurement Range" }
+    value: { zh: "0～32m/s", en: "0～32m/s" }
   - label: { zh: "显示", en: "Display" }
-    value: { zh: "2*10汉字背光液晶可显示瞬时流量及正、负、净累积量", en: "2×10-character backlit LCD showing flow rate and forward/reverse/net totals" }
-  - label: { zh: "操作", en: "Keypad" }
-    value: { zh: "4*4轻触键盘", en: "4×4 membrane keypad" }
-  - label: { zh: "信号输入", en: "Signal input" }
-    value: { zh: "3路4-20mA模拟输入，可输入温度、液位、压力", en: "3 × 4-20mA analog inputs for temperature, level or pressure" }
-  - label: { zh: "信号输出", en: "Signal output" }
-    value: { zh: "1路4-20mA或0-20mA输出，1路隔离RS485输出 / 1路隔离OCT，1路继电器输出", en: "1 × 4-20mA or 0-20mA, 1 × isolated RS485 / 1 × isolated OCT, 1 × relay" }
-  - label: { zh: "通讯协议", en: "Protocol" }
-    value: { zh: "MODBUS协议，M-BUS协议，并兼容其他厂家同类产品协议", en: "MODBUS and M-BUS, compatible with protocols of similar products" }
-tags: ["4-20mA", "RS485", "Modbus"]
+    value: { zh: "2*10汉字背光液晶可显示瞬时流量及正、负、净累积量", en: "2*10 Chinese character backlit LCD, can display instantaneous flow and positive, negative, net cumulative flow" }
+  - label: { zh: "工作电源", en: "Power Supply" }
+    value: { zh: "85～264VAC/隔离24VDC", en: "85～264VAC/isolated 24VDC" }
+  - label: { zh: "信号输入", en: "Signal Input" }
+    value: { zh: "3路4-20mA模拟输入，可输入温度、液位、压力", en: "3 channels 4-20mA analog input, can input temperature, liquid level, pressure" }
+  - label: { zh: "信号输出", en: "Signal Output" }
+    value: { zh: "1路4-20mA或0-20mA输出，1路隔离RS485输出；1路隔离OCT，1路继电器输出", en: "1 channel 4-20mA or 0-20mA output, 1 channel isolated RS485 output; 1 channel isolated OCT, 1 channel relay output" }
+  - label: { zh: "通讯协议", en: "Communication Protocol" }
+    value: { zh: "MODBUS协议，M-BUS协议，并兼容其他厂家同类产品协议", en: "MODBUS protocol, M-BUS protocol, and compatible with protocols of similar products from other manufacturers" }
+  - label: { zh: "测量管径", en: "Pipe Diameter" }
+    value: { zh: "DN15-DN6000", en: "DN15-DN6000" }
+  - label: { zh: "可选主机", en: "Optional Main Unit" }
+    value: { zh: "标准壁挂，经济壁挂，盘装式，防爆式", en: "Standard wall-mounted, economical wall-mounted, panel-mounted, explosion-proof" }
+  - label: { zh: "探头类型", en: "Probe Type" }
+    value: { zh: "外贴式，插入式，管段式", en: "Clamp-on, insertion, spool-piece" }
+tags: ["4-20mA", "RS485", "RS232", "Modbus"]
 images:
   - "/images/products/htds-100f/htds-100f-1.jpg"
   - "/images/products/htds-100f/htds-100f-2.jpg"
-datasheet: "/files/htds-ultrasonic-flowmeter-heat-meter-manual.pdf"
+  - "/images/products/htds-100f/htds-100f-3.jpg"
+  - "/images/products/htds-100f/htds-100f-4.jpg"
 body:
   zh: |-
     <h2>可选主机</h2>
-    <table><thead><tr><th>名称</th><th>备注</th></tr></thead><tbody><tr><td>壁挂式主机</td><td>适用于各种现场的标准配置主机</td></tr><tr><td>防爆式主机</td><td>适用于有防爆要求的介质或者现场</td></tr><tr><td>盘装式主机</td><td>适用于有主控柜或者有布局要求的现场</td></tr></tbody></table>
+    <p><img alt="" src="/images/products/htds-100f/doc-2.jpg"> <img alt="" src="/images/products/htds-100f/doc-3.jpg"> <img alt="" src="/images/products/htds-100f/doc-4.jpg"></p>
     <h2>备品备件</h2>
-    <table><thead><tr><th>名称</th><th>备注</th></tr></thead><tbody><tr><td>标准小型传感器S型</td><td>测量范围：DN15-100mm</td></tr><tr><td>标准中型传感器M型</td><td>测量范围：DN50-700mm</td></tr><tr><td>标准大型传感器L型</td><td>测量范围：DN300-6000mm</td></tr><tr><td>标准插入式传感器</td><td>适用于DN80以上管径，适用温度≤160℃ / 插入式安装，可实现在线不停水安装</td></tr><tr><td>标准管段式传感器</td><td>可根据现场实际情况定制</td></tr></tbody></table>
+    <table><tbody><tr><td><p><strong>图片</strong></p>
+    </td><td><p><strong>名称</strong></p>
+    </td><td><p><strong>备注</strong></p>
+    </td></tr><tr><td rowspan="3"><p><img alt="" src="/images/products/htds-100f/doc-5.jpg"><strong><img alt="" src="/images/products/htds-100f/doc-6.jpg"></strong></p>
+    </td><td><p>标准小型传感器S型</p>
+    </td><td><p>测量范围：DN15-100mm</p>
+    </td></tr><tr><td><p>标准中型传感器M型</p>
+    </td><td><p>测量范围：DN50-700mm</p>
+    </td></tr><tr><td><p>标准大型传感器L型</p>
+    </td><td><p> 测量范围：DN300-6000mm</p>
+    </td></tr><tr><td></td><td><p>标准插入式传感器</p>
+    </td><td><p>适用于DN80以上管径，适用温度≤160℃。插入式安装，可实现在线不停水安装</p>
+    </td></tr><tr><td><p><strong><img alt="" src="/images/products/htds-100f/doc-7.jpg"></strong></p>
+    </td><td><p>标准管段式传感器</p>
+    </td><td><p>可根据现场实际情况定制</p>
+    </td></tr></tbody></table>
   en: |-
-    <h2>Transmitter Options</h2>
-    <table><thead><tr><th>Name</th><th>Remarks</th></tr></thead><tbody><tr><td>Wall-mount transmitter</td><td>Standard transmitter for most sites</td></tr><tr><td>Explosion-proof transmitter</td><td>For hazardous media or areas</td></tr><tr><td>Panel-mount transmitter</td><td>For control cabinets or layout constraints</td></tr></tbody></table>
-    <h2>Sensors &amp; Accessories</h2>
-    <table><thead><tr><th>Name</th><th>Remarks</th></tr></thead><tbody><tr><td>Standard small sensor S</td><td>Range: DN15-100</td></tr><tr><td>Standard medium sensor M</td><td>Range: DN50-700</td></tr><tr><td>Standard large sensor L</td><td>Range: DN300-6000</td></tr><tr><td>Standard insertion sensor</td><td>For DN80 and above, ≤ 160℃ / hot-tap installation without stopping flow</td></tr><tr><td>Standard spool sensor</td><td>Custom-made to site requirements</td></tr></tbody></table>
+    <h2>Optional Main Unit</h2>
+    <p><img alt="" src="/images/products/htds-100f/doc-2.jpg"> <img alt="" src="/images/products/htds-100f/doc-3.jpg"> <img alt="" src="/images/products/htds-100f/doc-4.jpg"></p>
+    <h2>Spare Parts</h2>
+    <table><tbody><tr><td><p><strong>Image</strong></p>
+    </td><td><p><strong>Name</strong></p>
+    </td><td><p><strong>Remarks</strong></p>
+    </td></tr><tr><td rowspan="3"><p><img alt="" src="/images/products/htds-100f/doc-5.jpg"><strong><img alt="" src="/images/products/htds-100f/doc-6.jpg"></strong></p>
+    </td><td><p>Standard Small Sensor Type S</p>
+    </td><td><p>Measuring range: DN15-100mm</p>
+    </td></tr><tr><td><p>Standard Medium Sensor Type M</p>
+    </td><td><p>Measuring range: DN50-700mm</p>
+    </td></tr><tr><td><p>Standard Large Sensor Type L</p>
+    </td><td><p>Measuring range: DN300-6000mm</p>
+    </td></tr><tr><td></td><td><p>Standard Insertion Sensor</p>
+    </td><td><p>Suitable for pipe diameters above DN80, applicable temperature ≤160℃. Insertion installation, can achieve online installation without stopping water</p>
+    </td></tr><tr><td><p><strong><img alt="" src="/images/products/htds-100f/doc-7.jpg"></strong></p>
+    </td><td><p>Standard Spool-Piece Sensor</p>
+    </td><td><p>Can be customized according to actual site conditions</p>
+    </td></tr></tbody></table>

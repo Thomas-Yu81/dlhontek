@@ -1,12 +1,15 @@
+# 关于我们页文案（来源：网站2026/关于我们.docx）。stats 首页也在用。
 paragraphs:
   zh:
-    - "大连宏泰仪器有限公司座落于全国自动化仪表生产基地、素有北方明珠之称的海滨城市大连，是集产品研发、生产、销售为一体的现代化企业，专业从事工业自动化仪表的生产和制造。"
-    - "公司主要产品包括：浓度仪表（浊度计、悬浮物浓度计、超声波浓度计）；流量仪表（超声波流量计、超声波明渠流量计、电磁流量计、涡轮流量计）；液（物）位仪表（超声波液位计、超声波液位差计）；以及配套水质分析仪表（PH/ORP 监控仪、溶氧仪、超声波泥水界面仪）。"
-    - "公司拥有高级职称技术人员十余名，长期与高校合作，能按客户要求提供订制产品。产品广泛应用于国防、石油、化工、冶金、电力、制药、食品、供热、环境工程等众多行业。"
+    - "大连宏泰仪器有限公司座落于全国自动化仪表生产基地、素有北方明珠之称的海滨城市大连，是集产品研发、生产、销售为一体的现代化高新技术企业，专业从事工业自动化仪表的生产和制造。"
+    - "公司主要产品分为五大系列：专用浓度仪表（超声波矿浆浓度计、超声波污泥浓度计）；水质分析仪表（PH/ORP 监控仪、荧光法溶氧仪、悬浮物浓度计、浊度计、电导率仪、超声波泥水界面仪、余氯分析仪）；流量仪表（超声波流量计、电磁流量计、涡轮流量计、涡街流量计、超声波明渠流量计）；液（物）位仪表（超声波液位计、超声波液位差计、导波雷达及 80G 雷达液位计）；以及配套气体检测仪表（气体涡轮流量计、H2S 检测仪、甲烷报警仪、在线四合一及便携式气体探测器）。"
+    - "公司拥有高级职称技术人员十余名，长期与高校合作，产品研发实力雄厚，能按客户要求提供订制产品。产品广泛应用于国防、石油、化工、冶金、电力、制药、食品、供热、环境工程等众多行业，得到用户广泛好评。"
+    - "在引领技术创新的同时，公司特别重视企业文化建设，通过创建学习型组织，逐步形成“责任，立身之本；创新，创造价值”的核心价值观。员工是企业最大的财富，客户是企业生存的基础。尊重每一位客户，成就每一个员工，传播社会良知，肩负社会责任，致力科技创新，创造客户价值。"
   en:
-    - "Dalian HOGT Instrument Co., Ltd. is located in Dalian, a coastal city known as the Pearl of the North and a national base for automation instruments. We integrate R&D, manufacturing and sales, specializing in industrial automation instruments."
-    - "Our products include concentration meters (turbidity, suspended solids and ultrasonic concentration meters), flowmeters (ultrasonic, ultrasonic open channel, electromagnetic and turbine), level meters (ultrasonic level and level difference meters), and water quality analyzers (pH/ORP, dissolved oxygen and ultrasonic sludge blanket meters)."
-    - "With more than ten senior engineers and long-term university partnerships, we can build products to customer requirements. Our instruments serve defense, petroleum, chemical, metallurgy, power, pharmaceutical, food, district heating and environmental engineering industries."
+    - "Dalian HOGT Instrument Co., Ltd. is located in Dalian, a coastal city known as the Pearl of the North and a national base for automation instruments. A modern high-tech enterprise integrating R&D, manufacturing and sales, we specialize in industrial automation instruments."
+    - "Our products cover five series: concentration meters (ultrasonic slurry and sludge concentration meters); water quality analyzers (pH/ORP monitors, optical DO meters, suspended solids meters, turbidity meters, conductivity meters, ultrasonic sludge blanket meters and residual chlorine analyzers); flowmeters (ultrasonic, electromagnetic, turbine, vortex and ultrasonic open channel flowmeters); level meters (ultrasonic level and level difference meters, guided wave radar and 80 GHz radar level meters); and gas detection instruments (gas turbine flowmeters, H2S detectors, methane alarms, 4-in-1 online and portable gas detectors)."
+    - "With more than ten senior engineers and long-term university partnerships, we have strong R&D capability and build products to customer requirements. Our instruments serve defense, petroleum, chemical, metallurgy, power, pharmaceutical, food, district heating and environmental engineering industries and are widely praised by users."
+    - "While leading in technical innovation, we place great emphasis on corporate culture. By building a learning organization we have formed our core values: “Responsibility is our foundation; innovation creates value.” Employees are our greatest asset and customers are the basis of our existence. We respect every customer, help every employee succeed, uphold social responsibility, and commit to technological innovation that creates value for customers."
 
 stats:
   - value:
@@ -17,8 +20,8 @@ stats:
       en: "Founded (Dalian Hongtai Instrument Factory)"
 
   - value:
-      zh: "4"
-      en: "4"
+      zh: "5"
+      en: "5"
     label:
       zh: "产品系列"
       en: "Product lines"
@@ -36,3 +39,43 @@ stats:
     label:
       zh: "按需订制产品"
       en: "Built to order"
+
+culture:
+  - title:
+      zh: "企业理念"
+      en: "Philosophy"
+    items:
+      zh:
+        - "责任，立身之本"
+        - "创新，创造价值"
+      en:
+        - "Responsibility is our foundation"
+        - "Innovation creates value"
+
+  - title:
+      zh: "企业精神"
+      en: "Spirit"
+    items:
+      zh:
+        - "严谨——专注细致，追求卓越"
+        - "合作——团结协作，实现共赢"
+        - "责任——专业敬业，成就事业"
+        - "创新——发展科技创新机制"
+      en:
+        - "Rigor — focused, meticulous, striving for excellence"
+        - "Cooperation — working together for mutual success"
+        - "Responsibility — professional dedication that builds careers"
+        - "Innovation — fostering technological innovation"
+
+  - title:
+      zh: "企业目标"
+      en: "Goals"
+    items:
+      zh:
+        - "以专业精湛的技术服务于人与自然的和谐，为善用资源与保护环境服务"
+        - "使宏泰人在同行业得到最高的绩效，最快乐的职业生涯"
+        - "使宏泰成为宏泰人实现梦想的地方"
+      en:
+        - "Serve harmony between people and nature with skilled technology, helping to use resources wisely and protect the environment"
+        - "Give HOGT people the best performance in the industry and the most rewarding careers"
+        - "Make HOGT the place where its people realize their dreams"

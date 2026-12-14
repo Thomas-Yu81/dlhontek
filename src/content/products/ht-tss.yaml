@@ -1,0 +1,68 @@
+model: "HT-TSS"
+category: water-quality
+featured: false
+order: 40
+name:
+  zh: "浊度分析仪"
+  en: "Turbidity Analyzer"
+summary:
+  zh: "HT-TSS浊度计，采用标准的红外散射光检测技术在线测量污水浊度。仪表能够自动补偿电压波动、器件老化、温度变化以及污泥颜色的变化，提供长期可靠的测量结果。"
+  en: "The HT-TSS turbidity meter uses standard infrared scattered light detection technology for online measurement of wastewater turbidity. The instrument automatically compensates for voltage fluctuations, component aging, temperature changes, and sludge color variations, providing long-term reliable measurement results."
+features:
+  zh:
+    - "标准90度散射光测量技术，提供可靠测量结果"
+    - "自动补偿电压波动、器件老化、温度变化以及污泥颜色的变化"
+    - "大屏幕液晶显示，可显示历史趋势线"
+    - "中文菜单和简便的按键操作"
+    - "4-20mA隔离电流输出"
+  en:
+    - "Standard 90-degree scattered light measurement technology for reliable results"
+    - "Automatic compensation for voltage fluctuations, component aging, temperature changes, and sludge color variations"
+    - "Large LCD display with historical trend lines"
+    - "Chinese menu and simple key operation"
+    - "4-20mA isolated current output"
+applications:
+  zh:
+    - "自来水厂及污水处理厂：二沉池、浓缩池、污泥脱水，上清池等"
+  en:
+    - "Water treatment plants and wastewater treatment plants: secondary clarifiers, thickening tanks, sludge dewatering, supernatant tanks, etc."
+specs:
+  - label: { zh: "产品型号", en: "Model" }
+    value: { zh: "HT-TSS", en: "HT-TSS" }
+  - label: { zh: "测量范围", en: "Measuring Range" }
+    value: { zh: "0～20NTU,0～200NTU,0～2000NTU，0～4000NTU", en: "0～20NTU, 0～200NTU, 0～2000NTU, 0～4000NTU" }
+  - label: { zh: "测量单位", en: "Measurement Unit" }
+    value: { zh: "NTU", en: "NTU" }
+  - label: { zh: "精确度", en: "Accuracy" }
+    value: { zh: "+1%FS", en: "+1%FS" }
+  - label: { zh: "分辨率", en: "Resolution" }
+    value: { zh: "0.1NTU", en: "0.1NTU" }
+  - label: { zh: "重复性", en: "Repeatability" }
+    value: { zh: "±1.0%", en: "±1.0%" }
+  - label: { zh: "功率", en: "Power" }
+    value: { zh: "≤15 W", en: "≤15 W" }
+  - label: { zh: "信号输出", en: "Output Signal" }
+    value: { zh: "4-20mA、RS485", en: "4-20mA, RS485" }
+  - label: { zh: "供电电源", en: "Power Supply" }
+    value: { zh: "AC220V±10%", en: "AC220V±10%" }
+  - label: { zh: "开关输出", en: "Switch Output" }
+    value: { zh: "2个继电器、容量220V/ 2 A", en: "2 relays, capacity 220V/2 A" }
+  - label: { zh: "显示方式", en: "Display" }
+    value: { zh: "LCD液晶显示日期时间，测量值，历史趋势线", en: "LCD display of date and time, measured value, historical trend lines" }
+  - label: { zh: "传感器·介质温度", en: "Sensor · Medium Temperature" }
+    value: { zh: "0℃～60℃", en: "0℃～60℃" }
+  - label: { zh: "传感器·材质", en: "Sensor · Material" }
+    value: { zh: "304不锈钢线缆：屏蔽双绞线", en: "304 stainless steel cable: shielded twisted pair" }
+  - label: { zh: "传感器·防护等级", en: "Sensor · Protection Class" }
+    value: { zh: "IP68", en: "IP68" }
+  - label: { zh: "传感器·压力", en: "Sensor · Pressure" }
+    value: { zh: "≤4 bar", en: "≤4 bar" }
+  - label: { zh: "传感器·信号线缆", en: "Sensor · Signal Cable" }
+    value: { zh: "10m（标配）可延长", en: "10m (standard), extendable" }
+  - label: { zh: "传感器·过程连接", en: "Sensor · Process Connection" }
+    value: { zh: "G1管螺纹", en: "G1 pipe thread" }
+  - label: { zh: "传感器·安装方式", en: "Sensor · Installation Method" }
+    value: { zh: "浸没式、管段式和插入式", en: "Submersible, pipe section, and insertion type" }
+tags: ["4-20mA", "RS485", "IP68"]
+images:
+  - "/images/products/ht-tss/ht-tss-1.jpg"

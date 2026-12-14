@@ -1,0 +1,100 @@
+model: "HTQN-CH4"
+category: gas
+featured: false
+order: 30
+name:
+  zh: "甲烷报警仪"
+  en: "Methane Alarm"
+summary:
+  zh: "探测器整体隔爆结构，信号稳定，灵敏度及精度高。探测器通过气体报警控制器及监控管理软件在电脑上可以实现实时浓度显示，也可以通过选配的无线模块将实时的数据和报警状态传到安全控制中心。"
+  en: "The detector features an overall flameproof structure, stable signal, and high sensitivity and accuracy. The detector can achieve real-time concentration display on a computer through a gas alarm controller and monitoring management software, and can also transmit real-time data and alarm status to a safety control center via an optional wireless module."
+features:
+  zh:
+    - "◆超过70多种高性能智能传感器可供选择，如PID光离子、电化学毒气、氧气、催化燃烧和红外传感器等"
+    - "◆采用嵌入式超低功耗微处理器，响应时间短、检测误差小分辨率高"
+    - "◆配置红外遥控器，通过遥控器可进行菜单操作，可实现在危险场合免开盖操作"
+    - "◆智能的温湿度和零点补偿算法，2级以上的目标点全软件自动校准功能，确保测量结果的准确性"
+    - "◆显示界面可在任何环境或灯光条件下显示测量信息"
+    - "◆一流的机械设计，气室采用军工品质的高强度铝型材，耐磨耐腐蚀"
+    - "◆支持4G、LoRa、蓝牙、WIFI等无线信号传输"
+  en:
+    - "◆ Over 70 types of high-performance smart sensors available, such as PID photoionization, electrochemical toxic gas, oxygen, catalytic combustion, and infrared sensors."
+    - "◆ Embedded ultra-low-power microprocessor for short response time, small detection error, and high resolution."
+    - "◆ Equipped with an infrared remote control for menu operations, enabling operation without opening the cover in hazardous areas."
+    - "◆ Intelligent temperature, humidity, and zero-point compensation algorithms, and full-software automatic calibration function for target points of level 2 and above, ensuring measurement accuracy."
+    - "◆ Display interface can show measurement information under any environmental or lighting conditions."
+    - "◆ First-class mechanical design; the gas chamber uses military-grade high-strength aluminum profiles, wear-resistant and corrosion-resistant."
+    - "◆ Supports wireless signal transmission such as 4G, LoRa, Bluetooth, and WIFI."
+applications:
+  zh:
+    - "石油、石化、冶金、环保、燃气、消防、市政、化工、船舶、电力、过程控制、污水处理、应急救援监测等各个行业"
+  en:
+    - "Oil, petrochemical, metallurgy, environmental protection, gas, fire protection, municipal, chemical, marine, power, process control, wastewater treatment, emergency rescue monitoring, and other industries."
+specs:
+  - label: { zh: "产品名称", en: "Product Name" }
+    value: { zh: "工业型可燃气体探测器", en: "Industrial Combustible Gas Detector" }
+  - label: { zh: "产品型号", en: "Product Model" }
+    value: { zh: "HTQN-CH4-XE", en: "HTQN-CH4-XE" }
+  - label: { zh: "检测气体", en: "Detected Gas" }
+    value: { zh: "空气中的甲烷气体", en: "Methane gas in air" }
+  - label: { zh: "检测原理", en: "Detection Principle" }
+    value: { zh: "催化燃烧原理", en: "Catalytic combustion principle" }
+  - label: { zh: "测量范围", en: "Measuring Range" }
+    value: { zh: "3-100%LEL", en: "3-100%LEL" }
+  - label: { zh: "分辨率", en: "Resolution" }
+    value: { zh: "0.1%LEL", en: "0.1%LEL" }
+  - label: { zh: "采样方式", en: "Sampling Method" }
+    value: { zh: "扩散式—在线式连续检测，自由扩散式的检测方式", en: "Diffusion type—online continuous detection, free diffusion detection method" }
+  - label: { zh: "安装方式", en: "Installation Method" }
+    value: { zh: "壁挂式、抱管式、管道（插管）)式；管道式气室外螺纹：M45*1.5mm，可选配管道焊接转接头", en: "Wall-mounted, pipe-clamp, pipe (insertion) type; pipe-type gas chamber external thread: M45*1.5mm, optional pipe welding adapter" }
+  - label: { zh: "示值误差", en: "Indication Error" }
+    value: { zh: "±3% FS（视具体气体类型）", en: "±3% FS (depending on specific gas type)" }
+  - label: { zh: "重复性", en: "Repeatability" }
+    value: { zh: "≤±1%", en: "≤±1%" }
+  - label: { zh: "零点漂移", en: "Zero Drift" }
+    value: { zh: "≤±1%（FS/年）", en: "≤±1% (FS/year)" }
+  - label: { zh: "响应时间", en: "Response Time" }
+    value: { zh: "T90 < 30秒（视具体气体类型）", en: "T90 < 30 seconds (depending on specific gas type)" }
+  - label: { zh: "供电电源", en: "Power Supply" }
+    value: { zh: "24VDC（标准工作电压）、15～28VDC（允许工作电压范围）", en: "24VDC (standard operating voltage), 15～28VDC (allowable operating voltage range)" }
+  - label: { zh: "功耗", en: "Power Consumption" }
+    value: { zh: "< 2.0W（可燃气体，不带声光报警）；< 1.5W（有毒气体，不带声光报警）", en: "< 2.0W (combustible gas, without sound and light alarm); < 1.5W (toxic gas, without sound and light alarm)" }
+  - label: { zh: "压力范围", en: "Pressure Range" }
+    value: { zh: "86kPa～106kPa", en: "86kPa～106kPa" }
+  - label: { zh: "温度范围", en: "Temperature Range" }
+    value: { zh: "-20℃～+55℃（典型值）；-40℃～+70℃（极限值）；（更高温度、湿度检测环境可选购我司的前置预处理气体监测系统）", en: "-20℃～+55℃ (typical); -40℃～+70℃ (limit); (for higher temperature and humidity detection environments, our pre-treatment gas monitoring system is available)" }
+  - label: { zh: "湿度范围", en: "Humidity Range" }
+    value: { zh: "10%～95%RH（无凝露）", en: "10%～95%RH (non-condensing)" }
+  - label: { zh: "主体材质", en: "Main Material" }
+    value: { zh: "ADC12铝合金，316不锈钢可选", en: "ADC12 aluminum alloy, 316 stainless steel optional" }
+  - label: { zh: "输出信号", en: "Output Signal" }
+    value: { zh: "三线制4～20mA电流信号输出，可连各种报警控制器、PLC、DCS等控制系统RS485数字信号输出，连接RS232转接卡可在电脑上查看存储数据继电器高低段报警开关量输出：无源触点，容量24VDC 2A", en: "Three-wire 4～20mA current signal output, can connect to various alarm controllers, PLC, DCS and other control systems; RS485 digital signal output, connect RS232 adapter card to view stored data on computer; relay high/low alarm switch output: passive contact, capacity 24VDC 2A" }
+  - label: { zh: "信号传输", en: "Signal Transmission" }
+    value: { zh: "①三芯（四芯）屏蔽电缆传输：最远可传输1000米至2000米（单芯1平方屏蔽电缆）；②TCP/IP传输：支持TCP/IP协议，通过组网远距离实时传输（选配）；③光纤传输：最远可传输20～40公里，光纤MODEM单模多芯传输（选配）；④LoRa短距离无线传输：传输距离0至2公里，视传输功率及现场环境定（选配）；⑤4G无线传输：无距离限制，内置模块，通过运营商信号传输（选配）", en: "① Three-core (four-core) shielded cable transmission: up to 1000 to 2000 meters (single-core 1 square shielded cable); ② TCP/IP transmission: supports TCP/IP protocol, long-distance real-time transmission via networking (optional); ③ Fiber optic transmission: up to 20～40 kilometers, fiber optic MODEM single-mode multi-core transmission (optional); ④ LoRa short-distance wireless transmission: transmission distance 0 to 2 kilometers, depending on transmission power and site environment (optional); ⑤ 4G wireless transmission: no distance limit, built-in module, transmitted via operator signal (optional)" }
+  - label: { zh: "报警方式", en: "Alarm Method" }
+    value: { zh: "声光报警,可选配声光报警器，报警声音：> 95dB", en: "Sound and light alarm, optional sound and light alarm device, alarm sound: > 95dB" }
+  - label: { zh: "报警设置", en: "Alarm Setting" }
+    value: { zh: "A1低报警值、A2高报警值可自行设置", en: "A1 low alarm value, A2 high alarm value can be set independently" }
+  - label: { zh: "显示屏", en: "Display" }
+    value: { zh: "LED数码管", en: "LED digital tube" }
+  - label: { zh: "按键模式", en: "Key Mode" }
+    value: { zh: "红外遥控器+2键操作", en: "Infrared remote control + 2-key operation" }
+  - label: { zh: "直接读数", en: "Direct Reading" }
+    value: { zh: "测量值", en: "Measured value" }
+  - label: { zh: "校准", en: "Calibration" }
+    value: { zh: "2级以上的目标点校准功能，可设置校准标定值，一键调零", en: "Target point calibration function of level 2 and above, calibration standard value can be set, one-key zero adjustment" }
+  - label: { zh: "连接螺纹", en: "Connection Thread" }
+    value: { zh: "M20X1.5，NPT3/4内螺纹(可选1/2NPT、G3/4、G1/2）", en: "M20X1.5, NPT3/4 internal thread (optional 1/2NPT, G3/4, G1/2)" }
+  - label: { zh: "防爆标志", en: "Explosion-proof Mark" }
+    value: { zh: "Ex db IIC T6 Gb，Ex tb IIIC T80℃ Db", en: "Ex db IIC T6 Gb, Ex tb IIIC T80℃ Db" }
+  - label: { zh: "防护等级", en: "Protection Class" }
+    value: { zh: "IP66", en: "IP66" }
+  - label: { zh: "外型尺寸", en: "Dimensions" }
+    value: { zh: "高170.7mm×宽168.5mm×厚95.5mm", en: "Height 170.7mm × Width 168.5mm × Thickness 95.5mm" }
+  - label: { zh: "重量", en: "Weight" }
+    value: { zh: "约1.2Kg （铝合金壳体）;", en: "Approx. 1.2Kg (aluminum alloy housing);" }
+  - label: { zh: "执行标准", en: "Standards" }
+    value: { zh: "GB 15322.1-2019，GB/T 3836.1-2021，GB/T 3836.2-2021，GB/T 3836.4-2021，GB/T 3836.31-2021，JJF 1368-2012，JJF 1363-2019，JJF 1421-2013，JJF 1364-2012，GB/T 4208-2017", en: "GB 15322.1-2019, GB/T 3836.1-2021, GB/T 3836.2-2021, GB/T 3836.4-2021, GB/T 3836.31-2021, JJF 1368-2012, JJF 1363-2019, JJF 1421-2013, JJF 1364-2012, GB/T 4208-2017" }
+tags: ["4-20mA", "RS485", "RS232", "IP66"]
+images:
+  - "/images/products/htqn-ch4/htqn-ch4-1.jpg"

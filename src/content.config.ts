@@ -44,6 +44,11 @@ const about = defineCollection({
   schema: z.object({
     paragraphs: localizedList,
     stats: z.array(z.object({ value: localized, label: localized })),
+    // 企业文化：理念 / 精神 / 目标，每组一个标题加若干条
+    culture: z
+      .array(z.object({ title: localized, items: localizedList }))
+      .nullish()
+      .transform((v) => v ?? []),
   }),
 });
 
@@ -65,6 +70,26 @@ const support = defineCollection({
   schema: z.object({
     services: z.array(z.object({ title: localized, desc: localized })),
     steps: z.array(z.object({ title: localized, desc: localized })),
+    commitments: z
+      .array(z.object({ value: localized, label: localized }))
+      .nullish()
+      .transform((v) => v ?? []),
+    // 售后服务流程图：客户 → 若干分支，分支下是步骤，或再分子分支
+    flow: z
+      .object({
+        root: localized,
+        branches: z.array(
+          z.object({
+            title: localized,
+            steps: z.array(localized).nullish().transform((v) => v ?? []),
+            children: z
+              .array(z.object({ title: localized, steps: z.array(localized) }))
+              .nullish()
+              .transform((v) => v ?? []),
+          }),
+        ),
+      })
+      .nullish(),
   }),
 });
 

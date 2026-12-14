@@ -1,0 +1,104 @@
+model: "HTQN-H2S"
+category: gas
+featured: false
+order: 20
+name:
+  zh: "H2S检测仪"
+  en: "H2S Detector"
+summary:
+  zh: "探测器整体隔爆结构，信号稳定，灵敏度及精度高。探测器通过气体报警控制器及监控管理软件在电脑上可以实现实时浓度显示，也可以通过选配的无线模块将实时的数据和报警状态传到安全控制中心。"
+  en: "The detector features an integral flameproof structure with stable signals and high sensitivity and accuracy. Through a gas alarm controller and monitoring management software, the detector can display real-time concentration on a computer; optional wireless modules can also transmit real-time data and alarm status to a safety control center."
+features:
+  zh:
+    - "◆超过100多种可以即插即用的高性能智能化传感器可供选择，如挥发性有机化合物VOC、有毒有害电化学传感器和氧气、催化燃烧传感器以及红外传感器"
+    - "◆采用嵌入式32位超低功耗微处理器，响应时间短、检测误差小分辨率高"
+    - "◆配置红外遥控器可进行免开盖菜单操作"
+    - "◆智能的温湿度和零点补偿算法，2级以上的目标点全软件自动校准功能"
+    - "◆独特的LCD带背光设计技术可在任何灯光条件下显示测量信息"
+    - "◆支持ppm和μmol/mol、ppm和mg/m3等浓度单位相同之间的切换"
+    - "◆支持泵吸式的检测方式"
+    - "◆一流的机械设计，气室采用军工品质的高强度铝型材，耐磨耐腐蚀，适用于复杂恶劣的工业环境，合理科学的气室设计，保证实时监测的准确性"
+    - "◆支持4G、LoRa、WiFi等无线信号传输"
+  en:
+    - "◆ More than 100 types of high-performance intelligent plug-and-play sensors are available, such as volatile organic compound (VOC) sensors, toxic and harmful electrochemical sensors, oxygen sensors, catalytic combustion sensors, and infrared sensors"
+    - "◆ Embedded 32-bit ultra-low-power microprocessor provides short response time, small detection error, and high resolution"
+    - "◆ Equipped with an infrared remote control for menu operation without opening the cover"
+    - "◆ Intelligent temperature, humidity, and zero-point compensation algorithms; full-software automatic calibration function for target points of level 2 and above"
+    - "◆ Unique LCD backlight design displays measurement information under any lighting conditions"
+    - "◆ Supports switching between equivalent concentration units such as ppm and μmol/mol, and ppm and mg/m3"
+    - "◆ Supports pump-suction detection mode"
+    - "◆ First-class mechanical design: the gas chamber uses military-grade high-strength aluminum profiles, wear-resistant and corrosion-resistant, suitable for complex and harsh industrial environments; the rational and scientific gas chamber design ensures real-time monitoring accuracy"
+    - "◆ Supports 4G, LoRa, WiFi, and other wireless signal transmission"
+applications:
+  zh:
+    - "石油、石化、冶金、环保、燃气、消防、市政、化工、船舶、电力、过程控制、污水处理、应急救援监测等行业"
+  en:
+    - "Petroleum, petrochemical, metallurgy, environmental protection, gas, fire protection, municipal, chemical, marine, power, process control, wastewater treatment, emergency rescue monitoring, and other industries"
+specs:
+  - label: { zh: "产品名称", en: "Product Name" }
+    value: { zh: "在线式H2S气体探测器", en: "Online H2S Gas Detector" }
+  - label: { zh: "产品型号", en: "Product Model" }
+    value: { zh: "HTQN-H2S-XE", en: "HTQN-H2S-XE" }
+  - label: { zh: "检测气体", en: "Detected Gas" }
+    value: { zh: "空气中硫化氢浓度", en: "Hydrogen sulfide concentration in air" }
+  - label: { zh: "检测原理", en: "Detection Principle" }
+    value: { zh: "电化学原理", en: "Electrochemical principle" }
+  - label: { zh: "测量范围", en: "Measuring Range" }
+    value: { zh: "0～10ppm、0～50ppm、0～100ppm、0～200ppm、0～1000ppm可选", en: "0～10ppm, 0～50ppm, 0～100ppm, 0～200ppm, 0～1000ppm optional" }
+  - label: { zh: "分辨率", en: "Resolution" }
+    value: { zh: "0.01ppm（0～99ppm）；0.1ppm（0～999ppm）；1ppm（1000ppm及以上）", en: "0.01ppm (0～99ppm); 0.1ppm (0～999ppm); 1ppm (1000ppm and above)" }
+  - label: { zh: "采样方式", en: "Sampling Method" }
+    value: { zh: "扩散式—在线式连续检测，自由扩散式的检测方式泵吸式—选配流通式气室转接头和气泵，实现泵吸式检测方式", en: "Diffusion type—online continuous detection, free diffusion detection method; Pump-suction type—optional flow-through gas chamber adapter and air pump to achieve pump-suction detection" }
+  - label: { zh: "安装方式", en: "Installation Method" }
+    value: { zh: "壁挂式、抱管式、管道（插管）)式可选", en: "Wall-mounted, pipe-clamp, or pipe (insertion) type optional" }
+  - label: { zh: "示值误差", en: "Indication Error" }
+    value: { zh: "±3% FS（视具体气体类型）", en: "±3% FS (depending on the specific gas type)" }
+  - label: { zh: "重复性", en: "Repeatability" }
+    value: { zh: "≤±1%", en: "≤±1%" }
+  - label: { zh: "零点漂移", en: "Zero Drift" }
+    value: { zh: "≤±1%（FS/年）", en: "≤±1% (FS/year)" }
+  - label: { zh: "响应时间", en: "Response Time" }
+    value: { zh: "T90 < 30秒（视具体气体类型）", en: "T90 < 30s (depending on the specific gas type)" }
+  - label: { zh: "供电电源", en: "Power Supply" }
+    value: { zh: "24VDC（标准工作电压）、15～28VDC（允许工作电压范围）", en: "24VDC (standard operating voltage), 15～28VDC (allowable operating voltage range)" }
+  - label: { zh: "功耗", en: "Power Consumption" }
+    value: { zh: "< 2.0W（可燃气体，不带声光报警）；< 1.5W（有毒气体，不带声光报警）", en: "< 2.0W (combustible gas, without sound and light alarm); < 1.5W (toxic gas, without sound and light alarm)" }
+  - label: { zh: "压力范围", en: "Pressure Range" }
+    value: { zh: "86kPa～106kPa", en: "86kPa～106kPa" }
+  - label: { zh: "温度范围", en: "Temperature Range" }
+    value: { zh: "-20℃～+55℃（典型值）；-40℃～+70℃（极限值）", en: "-20℃～+55℃ (typical value); -40℃～+70℃ (limit value)" }
+  - label: { zh: "湿度范围", en: "Humidity Range" }
+    value: { zh: "10%～95%RH（无凝露）", en: "10%～95%RH (non-condensing)" }
+  - label: { zh: "主体材质", en: "Main Material" }
+    value: { zh: "ADC12铝合金，316不锈钢可选", en: "ADC12 aluminum alloy, 316 stainless steel optional" }
+  - label: { zh: "输出信号", en: "Output Signal" }
+    value: { zh: "①二线制4～20mA电流信号输出，可连各种报警控制器、PLC、DCS等控制系统；②RS485数字信号输出，连接RS232转接卡可在电脑上查看存储数据；③2组继电器高低段报警开关量输出：无源触点，容量30V 1A、125VAC 0.5A（1组选配）", en: "① Two-wire 4～20mA current signal output, connectable to various alarm controllers, PLC, DCS, and other control systems; ② RS485 digital signal output; connect an RS232 adapter card to view stored data on a computer; ③ 2 sets of relay high/low alarm switching value output: dry contact, capacity 30V 1A, 125VAC 0.5A (1 set optional)" }
+  - label: { zh: "信号传输", en: "Signal Transmission" }
+    value: { zh: "①三芯（四芯）屏蔽电缆传输：最远可传输1000米至2000米（单芯1平方屏蔽电缆）；；②TCP/IP传输：支持TCP/IP协议，通过组网远距离实时传输（选配）；③光纤传输：最远可传输20～40公里，光纤MODEM单模多芯传输（选配）；④LoRa短距离无线传输：传输距离0至2公里，视传输功率及现场环境定（选配）；；⑤4G无线传输：无距离限制，内置模块，通过运营商信号传输（选配）；", en: "① Three-core (four-core) shielded cable transmission: up to 1000 to 2000 meters (single-core 1 mm² shielded cable); ② TCP/IP transmission: supports TCP/IP protocol, long-distance real-time transmission through networking (optional); ③ Fiber optic transmission: up to 20～40 km, fiber optic MODEM single-mode multi-core transmission (optional); ④ LoRa short-range wireless transmission: transmission distance 0 to 2 km, depending on transmission power and site environment (optional); ⑤ 4G wireless transmission: no distance limit, built-in module, transmission via operator signal (optional);" }
+  - label: { zh: "报警方式", en: "Alarm Method" }
+    value: { zh: "可选配声光报警器，报警声音：> 95dB@10cm", en: "Optional sound and light alarm; alarm sound: > 95dB@10cm" }
+  - label: { zh: "报警设置", en: "Alarm Setting" }
+    value: { zh: "A1低报警值、A2高报警值可自行设置", en: "A1 low alarm value and A2 high alarm value can be set independently" }
+  - label: { zh: "显示屏", en: "Display" }
+    value: { zh: "LCD液晶显示屏", en: "LCD liquid crystal display" }
+  - label: { zh: "按键模式", en: "Key Mode" }
+    value: { zh: "红外遥控器+三键操作", en: "Infrared remote control + three-key operation" }
+  - label: { zh: "直接读数", en: "Direct Reading" }
+    value: { zh: "测量值", en: "Measured value" }
+  - label: { zh: "校准", en: "Calibration" }
+    value: { zh: "2级以上的目标点校准功能，可设置校准标定值，一键调零", en: "Target point calibration function for level 2 and above; calibration standard value can be set, one-key zero adjustment" }
+  - label: { zh: "连接螺纹", en: "Connection Thread" }
+    value: { zh: "M20X1.5, NPT3/4内螺纹(可选1/2NPT、G3/4、G1/2）", en: "M20X1.5, NPT3/4 internal thread (1/2NPT, G3/4, G1/2 optional)" }
+  - label: { zh: "防爆标志", en: "Explosion-proof Mark" }
+    value: { zh: "Ex db IIC T6 Gb，Ex tb IIIC T80℃ Db", en: "Ex db IIC T6 Gb, Ex tb IIIC T80℃ Db" }
+  - label: { zh: "防护等级", en: "Protection Class" }
+    value: { zh: "IP66", en: "IP66" }
+  - label: { zh: "外型尺寸", en: "Dimensions" }
+    value: { zh: "高170.7mm×宽168.5mm×厚95.5mm", en: "Height 170.7mm × Width 168.5mm × Thickness 95.5mm" }
+  - label: { zh: "重量", en: "Weight" }
+    value: { zh: "约1.2Kg （铝合金壳体）", en: "Approx. 1.2Kg (aluminum alloy housing)" }
+  - label: { zh: "执行标准", en: "Executive Standards" }
+    value: { zh: "GB/T 3836.1-2021，GB/T 3836.2-2021，GB/T 3836.31-2021，GB 12358-2024，GB/T 4208-2017，JJF 1363-2019，JJF 1421-2013，JJF 1364-2012", en: "GB/T 3836.1-2021, GB/T 3836.2-2021, GB/T 3836.31-2021, GB 12358-2024, GB/T 4208-2017, JJF 1363-2019, JJF 1421-2013, JJF 1364-2012" }
+tags: ["4-20mA", "RS485", "RS232", "IP66"]
+images:
+  - "/images/products/htqn-h2s/htqn-h2s-1.jpg"

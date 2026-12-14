@@ -1,54 +1,80 @@
 model: "HTCN-502"
 category: water-quality
-featured: false
-order: 110
+featured: true
+order: 20
 name:
-  zh: "HTCN-502系列溶解氧"
-  en: "HTCN-502 Dissolved Oxygen Analyzer"
+  zh: "荧光法溶氧仪"
+  en: "Fluorescence Dissolved Oxygen Meter"
 summary:
-  zh: "HTCN-502具有多功能、测量精确、适应性强、干扰性强、操作简单等特点，广泛应用于工业、农业、科研、环保等领域。"
-  en: "The HTCN-502 is multi-functional, accurate, adaptable, interference-resistant and easy to operate, widely used in industry, agriculture, research and environmental protection."
+  zh: "溶解氧传感器采用荧光法测量水中溶解氧，基于荧光猝灭原理，所激发的红光的时间与氧分子的浓度成反比，然后计算出氧浓度。"
+  en: "The dissolved oxygen sensor uses the fluorescence method to measure dissolved oxygen in water. Based on the fluorescence quenching principle, the time of the excited red light is inversely proportional to the concentration of oxygen molecules, and then the oxygen concentration is calculated."
 features:
-  zh: []
-  en: []
+  zh:
+    - "高智能化：采用高精度AD转换和单片机微处理技术，能完成溶氧值测量"
+    - "时间显示：内置时钟芯片，可以显示当前时间"
+    - "英文菜单：仪器可以任意切换中英文菜单模式"
+    - "数据存储：仪器内置的存储芯片，可以保存过去1年的历史数据，并且历史数据可以通过手机APP蓝牙导出（选配功能）"
+    - "声光报警功能：仪器内置了蜂鸣器，高低报警灯，满足要求后能声光同时报警"
+    - "4-20ma电流：电流值任意设置，也可以反向设置，便于控制"
+    - "区间控制功能：仪器具有任意范围内的区间继电器控制功能，可以进行比如区间达标功能等"
+    - "随机数值功能：仪器具有任意范围内随机数值显示功能，满足特定要求下的数值显示功能（具体如何使用，联系厂家）"
+    - "抗干扰能力强：电流输出采用光电耦合隔离技术，抗干扰能力强，具有良好的电磁兼容性"
+    - "彩色液晶屏：采用3.5寸高清IPS彩色液晶显示模块,分辨率480*320；醒目且可视距离远"
+    - "RS485通讯接口：modbus RTU通讯协议可方便联入计算机进行监测和通讯"
+    - "工业控制式看门狗：确保仪表不会死机"
+  en:
+    - "High intelligence: Adopts high-precision AD conversion and single-chip microcomputer technology to complete dissolved oxygen measurement."
+    - "Time display: Built-in clock chip to display the current time."
+    - "English menu: The instrument can freely switch between Chinese and English menu modes."
+    - "Data storage: Built-in memory chip can save historical data for the past year, and historical data can be exported via mobile APP Bluetooth (optional)."
+    - "Sound and light alarm: Built-in buzzer and high/low alarm lights; when conditions are met, sound and light alarms are triggered simultaneously."
+    - "4-20mA current: Current value can be set arbitrarily, including reverse setting, for easy control."
+    - "Interval control: The instrument has interval relay control function within any range, such as interval compliance function."
+    - "Random value function: The instrument has random value display function within any range to meet specific display requirements (contact manufacturer for details)."
+    - "Strong anti-interference: Current output adopts optocoupler isolation technology, with strong anti-interference and good electromagnetic compatibility."
+    - "Color LCD screen: 3.5-inch high-definition IPS color LCD module, resolution 480*320; eye-catching and visible from a distance."
+    - "RS485 communication interface: Modbus RTU protocol for easy connection to computers for monitoring and communication."
+    - "Industrial control watchdog: Ensures the meter will not crash."
 applications:
-  zh: []
-  en: []
+  zh:
+    - "水产养殖、环保监测、工业生产过程中水质监测等领域"
+  en:
+    - "Aquaculture, environmental monitoring, industrial production water quality monitoring and other fields."
 specs:
-  - label: { zh: "测量范围", en: "Measuring range" }
-    value: { zh: "0.00至20mg/L / 0.0至99.9℃", en: "0.00-20 mg/L / 0.0-99.9℃" }
-  - label: { zh: "解析度", en: "Resolution" }
-    value: { zh: "0.01 mg/L / 0.1℃", en: "0.01 mg/L / 0.1℃" }
+  - label: { zh: "产品型号", en: "Product Model" }
+    value: { zh: "HTCN-502", en: "HTCN-502" }
+  - label: { zh: "测量范围", en: "Measuring Range" }
+    value: { zh: "0～20.00mg/L，分辨率0.01mg/L；", en: "0～20.00mg/L, resolution 0.01mg/L;" }
   - label: { zh: "测量精度", en: "Accuracy" }
-    value: { zh: "±2% / ±0.5℃", en: "±2% / ±0.5℃" }
-  - label: { zh: "信号输出", en: "Signal output" }
-    value: { zh: "隔离式4-20mA，负载上限750欧姆", en: "Isolated 4-20mA, max. load 750Ω" }
-  - label: { zh: "显示", en: "Display" }
-    value: { zh: "LCD液晶显示", en: "LCD" }
-  - label: { zh: "温度补偿", en: "Temperature compensation" }
-    value: { zh: "自动温度补偿，采用PT1000欧姆RTD温度元件", en: "Automatic temperature compensation, PT1000 RTD" }
-  - label: { zh: "标定方法", en: "Calibration method" }
-    value: { zh: "1点（空气100%）或2点标定（0点和空气100%）", en: "1-point (100% air) or 2-point (zero and 100% air) calibration" }
+    value: { zh: "±0.3mg/L", en: "±0.3mg/L" }
+  - label: { zh: "温度范围", en: "Temperature Range" }
+    value: { zh: "0～50℃；分度值：0.1℃；选配；", en: "0～50℃; resolution: 0.1℃; optional;" }
+  - label: { zh: "测量精度", en: "Temperature Accuracy" }
+    value: { zh: "±0.3℃；选配；", en: "±0.3℃; optional;" }
+  - label: { zh: "电流输出", en: "Current Output" }
+    value: { zh: "4～20mA；", en: "4～20mA;" }
+  - label: { zh: "示值误差", en: "Indication Error" }
+    value: { zh: "≤±1%FS；", en: "≤±1%FS;" }
   - label: { zh: "继电器", en: "Relay" }
-    value: { zh: "220V，3A", en: "220V, 3A" }
-  - label: { zh: "电源", en: "Power supply" }
-    value: { zh: "220VAC，50Hz；24VDC", en: "220VAC, 50Hz; 24VDC" }
-  - label: { zh: "运行条件", en: "Operating conditions" }
-    value: { zh: "0-60℃；＜85%相对湿度", en: "0-60℃; < 85% RH" }
-  - label: { zh: "防护等级", en: "Protection" }
-    value: { zh: "IP54", en: "IP54" }
-  - label: { zh: "外型尺寸", en: "Dimensions" }
-    value: { zh: "96H×96W×120Dmm 挖孔尺寸 92×92mm", en: "96H × 96W × 120D mm, panel cutout 92 × 92 mm" }
-  - label: { zh: "测量原理", en: "Measuring principle" }
-    value: { zh: "极谱法", en: "Polarographic" }
-tags: ["4-20mA"]
+    value: { zh: "AC220V、3A；", en: "AC220V, 3A;" }
+  - label: { zh: "显示屏", en: "Display" }
+    value: { zh: "高清IPS彩色液晶屏，分辨率480*320；", en: "High-definition IPS color LCD, resolution 480*320;" }
+  - label: { zh: "数据储存", en: "Data Storage" }
+    value: { zh: "一年的数据（每十分钟保存一次）；", en: "One year of data (saved every ten minutes);" }
+  - label: { zh: "通讯接口", en: "Communication Interface" }
+    value: { zh: "modbus RTU协议；选配；", en: "Modbus RTU protocol; optional;" }
+  - label: { zh: "供电电源", en: "Power Supply" }
+    value: { zh: "AC100-240V、50-60Hz；可选配DC24V（订货指明）；", en: "AC100-240V, 50-60Hz; DC24V optional (specify when ordering);" }
+  - label: { zh: "外形尺寸", en: "Dimensions" }
+    value: { zh: "98（长）×98（宽）×110（深）mm；", en: "98 (L) × 98 (W) × 110 (D) mm;" }
+  - label: { zh: "开孔尺寸", en: "Cutout Size" }
+    value: { zh: "91×91 mm；", en: "91×91 mm;" }
+  - label: { zh: "仪器重量", en: "Weight" }
+    value: { zh: "变送器：0.35kg；", en: "Transmitter: 0.35kg;" }
+  - label: { zh: "工作条件", en: "Operating Conditions" }
+    value: { zh: "环境温度：-20～60℃；相对湿度：<85%；", en: "Ambient temperature: -20～60℃; relative humidity: <85%;" }
+  - label: { zh: "电极线长", en: "Electrode Cable Length" }
+    value: { zh: "标配5米；", en: "Standard 5 meters;" }
+tags: ["4-20mA", "RS485", "Modbus"]
 images:
   - "/images/products/htcn-502/htcn-502-1.jpg"
-  - "/images/products/htcn-502/htcn-502-2.jpg"
-body:
-  zh: |-
-    <h2>安装使用</h2>
-    <ul><li>首次使用或更换电极时需要对仪器进行校正，以后每6个月进行一次校正，具体情况根据现场使用情况而定。</li><li>仪器与电极之间必须使用专用屏蔽线且不能剪断，信号线长度不能超过30米，若要延长或剪断信号线必须安装前置信号放大器。</li><li>仪器与电极安装地点应尽量避开变频器、380V电极等干扰源，若有干扰应做好屏蔽工作。</li><li>继电器与380V设备连接时需要使用交流接触器。</li></ul>
-  en: |-
-    <h2>Installation &amp; Use</h2>
-    <ul><li>Calibrate the instrument on first use and after replacing the electrode, then every 6 months depending on site conditions.</li><li>Use the dedicated shielded cable between instrument and electrode and do not cut it. The signal cable must not exceed 30 m; a preamplifier is required to extend or cut it.</li><li>Install away from interference sources such as VFDs and 380V equipment; shield properly if interference exists.</li><li>Use an AC contactor when connecting relays to 380V equipment.</li></ul>
