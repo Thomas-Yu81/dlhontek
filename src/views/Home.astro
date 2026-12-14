@@ -32,12 +32,12 @@ const stats = (aboutCopy?.data.stats ?? []).map((s) => [s.value[lang], s.label[l
       <img
         src="/images/hero-1.jpg"
         alt={lang === 'zh' ? '现代化水处理工厂航拍' : 'Modern water treatment facility aerial view'}
-        width="1536"
-        height="920"
+        width="3072"
+        height="1024"
         loading="eager"
         fetchpriority="high"
         decoding="async"
-        class="absolute inset-0 h-full w-full object-cover object-center"
+        class="absolute inset-0 h-full w-full object-cover object-right"
       />
     </picture>
     {/* 图2：主要产品展示。5 秒后才淡入，不和首图抢带宽 */}
@@ -46,18 +46,18 @@ const stats = (aboutCopy?.data.stats ?? []).map((s) => [s.value[lang], s.label[l
       <img
         src="/images/hero-2.jpg"
         alt={lang === 'zh' ? '工业测量仪表产品' : 'Industrial measurement instruments'}
-        width="1536"
-        height="920"
+        width="3072"
+        height="1024"
         loading="lazy"
         fetchpriority="low"
         decoding="async"
-        class="absolute inset-0 h-full w-full object-cover object-center"
+        class="absolute inset-0 h-full w-full object-cover object-right"
       />
     </picture>
     {/* 移动端文字占满宽度，用自上而下的白；桌面文字靠左，用自左向右的白。
         图片本身很亮，蒙版只做过渡和兜底，压太重会把水纹洗掉 */}
     <div
-      class="absolute inset-0 bg-linear-to-b from-white/80 via-white/50 to-white/10 sm:hidden"
+      class="absolute inset-0 bg-linear-to-b from-white/90 via-white/75 to-white/40 sm:hidden"
       aria-hidden="true">
     </div>
     <div
