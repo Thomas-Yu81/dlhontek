@@ -11,6 +11,8 @@
     "build": "astro build && pagefind --site dist",
     "preview": "astro preview",
     "check": "astro check",
+    "test": "node --test scripts/yaml-blocks.test.mjs",
+    "images": "node scripts/optimize-images.mjs",
     "import:docx": "node scripts/import-docx.mjs"
   },
   "dependencies": {

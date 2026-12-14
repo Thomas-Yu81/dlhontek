@@ -15,8 +15,8 @@ export const getProducts = async (): Promise<Product[]> =>
 export const productsIn = (all: Product[], category: CategoryId) =>
   all.filter((p) => p.data.category === category);
 
-export const productUrl = (lang: Lang, p: Product) =>
-  localePath(lang, `/products/${p.data.category}/${p.id}/`);
+// 产品 URL 只带 slug：产品换分类时地址不变，不会产生死链
+export const productUrl = (lang: Lang, p: Product) => localePath(lang, `/products/${p.id}/`);
 
 export const productImage = (p: Product) =>
   p.data.images[0] ?? getCategory(p.data.category).placeholder;

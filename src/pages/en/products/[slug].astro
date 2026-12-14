@@ -1,0 +1,16 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import View from '../../../views/ProductDetail.astro';
+import { getProducts } from '../../../data/products';
+
+export const getStaticPaths = async () =>
+  (await getProducts()).map((product) => ({
+    params: { slug: product.id },
+    props: { product },
+  }));
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { product } = Astro.props as Props;
+---
+
+<View lang="en" product={product} />

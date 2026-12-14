@@ -1,0 +1,32 @@
+items:
+  - title:
+      zh: "给水与污水处理"
+      en: "Water & Wastewater"
+    desc:
+      zh: "曝气池溶解氧、pH/ORP、余氯在线监测，回流污泥、二沉池、浓缩池的污泥浓度与泥水界面测量。"
+      en: "Online DO, pH/ORP and residual chlorine monitoring; sludge concentration and sludge blanket measurement in return sludge, clarifiers and thickeners."
+    categories: [water-quality, concentration]
+
+  - title:
+      zh: "选矿、洗煤与造纸"
+      en: "Mining, Coal Washing & Paper"
+    desc:
+      zh: "矿浆、煤浆、灰浆、纸浆浓度在线监测，配合管道流量计量实现工艺自动控制。"
+      en: "Online slurry, coal slurry, mortar and pulp concentration monitoring with pipe flow metering for automatic process control."
+    categories: [concentration, flow]
+
+  - title:
+      zh: "石油、化工与电力"
+      en: "Oil, Chemical & Power"
+    desc:
+      zh: "电磁、涡街、涡轮及超声波流量计，适用于导电液体、蒸汽、气体和腐蚀性介质的流量测量。"
+      en: "Electromagnetic, vortex, turbine and ultrasonic flowmeters for conductive liquids, steam, gas and corrosive media."
+    categories: [flow, water-quality]
+
+  - title:
+      zh: "水利、供热与环境工程"
+      en: "Hydrology, Heating & Environment"
+    desc:
+      zh: "明渠流量、河道/水库水位、罐池液位与液位差测量，以及供热管网的超声波热量计量。"
+      en: "Open channel flow, river and reservoir water level, tank level and level difference, and ultrasonic heat metering for heating networks."
+    categories: [level, flow]

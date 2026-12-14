@@ -4,6 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
   site: 'https://www.dlhontek.com',
+  image: { service: { entrypoint: 'astro/assets/services/noop' } },
   trailingSlash: 'always',
   build: { format: 'directory' },
   i18n: {

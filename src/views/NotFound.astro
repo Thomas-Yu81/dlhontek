@@ -1,18 +1,19 @@
 ---
 import Base from '../layouts/Base.astro';
-import { localePath, useT, type Lang } from '../i18n';
-
-interface Props {
-  lang: Lang;
-}
-const { lang } = Astro.props;
-const t = useT(lang);
 ---
 
-<Base lang={lang} title={t('notfound.title')}>
+<Base lang="zh" title="页面不存在" description="您访问的页面可能已被移动或删除。" noindex>
   <section class="container-x flex flex-col items-center py-24 text-center">
     <div class="text-6xl font-bold text-brand-600">404</div>
-    <h1 class="mt-4 text-xl font-semibold text-slate-900">{t('notfound.title')}</h1>
-    <a href={localePath(lang, '/')} class="btn btn-primary mt-8">{t('notfound.back')}</a>
+    <h1 class="mt-4 text-xl font-medium text-stone-900">页面不存在 / Page not found</h1>
+    <p class="mt-3 max-w-lg text-sm text-stone-500">
+      您访问的页面可能已被移动或删除。<br />
+      The page you are looking for may have been moved or removed.
+    </p>
+    <div class="mt-8 flex flex-wrap justify-center gap-3">
+      <a href="/" class="btn btn-primary">返回首页</a>
+      <a href="/products/" class="btn btn-outline">全部产品</a>
+      <a href="/en/" class="btn btn-outline">English site</a>
+    </div>
   </section>
 </Base>

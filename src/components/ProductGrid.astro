@@ -16,13 +16,13 @@ const shownCats = current ? [] : categories;
 ---
 
 <div data-product-grid class="space-y-6">
-  <div class="flex flex-col gap-4 rounded-lg border border-slate-200 bg-slate-50 p-4">
+  <div class="flex flex-col gap-4 border border-stone-300 bg-stone-100 p-4">
     <div class="flex flex-wrap items-center gap-3">
       <input
         type="search"
         data-keyword
         placeholder={t('products.keyword')}
-        class="w-full rounded-md border border-slate-300 px-3 py-2 text-sm focus:border-brand-500 focus:outline-none sm:w-72"
+        class="w-full rounded-control border border-stone-300 px-3 py-2 text-sm focus:border-stone-900 focus-visible:border-stone-900 sm:w-72"
       />
       {
         shownCats.length > 0 && (
@@ -42,7 +42,7 @@ const shownCats = current ? [] : categories;
     {
       tags.length > 0 && (
         <div class="flex flex-wrap items-center gap-2" data-tags>
-          <span class="text-xs font-medium text-slate-500">{t('products.filter')}:</span>
+          <span class="text-xs font-medium text-stone-500">{t('products.filter')}:</span>
           {tags.map((tag) => (
             <button type="button" data-tag={tag} class="chip text-xs">
               {tag}
@@ -52,23 +52,23 @@ const shownCats = current ? [] : categories;
       )
     }
   </div>
-  <p class="text-sm text-slate-500" data-count data-template={t('products.count', { n: '{n}' })}>
+  <p class="text-sm text-stone-500" data-count data-template={t('products.count', { n: '{n}' })}>
     {t('products.count', { n: products.length })}
   </p>
-  <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+  <div class="grid grid-cols-2 gap-4 sm:gap-5 lg:grid-cols-3 xl:grid-cols-4">
     {products.map((p) => <ProductCard lang={lang} product={p} />)}
   </div>
-  <p class="hidden py-12 text-center text-slate-500" data-empty>{t('products.empty')}</p>
+  <p class="hidden py-block text-center text-stone-500" data-empty>{t('products.empty')}</p>
 </div>
 
 <style>
   @reference '../styles/global.css';
   .chip {
-    @apply rounded-full border border-slate-300 bg-white px-3 py-1 text-sm text-slate-600 transition hover:border-brand-500 hover:text-brand-600;
+    @apply border border-stone-300 bg-white px-3 py-1 text-sm text-stone-600 transition hover:border-stone-500 hover:text-stone-900;
   }
   .chip-on,
   .chip[aria-pressed='true'] {
-    @apply border-brand-600 bg-brand-600 text-white hover:text-white;
+    @apply border-stone-900 bg-stone-900 text-white hover:text-white;
   }
 </style>
 

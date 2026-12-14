@@ -2,7 +2,7 @@ export const site = {
   brand: 'HOGT',
   company: { zh: '大连宏泰仪器有限公司', en: 'Dalian HOGT Instrument Co., Ltd.' },
   slogan: {
-    zh: '浓度、流量、液位与水质分析仪表',
+    zh: '浓度计、流量计、液位计与水质分析仪',
     en: 'Concentration, Flow, Level & Water Quality Instruments',
   },
   phone: '400-665-3599',
