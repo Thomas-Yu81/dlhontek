@@ -3,7 +3,7 @@
 // npm run build 会先自动执行（CI 部署时 CMS 上传的新图也会转码），也可单独 npm run images。
 // 组件只在 .webp 存在时才输出 <picture>，没转码的图退回原图，不会产生死链。
 // 用 sharp（npm 依赖，Mac/Linux/CI 都无需另装 ImageMagick）。
-import { readdir, stat } from 'node:fs/promises';
+import { readdir, readFile, stat, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import sharp from 'sharp';
 import path from 'node:path';
@@ -40,19 +40,18 @@ for (const file of await walk(BASE)) {
   const target = file.replace(/\.(jpe?g|png)$/i, '.webp');
   const src = await stat(file);
 
-  if (existsSync(target)) {
-    const prev = await stat(target);
-    if (prev.mtimeMs >= src.mtimeMs) {
-      skipped++;
-      continue;
-    }
+  // 不用修改时间判断是否过期：git checkout 后时间戳不可信，原图被替换时会沿用旧 WebP。
+  // 每次都从原图重新转码；输出确定，内容没变时文件也不变
+  const webp = await sharp(file).webp({ quality: QUALITY, effort: 6 }).toBuffer();
+  if (existsSync(target) && (await readFile(target)).equals(webp)) {
+    skipped++;
+    continue;
   }
-
-  await sharp(file).webp({ quality: QUALITY, effort: 6 }).toFile(target);
+  await writeFile(target, webp);
   const out = await stat(target);
   saved += src.size - out.size;
   converted++;
 }
 
 const mb = (saved / 1024 / 1024).toFixed(2);
-console.log(`WebP：转换 ${converted} 张，跳过 ${skipped} 张（已是最新），共省 ${mb} MB`);
+console.log(`WebP：转换 ${converted} 张，未变化 ${skipped} 张，共省 ${mb} MB`);
