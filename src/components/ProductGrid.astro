@@ -102,6 +102,7 @@ const total = groups.reduce((n, g) => n + g.items.length, 0);
     const keyword = root.querySelector<HTMLInputElement>('[data-keyword]')!;
     const count = root.querySelector<HTMLElement>('[data-count]')!;
     const empty = root.querySelector<HTMLElement>('[data-empty]')!;
+    const tabs = [...root.querySelectorAll<HTMLAnchorElement>('a.tab')];
     keyword.value = new URLSearchParams(location.search).get('q') ?? '';
 
     const apply = () => {
@@ -115,6 +116,13 @@ const total = groups.reduce((n, g) => n + g.items.length, 0);
       for (const g of groups) g.hidden = !g.querySelector('[data-product]:not([hidden])');
       count.textContent = (count.dataset.template ?? '').replace('{n}', String(n));
       empty.classList.toggle('hidden', n > 0);
+      // 切换分类时带上关键词，继续在该分类里筛选
+      for (const a of tabs) {
+        const u = new URL(a.href);
+        if (q) u.searchParams.set('q', keyword.value.trim());
+        else u.searchParams.delete('q');
+        a.href = u.pathname + u.search;
+      }
     };
 
     keyword.addEventListener('input', apply);
