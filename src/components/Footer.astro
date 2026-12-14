@@ -1,6 +1,6 @@
 ---
 import { localePath, useT, type Lang } from '../i18n';
-import { categories } from '../data/categories';
+import { activeCategories, getProducts } from '../data/products';
 import { site } from '../data/site';
 
 interface Props {
@@ -8,6 +8,7 @@ interface Props {
 }
 const { lang } = Astro.props;
 const t = useT(lang);
+const categories = activeCategories(await getProducts());
 const year = new Date().getFullYear();
 ---
 

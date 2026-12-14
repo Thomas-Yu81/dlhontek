@@ -1,7 +1,7 @@
 ---
 import ProductCard from './ProductCard.astro';
-import type { Product } from '../data/products';
-import { categories, type CategoryId } from '../data/categories';
+import type { CategoryId } from '../data/categories';
+import { activeCategories, type Product } from '../data/products';
 import { useT, type Lang } from '../i18n';
 
 interface Props {
@@ -12,7 +12,7 @@ interface Props {
 const { lang, products, current } = Astro.props;
 const t = useT(lang);
 const tags = [...new Set(products.flatMap((p) => p.data.tags))].sort();
-const shownCats = current ? [] : categories;
+const shownCats = current ? [] : activeCategories(products);
 ---
 
 <div data-product-grid class="space-y-6">

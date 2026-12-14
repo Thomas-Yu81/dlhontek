@@ -1,8 +1,7 @@
 ---
 import { getEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import { categories } from '../data/categories';
-import { getProducts, productsIn } from '../data/products';
+import { activeCategories, getProducts, productsIn } from '../data/products';
 import { site } from '../data/site';
 import { localePath, useT, type Lang } from '../i18n';
 
@@ -12,6 +11,8 @@ interface Props {
 const { lang } = Astro.props;
 const t = useT(lang);
 const all = await getProducts();
+const categories = activeCategories(all);
+const categoryNames = categories.map((c) => c.name[lang]);
 
 const homeCopy = await getEntry('home', 'home');
 if (!homeCopy) throw new Error('缺少 src/content/pages/home.yaml');
@@ -22,7 +23,7 @@ const aboutCopy = await getEntry('about', 'about');
 const stats = (aboutCopy?.data.stats ?? []).map((s) => [s.value[lang], s.label[lang]] as const);
 ---
 
-<Base lang={lang} title={site.slogan[lang]} preloadImage={['/images/hero-1.webp', '/images/hero-2.webp']}>
+<Base lang={lang} title={site.slogan[lang]} preloadImage="/images/hero-1.webp">
   {/* 首屏：两张背景图慢速淡入淡出轮播 + 文字覆盖 */}
   <section class="relative isolate overflow-hidden bg-stone-100">
     {/* 图1：水处理工厂航拍 */}
@@ -39,7 +40,7 @@ const stats = (aboutCopy?.data.stats ?? []).map((s) => [s.value[lang], s.label[l
         class="absolute inset-0 h-full w-full object-cover object-center"
       />
     </picture>
-    {/* 图2：主要产品展示 */}
+    {/* 图2：主要产品展示。5 秒后才淡入，不和首图抢带宽 */}
     <picture class="hero-slide hero-slide-2 absolute inset-0">
       <source srcset="/images/hero-2.webp" type="image/webp" />
       <img
@@ -47,8 +48,8 @@ const stats = (aboutCopy?.data.stats ?? []).map((s) => [s.value[lang], s.label[l
         alt={lang === 'zh' ? '工业测量仪表产品' : 'Industrial measurement instruments'}
         width="1536"
         height="920"
-        loading="eager"
-        fetchpriority="high"
+        loading="lazy"
+        fetchpriority="low"
         decoding="async"
         class="absolute inset-0 h-full w-full object-cover object-center"
       />
@@ -76,7 +77,7 @@ const stats = (aboutCopy?.data.stats ?? []).map((s) => [s.value[lang], s.label[l
           )}
         </h1>
         <p class="mt-5 text-base leading-relaxed text-stone-700">
-          {categories.map((c) => c.name[lang]).join(' · ')}
+          {categoryNames.join(' · ')}
         </p>
         <div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
           <a href={localePath(lang, '/products/')} class="btn btn-primary">{t('btn.all')}</a>
@@ -111,7 +112,7 @@ const stats = (aboutCopy?.data.stats ?? []).map((s) => [s.value[lang], s.label[l
       <div class="flex items-end justify-between gap-6">
         <div>
           <h2 class="section-title">{t('home.categories')}</h2>
-          <p class="mt-2 max-w-2xl text-sm leading-relaxed text-stone-600">{t('home.categoriesDesc')}</p>
+          <p class="mt-2 max-w-2xl text-sm leading-relaxed text-stone-600">{t('home.categoriesDesc', { n: categories.length, names: categoryNames.join(lang === 'zh' ? '、' : ', ') })}</p>
         </div>
         <a href={localePath(lang, '/products/')} class="hidden shrink-0 text-sm font-medium text-brand-600 sm:block">
           {t('btn.all')} →

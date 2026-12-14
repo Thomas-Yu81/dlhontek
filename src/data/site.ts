@@ -1,4 +1,12 @@
+const postal = {
+  street: { zh: '沙河口区西南路730号', en: 'No. 730 Xinan Road, Shahekou District' },
+  locality: { zh: '大连市', en: 'Dalian' },
+  postalCode: '116021',
+  country: 'CN',
+};
+
 export const site = {
+  url: (import.meta.env.SITE ?? 'https://www.dlhontek.com').replace(/\/$/, ''),
   brand: 'HOGT',
   company: { zh: '大连宏泰仪器有限公司', en: 'Dalian HOGT Instrument Co., Ltd.' },
   slogan: {
@@ -9,9 +17,10 @@ export const site = {
   tel: '0411-66886116 / 0411-66886151',
   fax: '0411-66886115',
   email: 'dlhogt@126.com',
+  postal,
   address: {
-    zh: '大连市沙河口区西南路730号（邮编 116021）',
-    en: 'No. 730 Xinan Road, Shahekou District, Dalian 116021, China',
+    zh: `${postal.locality.zh}${postal.street.zh}（邮编 ${postal.postalCode}）`,
+    en: `${postal.street.en}, ${postal.locality.en} ${postal.postalCode}, China`,
   },
   icp: '辽ICP备14015145号',
   wechatQr: '/images/wechat-qr.svg',

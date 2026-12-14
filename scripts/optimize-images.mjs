@@ -1,10 +1,11 @@
 #!/usr/bin/env node
 // 把产品图转成同尺寸 WebP，原图保留作为兜底。
-// 用法: npm run images
-// 新增产品照片后跑一次；组件只在 .webp 存在时才输出 <picture>，不会产生死链。
+// npm run build 会先自动执行（CI 部署时 CMS 上传的新图也会转码），也可单独 npm run images。
+// 组件只在 .webp 存在时才输出 <picture>，没转码的图退回原图，不会产生死链。
+// 用 sharp（npm 依赖，Mac/Linux/CI 都无需另装 ImageMagick）。
 import { readdir, stat } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
-import { execFileSync } from 'node:child_process';
+import sharp from 'sharp';
 import path from 'node:path';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -47,7 +48,7 @@ for (const file of await walk(BASE)) {
     }
   }
 
-  execFileSync('magick', [file, '-quality', String(QUALITY), '-define', 'webp:method=6', target]);
+  await sharp(file).webp({ quality: QUALITY, effort: 6 }).toFile(target);
   const out = await stat(target);
   saved += src.size - out.size;
   converted++;

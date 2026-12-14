@@ -19,6 +19,7 @@ const input =
   data-ok={t('form.ok')}
   data-fail={t('form.fail')}
   data-sending={t('form.sending')}
+  data-too-fast={t('form.tooFast')}
   class="grid gap-4 sm:grid-cols-2"
 >
   <label class="text-sm">
@@ -66,13 +67,18 @@ const input =
 
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const { endpoint, mailto, ok, fail, sending } = form.dataset;
+      const { endpoint, mailto, ok, fail, sending, tooFast } = form.dataset;
       const data = new FormData(form);
 
-      // 反垃圾：蜜罐被填 或 填写时间短于 3 秒，直接静默丢弃
+      // 反垃圾：蜜罐被填直接静默丢弃；填写时间短于 3 秒给出提示，真人再点一次即可提交。
+      // 这些只拦截简单脚本，直接向接收地址发请求的机器人要靠接收端（Formspree 等）的过滤
       if (data.get('_gotcha')) return;
       const ts = Number(data.get('_ts') ?? 0);
-      if (!ts || Date.now() - ts < 3000) return;
+      if (!ts || Date.now() - ts < 3000) {
+        status.textContent = tooFast ?? '';
+        status.className = 'text-sm text-stone-500';
+        return;
+      }
       data.delete('_ts');
 
       if (!endpoint) {

@@ -51,16 +51,19 @@ content:
         label: 型号
         type: string
         required: true
+        description: 新建时型号会作为文件名和网址 /products/<文件名>/；不能与分类名（concentration、water-quality、flow、level、analyzer）相同。
       - name: category
         label: 分类
         type: select
         required: true
         options:
-          values:
+          # 与 src/data/categories.ts 保持一致（npm test 会校验）
+          values: &categoryValues
             - { name: concentration, label: 浓度测量仪表 }
             - { name: water-quality, label: 水质分析仪表 }
             - { name: flow, label: 流量测量仪表 }
             - { name: level, label: 液位测量仪表 }
+            - { name: analyzer, label: 分析仪表 }
       - name: featured
         label: 常用产品（首页展示）
         type: boolean
@@ -108,3 +111,94 @@ content:
         fields:
           - { name: zh, label: 中文, type: code, options: { format: html } }
           - { name: en, label: English, type: code, options: { format: html } }
+
+  # 页面文案：每页一个文件（src/content/pages/*.yaml），字段与 src/content.config.ts 对应
+  - name: home
+    label: 首页文案
+    type: file
+    path: src/content/pages/home.yaml
+    format: yaml
+    fields:
+      - name: why
+        label: 为什么选择我们
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.title.zh}"
+        fields:
+          - { name: title, label: 标题, component: zhEn }
+          - { name: desc, label: 说明, component: zhEnText }
+
+  - name: about
+    label: 关于我们文案
+    type: file
+    path: src/content/pages/about.yaml
+    format: yaml
+    fields:
+      - name: paragraphs
+        label: 公司介绍段落
+        type: object
+        fields:
+          - { name: zh, label: 中文, type: text, list: true }
+          - { name: en, label: English, type: text, list: true }
+      - name: stats
+        label: 规模数字（首页和关于我们共用）
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.value.zh} {fields.label.zh}"
+        fields:
+          - { name: value, label: 数字, component: zhEn }
+          - { name: label, label: 说明, component: zhEn }
+
+  - name: solutions
+    label: 解决方案文案
+    type: file
+    path: src/content/pages/solutions.yaml
+    format: yaml
+    fields:
+      - name: items
+        label: 行业方案
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.title.zh}"
+        fields:
+          - { name: title, label: 标题, component: zhEn }
+          - { name: desc, label: 说明, component: zhEnText }
+          - name: categories
+            label: 相关产品分类
+            type: select
+            options:
+              multiple: true
+              values: *categoryValues
+
+  - name: support
+    label: 服务支持文案
+    type: file
+    path: src/content/pages/support.yaml
+    format: yaml
+    fields:
+      - name: services
+        label: 服务项目
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.title.zh}"
+        fields:
+          - { name: title, label: 标题, component: zhEn }
+          - { name: desc, label: 说明, component: zhEnText }
+      - name: steps
+        label: 服务流程
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.title.zh}"
+        fields:
+          - { name: title, label: 标题, component: zhEn }
+          - { name: desc, label: 说明, component: zhEnText }

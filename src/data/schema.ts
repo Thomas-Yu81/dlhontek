@@ -1,7 +1,7 @@
 import { site } from './site';
 import type { Lang } from '../i18n';
 
-const BASE = 'https://www.dlhontek.com';
+const BASE = site.url;
 
 /**
  * JSON.stringify 后转义 < > &，避免正文里出现 </script> 提前闭合标签。
@@ -25,10 +25,10 @@ export const organizationSchema = (lang: Lang) => ({
   email: site.email,
   address: {
     '@type': 'PostalAddress',
-    streetAddress: lang === 'zh' ? '沙河口区西南路730号' : 'No. 730 Xinan Road, Shahekou District',
-    addressLocality: lang === 'zh' ? '大连市' : 'Dalian',
-    postalCode: '116021',
-    addressCountry: 'CN',
+    streetAddress: site.postal.street[lang],
+    addressLocality: site.postal.locality[lang],
+    postalCode: site.postal.postalCode,
+    addressCountry: site.postal.country,
   },
 });
 

@@ -1,8 +1,10 @@
 ---
 import View from '../../../../views/Products.astro';
-import { categoryIds, type CategoryId } from '../../../../data/categories';
+import type { CategoryId } from '../../../../data/categories';
+import { activeCategories, getProducts } from '../../../../data/products';
 
-export const getStaticPaths = () => categoryIds.map((category) => ({ params: { category } }));
+export const getStaticPaths = async () =>
+  activeCategories(await getProducts()).map((c) => ({ params: { category: c.id } }));
 const category = Astro.params.category as CategoryId;
 ---
 
