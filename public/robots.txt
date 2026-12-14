@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# 站内搜索页用 <meta name="robots" content="noindex"> 排除索引，并且不进 sitemap；
+# 这里不能 Disallow，否则爬虫读不到 noindex
+
+Sitemap: https://www.dlhontek.com/sitemap-index.xml

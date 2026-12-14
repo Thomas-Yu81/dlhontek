@@ -1,0 +1,78 @@
+---
+import { getEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { site } from '../data/site';
+import { localePath, useT, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useT(lang);
+
+const copy = await getEntry('support', 'support');
+if (!copy) throw new Error('缺少 src/content/pages/support.yaml');
+const services = copy.data.services.map((s) => ({ title: s.title[lang], desc: s.desc[lang] }));
+const steps = copy.data.steps.map((s) => ({ title: s.title[lang], desc: s.desc[lang] }));
+---
+
+<Base lang={lang} title={t('nav.support')} description={t('support.servicesDesc')}>
+  <PageHero
+    title={t('nav.support')}
+    subtitle={t('support.lead')}
+    crumbs={[{ href: localePath(lang, '/'), label: t('nav.home') }]}
+  />
+
+  <section class="bg-white py-section">
+    <div class="container-x">
+      <h2 class="section-title">{t('support.services')}</h2>
+      <p class="mt-2 max-w-2xl text-sm leading-relaxed text-stone-600">{t('support.servicesDesc')}</p>
+      <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          services.map((s, i) => (
+            <div class="card p-6">
+              <div class="flex h-9 w-9 items-center justify-center border border-stone-300 text-sm font-bold tabular-nums text-stone-900">
+                {String(i + 1).padStart(2, '0')}
+              </div>
+              <h3 class="mt-4 font-medium text-stone-900">{s.title}</h3>
+              <p class="mt-2 text-sm leading-relaxed text-stone-600">{s.desc}</p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  {/* 流程用顶部粗线代替卡片，和上面的服务卡片区分开 */}
+  <section class="border-t border-stone-200 bg-stone-100 py-section">
+    <div class="container-x">
+      <h2 class="section-title">{t('support.steps')}</h2>
+      <p class="mt-2 max-w-2xl text-sm leading-relaxed text-stone-600">{t('support.stepsDesc')}</p>
+      <ol class="mt-8 grid gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          steps.map((s, i) => (
+            <li class="border-t-2 border-stone-900 pt-4">
+              <div class="text-xs font-medium tabular-nums text-stone-500">{String(i + 1).padStart(2, '0')}</div>
+              <h3 class="mt-1 font-medium text-stone-900">{s.title}</h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-stone-600">{s.desc}</p>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+
+  <section class="border-t border-stone-200 bg-white py-section">
+    <div class="container-x flex flex-col items-start gap-6 sm:flex-row sm:items-end sm:justify-between">
+      <div>
+        <h2 class="section-title">{t('support.contact')}</h2>
+        <p class="mt-2 max-w-xl text-sm leading-relaxed text-stone-600">{t('support.contactDesc')}</p>
+      </div>
+      <div class="flex shrink-0 flex-wrap items-center gap-x-6 gap-y-3">
+        <a href={localePath(lang, '/contact/')} class="btn btn-primary">{t('btn.inquiry')}</a>
+        <a href={`tel:${site.phone}`} class="text-sm font-medium text-stone-700 hover:text-brand-600">{site.phone}</a>
+      </div>
+    </div>
+  </section>
+</Base>

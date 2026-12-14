@@ -1,6 +1,6 @@
 ---
 import { localePath, switchLangPath, useT, type Lang } from '../i18n';
-import { categories } from '../data/categories';
+import { activeCategories, getProducts } from '../data/products';
 import { site } from '../data/site';
 
 interface Props {
@@ -8,10 +8,12 @@ interface Props {
 }
 const { lang } = Astro.props;
 const t = useT(lang);
+const categories = activeCategories(await getProducts());
 const path = Astro.url.pathname;
 const nav = [
   { href: localePath(lang, '/'), label: t('nav.home') },
   { href: localePath(lang, '/products/'), label: t('nav.products'), sub: true },
+  { href: localePath(lang, '/support/'), label: t('nav.support') },
   { href: localePath(lang, '/solutions/'), label: t('nav.solutions') },
   { href: localePath(lang, '/about/'), label: t('nav.about') },
   { href: localePath(lang, '/contact/'), label: t('nav.contact') },
@@ -20,30 +22,49 @@ const isActive = (href: string) =>
   href === localePath(lang, '/') ? path === href : path.startsWith(href);
 ---
 
-<header class="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
-  <div class="container-x flex h-16 items-center justify-between gap-4">
+<div class="hidden border-b border-stone-200 bg-stone-100 sm:block">
+  <div class="container-x flex h-9 items-center justify-between gap-6 text-xs text-stone-500">
+    <div class="flex items-center gap-5">
+      <a href={`tel:${site.phone}`} class="text-stone-700 transition hover:text-brand-600">
+        {t('contact.phone')}：{site.phone}
+      </a>
+      <a href={`mailto:${site.email}`} class="hidden transition hover:text-brand-600 md:inline">
+        {site.email}
+      </a>
+    </div>
+    <p class="hidden lg:block">{site.address[lang]}</p>
+  </div>
+</div>
+
+<header class="sticky top-0 z-40 border-b border-stone-200 bg-white/95 backdrop-blur">
+  <div class="container-x flex h-[72px] items-center justify-between gap-4">
     <a href={localePath(lang, '/')} class="flex items-center gap-2">
       <img src="/images/logo.png" alt={site.company[lang]} width="239" height="33" class="h-8 w-auto" />
     </a>
-    <nav class="hidden items-center gap-1 md:flex">
+    <nav class="hidden items-center gap-4 xl:flex">
       {
         nav.map((n) => (
           <div class="group relative">
+            {/* hover / 当前页：3px 短横线从中心向两侧展开（参考 metern.cn），
+                线条压在页头底边上，读起来像 tab 指示条 */}
             <a
               href={n.href}
               class:list={[
-                'rounded px-3 py-2 text-sm font-medium hover:text-brand-600',
-                isActive(n.href) ? 'text-brand-600' : 'text-slate-700',
+                'relative flex h-[72px] items-center px-6 text-[16px] transition-colors',
+                'after:absolute after:inset-x-6 after:bottom-0 after:h-[3px] after:origin-center after:scale-x-0 after:bg-brand-600 after:transition-transform after:duration-300 hover:after:scale-x-100',
+                isActive(n.href)
+                  ? 'text-brand-600 after:scale-x-100'
+                  : 'text-stone-700 hover:text-stone-900',
               ]}
             >
               {n.label}
             </a>
             {n.sub && (
-              <div class="invisible absolute left-0 top-full w-64 rounded-md border border-slate-200 bg-white py-2 opacity-0 shadow-lg transition group-hover:visible group-hover:opacity-100">
+              <div class="invisible absolute left-0 top-full w-64 border border-stone-200 bg-white py-2 opacity-0 shadow-pop transition group-hover:visible group-hover:opacity-100">
                 {categories.map((c) => (
                   <a
                     href={localePath(lang, `/products/${c.id}/`)}
-                    class="block px-4 py-2 text-sm hover:bg-brand-50 hover:text-brand-600"
+                    class="block px-4 py-2.5 text-sm text-stone-700 hover:bg-stone-100 hover:text-stone-900"
                   >
                     {c.name[lang]}
                   </a>
@@ -57,7 +78,7 @@ const isActive = (href: string) =>
     <div class="flex items-center gap-2">
       <a
         href={localePath(lang, '/search/')}
-        class="rounded p-2 text-slate-600 hover:text-brand-600"
+        class="rounded-tight p-2 text-stone-600 hover:text-brand-600"
         aria-label={t('nav.search')}
       >
         <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
@@ -66,23 +87,20 @@ const isActive = (href: string) =>
       </a>
       <a
         href={switchLangPath(path, lang === 'zh' ? 'en' : 'zh')}
-        class="rounded border border-slate-300 px-2 py-1 text-xs font-medium hover:border-brand-600 hover:text-brand-600"
+        class="rounded-tight border border-stone-300 px-2 py-1 text-xs font-medium hover:border-stone-900 hover:text-stone-900"
       >
         {t('lang.switch')}
       </a>
-      <a href={localePath(lang, '/contact/')} class="btn btn-primary hidden sm:inline-flex">
-        {t('btn.inquiry')}
-      </a>
-      <details class="md:hidden">
-        <summary class="list-none rounded p-2" aria-label="menu">
+      <details class="xl:hidden">
+        <summary class="list-none rounded-tight p-2" aria-label="menu">
           <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
             ><path d="M4 6h16M4 12h16M4 18h16"></path></svg
           >
         </summary>
-        <div class="absolute inset-x-0 top-16 border-b border-slate-200 bg-white shadow">
+        <div class="absolute inset-x-0 top-16 border-b border-stone-200 bg-white shadow">
           {
             nav.map((n) => (
-              <a href={n.href} class="block border-t border-slate-100 px-6 py-3 text-sm">
+              <a href={n.href} class="block border-t border-stone-100 px-6 py-3 text-sm">
                 {n.label}
               </a>
             ))

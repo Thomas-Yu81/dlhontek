@@ -9,7 +9,7 @@ interface Props {
 const { lang, product = '' } = Astro.props;
 const t = useT(lang);
 const input =
-  'w-full rounded-md border border-slate-300 px-3 py-2 text-sm focus:border-brand-500 focus:outline-none';
+  'w-full rounded-control border border-stone-300 px-3 py-2 text-sm focus:border-stone-900 focus-visible:border-stone-900';
 ---
 
 <form
@@ -19,33 +19,35 @@ const input =
   data-ok={t('form.ok')}
   data-fail={t('form.fail')}
   data-sending={t('form.sending')}
+  data-too-fast={t('form.tooFast')}
   class="grid gap-4 sm:grid-cols-2"
 >
   <label class="text-sm">
     <span class="mb-1 block font-medium">{t('form.name')} *</span>
-    <input name="name" required class={input} />
+    <input name="name" required maxlength="50" autocomplete="name" class={input} />
   </label>
   <label class="text-sm">
     <span class="mb-1 block font-medium">{t('form.company')}</span>
-    <input name="company" class={input} />
+    <input name="company" maxlength="100" autocomplete="organization" class={input} />
   </label>
   <label class="text-sm">
     <span class="mb-1 block font-medium">{t('form.phone')} *</span>
-    <input name="phone" type="tel" required class={input} />
+    <input name="phone" type="tel" required maxlength="30" autocomplete="tel" class={input} />
   </label>
   <label class="text-sm">
     <span class="mb-1 block font-medium">{t('form.email')}</span>
-    <input name="email" type="email" class={input} />
+    <input name="email" type="email" maxlength="100" autocomplete="email" class={input} />
   </label>
   <label class="text-sm sm:col-span-2">
     <span class="mb-1 block font-medium">{t('form.product')}</span>
-    <input name="product" value={product} data-product-field class={input} />
+    <input name="product" value={product} maxlength="120" data-product-field class={input} />
   </label>
   <label class="text-sm sm:col-span-2">
     <span class="mb-1 block font-medium">{t('form.message')}</span>
-    <textarea name="message" rows="4" class={input}></textarea>
+    <textarea name="message" rows="4" maxlength="2000" class={input}></textarea>
   </label>
-  <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off" />
+  <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true" />
+  <input type="hidden" name="_ts" value="" data-ts />
   <div class="flex items-center gap-4 sm:col-span-2">
     <button type="submit" class="btn btn-primary">{t('form.submit')}</button>
     <p data-status class="text-sm" role="status"></p>
@@ -56,14 +58,30 @@ const input =
   for (const form of document.querySelectorAll<HTMLFormElement>('form[data-inquiry]')) {
     const status = form.querySelector<HTMLElement>('[data-status]')!;
     const productField = form.querySelector<HTMLInputElement>('[data-product-field]')!;
+    const tsField = form.querySelector<HTMLInputElement>('[data-ts]')!;
     const fromQuery = new URLSearchParams(location.search).get('product');
     if (fromQuery && !productField.value) productField.value = fromQuery;
 
+    // 记录表单出现的时间，用于拦截「瞬间提交」的机器人
+    tsField.value = String(Date.now());
+
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const { endpoint, mailto, ok, fail, sending } = form.dataset;
+      const { endpoint, mailto, ok, fail, sending, tooFast } = form.dataset;
       const data = new FormData(form);
+
+      // 反垃圾：蜜罐被填直接静默丢弃；填写时间短于 3 秒给出提示，真人再点一次即可提交。
+      // 这些只拦截简单脚本，直接向接收地址发请求的机器人要靠接收端（Formspree 等）的过滤
       if (data.get('_gotcha')) return;
+      const ts = Number(data.get('_ts') ?? 0);
+      if (!ts || Date.now() - ts < 3000) {
+        status.textContent = tooFast ?? '';
+        status.className = 'text-sm text-stone-500';
+        return;
+      }
+      status.textContent = '';
+      data.delete('_ts');
+
       if (!endpoint) {
         const body = [...data.entries()]
           .filter(([k]) => k !== '_gotcha')
@@ -73,7 +91,7 @@ const input =
         return;
       }
       status.textContent = sending ?? '';
-      status.className = 'text-sm text-slate-500';
+      status.className = 'text-sm text-stone-500';
       try {
         const res = await fetch(endpoint, {
           method: 'POST',
@@ -82,6 +100,7 @@ const input =
         });
         if (!res.ok) throw new Error(String(res.status));
         form.reset();
+        tsField.value = String(Date.now());
         status.textContent = ok ?? '';
         status.className = 'text-sm text-accent-500';
       } catch {

@@ -1,0 +1,86 @@
+# 服务支持页文案。措辞沿用首页「为什么选择我们」里已有的承诺，未新增量化指标。
+services:
+  - title:
+      zh: "选型与核算"
+      en: "Sizing & Calculations"
+    desc:
+      zh: "提供介质、口径、量程、温度与压力等工况参数，工程师给出选型建议与量程核算。"
+      en: "Send medium, pipe size, range, temperature and pressure — our engineers return a model recommendation and range calculation."
+
+  - title:
+      zh: "方案与图纸"
+      en: "Schemes & Drawings"
+    desc:
+      zh: "明确安装位置、前后直管段要求、接线方式与通讯协议，出具可施工的方案图纸。"
+      en: "We define mounting position, upstream/downstream straight runs, wiring and communication protocol, and issue buildable drawings."
+
+  - title:
+      zh: "安装与调试"
+      en: "Installation & Commissioning"
+    desc:
+      zh: "现场或远程指导安装、标定与参数设置，确认投运后的实际测量数据。"
+      en: "On-site or remote guidance for installation, calibration and parameter setup, with actual readings confirmed after start-up."
+
+  - title:
+      zh: "售后维修"
+      en: "Repair & Service"
+    desc:
+      zh: "全国服务网络，7×24 小时技术响应，故障报修后按约定时限给出处理方案。"
+      en: "Nationwide service network with 24/7 technical response; every fault report gets a handling plan within the agreed time."
+
+  - title:
+      zh: "校准与备件"
+      en: "Calibration & Spares"
+    desc:
+      zh: "传感器、电极、密封件等常用备件供应，支持返厂校准与整机复检。"
+      en: "Sensors, electrodes, seals and other common spares, plus factory calibration and full-instrument re-inspection."
+
+  - title:
+      zh: "技术培训"
+      en: "Technical Training"
+    desc:
+      zh: "为运维人员提供仪表使用、日常维护与常见故障判断培训，交付操作要点清单。"
+      en: "Training for operations staff on daily use, maintenance and fault diagnosis, delivered with a key-points checklist."
+
+steps:
+  - title:
+      zh: "需求沟通"
+      en: "Enquiry"
+    desc:
+      zh: "明确测量对象、工况条件与现场限制。"
+      en: "Clarify what is measured, the process conditions and site constraints."
+
+  - title:
+      zh: "选型核算"
+      en: "Sizing"
+    desc:
+      zh: "给出型号、量程、材质与安装方式建议。"
+      en: "Recommend model, range, wetted materials and mounting method."
+
+  - title:
+      zh: "报价与交期"
+      en: "Quotation"
+    desc:
+      zh: "确认配置清单、价格与交付时间。"
+      en: "Confirm the configuration list, price and delivery date."
+
+  - title:
+      zh: "生产与检验"
+      en: "Production & Testing"
+    desc:
+      zh: "出厂前完成标定与检验，随货提供资料。"
+      en: "Calibration and inspection before shipment, with documentation in the box."
+
+  - title:
+      zh: "安装调试"
+      en: "Commissioning"
+    desc:
+      zh: "指导安装接线，完成通电与参数设置。"
+      en: "Guidance on wiring and installation, then power-up and parameter setup."
+
+  - title:
+      zh: "售后跟踪"
+      en: "After-sales"
+    desc:
+      zh: "记录运行情况，处理异常与备件需求。"
+      en: "Track operating status and handle exceptions and spare-part requests."

@@ -1,6 +1,6 @@
 ---
 import { localePath, useT, type Lang } from '../i18n';
-import { categories } from '../data/categories';
+import { activeCategories, getProducts } from '../data/products';
 import { site } from '../data/site';
 
 interface Props {
@@ -8,11 +8,13 @@ interface Props {
 }
 const { lang } = Astro.props;
 const t = useT(lang);
+const categories = activeCategories(await getProducts());
 const year = new Date().getFullYear();
 ---
 
-<footer class="bg-brand-900 text-slate-300">
-  <div class="container-x grid gap-8 py-12 md:grid-cols-4">
+{/* 比 CTA 带（stone-900）再深一档，并加一条细线，避免两块深色连成一片 */}
+<footer class="border-t border-stone-800 bg-stone-950 text-stone-300">
+  <div class="container-x grid gap-8 py-block md:grid-cols-4">
     <div class="md:col-span-2">
       <div class="text-lg font-bold text-white">{site.company[lang]}</div>
       <p class="mt-2 text-sm">{site.slogan[lang]}</p>
@@ -38,10 +40,10 @@ const year = new Date().getFullYear();
     </div>
     <div>
       <div class="font-semibold text-white">{t('contact.wechat')}</div>
-      <img src={site.wechatQr} alt="WeChat QR" class="mt-3 h-28 w-28 rounded bg-white p-1" />
+      <img src={site.wechatQr} alt="WeChat QR" class="mt-3 h-28 w-28 rounded-tight bg-white p-1" />
     </div>
   </div>
-  <div class="border-t border-white/10 py-4 text-center text-xs">
+  <div class="border-t border-white/15 py-4 text-center text-xs">
     © {year} {site.company[lang]} {t('footer.rights')}
     {
       lang === 'zh' && (

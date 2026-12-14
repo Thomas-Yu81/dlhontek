@@ -1,31 +1,96 @@
 @import 'tailwindcss';
 
 @theme {
-  --color-brand-50: #eef6ff;
-  --color-brand-100: #d9eaff;
-  --color-brand-500: #1f6fd1;
-  --color-brand-600: #155bb0;
-  --color-brand-700: #104a8f;
-  --color-brand-900: #0b2a4f;
+  --color-brand-50: #fdf2f7;
+  --color-brand-100: #fce7f0;
+  --color-brand-500: #c7006e;
+  --color-brand-600: #a8005c;
+  --color-brand-700: #8a004c;
+  --color-brand-900: #4a0028;
   --color-accent-500: #10a37f;
-  --font-sans: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif;
+
+  /* 字体参照 Endress：标题用衬线（宋体系）、常规字重；正文用人文无衬线。
+     衬线只给 h1/h2 这类展示级标题，正文和小标题仍用无衬线，否则小字号发虚。
+     中文衬线按平台依次回退：macOS 宋体 → 思源宋体 → Windows 宋体；
+     拉丁字形在 Windows 上会先命中 Georgia，不会掉到宋体的西文。 */
+  --font-sans: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Songti SC', 'STSong', 'Source Han Serif SC', 'Noto Serif SC', 'Noto Serif CJK SC', Georgia, 'Times New Roman', 'SimSun', serif;
+
+  /* ─────────────────────────────────────────────────────────────
+     设计变量：换视觉风格只改这一段，不需要动组件。
+     当前风格：直角 + 暖中性灰 + 玫红（#a8005c）强调色。
+     中性色统一用 Tailwind 的 stone 系（暖灰），不用 slate（冷灰）。
+     ───────────────────────────────────────────────────────────── */
+
+  /* 圆角全部归零：按钮、卡片、输入框、图片一律直角。
+     真正需要圆形的地方（列表圆点、头像）直接用 rounded-full，
+     不要改这里的变量，否则会连带把按钮变圆。 */
+  --radius-tight: 0px;
+  --radius-control: 0px;
+  --radius-card: 0px;
+  --radius-pill: 0px;
+  --radius-media: 0px;
+
+  /* 阴影：card 静止态用柔和扩散阴影，参考 Endress 产品卡片 */
+  --shadow-card: 0 6px 24px -4px rgb(0 0 0 / 0.1);
+  --shadow-pop: 0 14px 34px -18px rgb(28 25 23 / 0.3);
+
+  /* 区块垂直节奏：band 紧凑 / block 常规 / section 宽松 */
+  --spacing-band: 2.5rem;
+  --spacing-block: 3rem;
+  --spacing-section: 4.5rem;
+}
+
+@layer base {
+  /* 全站统一的键盘焦点环。鼠标点击不会触发，只有 Tab 时才出现。
+     之前全站 0 处 focus-visible，键盘用户完全看不到当前位置。 */
+  :focus-visible {
+    outline: 2px solid var(--color-brand-600);
+    outline-offset: 2px;
+  }
+  /* 鼠标点击时不要留下焦点环，避免视觉噪音 */
+  :focus:not(:focus-visible) {
+    outline: none;
+  }
+  ::selection {
+    background: var(--color-brand-100);
+    color: var(--color-brand-900);
+  }
 }
 
 @layer components {
   .container-x {
     @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
   }
+  /* 直角按钮，主色底（玫红 #a8005c）。44px 高，达到可点击区域的最小推荐值 */
   .btn {
-    @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-2.5 text-sm font-medium transition;
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-none px-6 py-2.5 text-sm font-medium transition-colors;
   }
   .btn-primary {
     @apply bg-brand-600 text-white hover:bg-brand-700;
   }
   .btn-outline {
-    @apply border border-brand-600 text-brand-600 hover:bg-brand-50;
+    @apply border border-stone-300 text-stone-700 hover:border-stone-700 hover:bg-stone-100;
   }
+  /* 深色底上的反白按钮 */
+  .btn-invert {
+    @apply bg-white text-stone-900 hover:bg-stone-200;
+  }
+  /* 区块上方的小标签，全大写拉开字距，弱化到辅助层级 */
+  .eyebrow {
+    @apply text-xs font-medium uppercase tracking-[0.18em] text-stone-500;
+  }
+  /* 展示级标题：衬线 + 常规字重。层级靠字号和颜色拉开，不靠加粗 */
   .section-title {
-    @apply text-2xl font-bold text-slate-900 sm:text-3xl;
+    @apply font-serif text-[1.75rem] font-normal leading-[1.3] tracking-tight text-stone-900 sm:text-[2rem];
+  }
+  /* 页面主标题（首页 hero、内页头图、产品名），Endress 的 h1 是 36/45px 常规字重 */
+  .display-title {
+    @apply font-serif text-[2.125rem] font-normal leading-[1.2] tracking-tight text-stone-900 sm:text-[2.75rem];
+  }
+  /* 卡片：直角 + 可见的灰色描边 + 柔和阴影 */
+  .card {
+    @apply border border-stone-300 bg-white shadow-card;
   }
   .prose-product :where(p, ul, ol, table) {
     @apply mb-4;
@@ -34,12 +99,16 @@
     @apply list-disc pl-6;
   }
   .prose-product :where(img) {
-    @apply my-4 max-w-full rounded;
+    @apply my-4 max-w-full;
   }
   .prose-product :where(table) {
     @apply w-full border-collapse text-sm;
   }
   .prose-product :where(td, th) {
-    @apply border border-slate-200 px-3 py-2;
+    @apply border border-stone-300 px-3 py-2;
+  }
+  /* 表头不换行，否则窄列会把「编码」竖着排 */
+  .prose-product :where(th) {
+    @apply whitespace-nowrap;
   }
 }

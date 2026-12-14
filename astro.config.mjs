@@ -4,6 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
   site: 'https://www.dlhontek.com',
+  image: { service: { entrypoint: 'astro/assets/services/noop' } },
   trailingSlash: 'always',
   build: { format: 'directory' },
   i18n: {
@@ -13,6 +14,7 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
+      filter: (page) => !/\/search\/$/.test(page),
       i18n: { defaultLocale: 'zh', locales: { zh: 'zh-CN', en: 'en-US' } },
     }),
   ],

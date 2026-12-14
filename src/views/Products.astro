@@ -23,7 +23,7 @@ const crumbs = [
 
 <Base lang={lang} title={cat ? cat.name[lang] : t('products.title')} description={cat?.desc[lang]}>
   <PageHero title={cat ? cat.name[lang] : t('products.title')} subtitle={cat?.desc[lang]} crumbs={crumbs} />
-  <section class="container-x py-10">
+  <section class="container-x py-band">
     <ProductGrid lang={lang} products={products} current={category} />
   </section>
 </Base>

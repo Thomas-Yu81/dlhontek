@@ -1,4 +1,4 @@
-export const categoryIds = ['concentration', 'water-quality', 'flow', 'level'] as const;
+export const categoryIds = ['concentration', 'water-quality', 'flow', 'level', 'analyzer'] as const;
 export type CategoryId = (typeof categoryIds)[number];
 
 export interface Category {
@@ -44,6 +44,15 @@ export const categories: Category[] = [
       en: 'Ultrasonic level and level difference meters, high-frequency radar level meters',
     },
     placeholder: '/images/placeholders/level.svg',
+  },
+  {
+    id: 'analyzer',
+    name: { zh: '分析仪表', en: 'Analyzers' },
+    desc: {
+      zh: '在线及便携式过程分析仪表，适用于工业监测与实验室',
+      en: 'Online and portable process analyzers for industrial monitoring and laboratory use',
+    },
+    placeholder: '/images/placeholders/analyzer.svg',
   },
 ];
 

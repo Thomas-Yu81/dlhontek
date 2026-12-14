@@ -1,8 +1,7 @@
 ---
+import { getEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import ProductCard from '../components/ProductCard.astro';
-import { categories } from '../data/categories';
-import { getProducts, productsIn } from '../data/products';
+import { activeCategories, getProducts, productsIn } from '../data/products';
 import { site } from '../data/site';
 import { localePath, useT, type Lang } from '../i18n';
 
@@ -12,50 +11,128 @@ interface Props {
 const { lang } = Astro.props;
 const t = useT(lang);
 const all = await getProducts();
-const featured = all.filter((p) => p.data.featured);
-const why =
-  lang === 'zh'
-    ? [
-        ['源头制造', '自有生产线与检测中心，交期可控、质量可追溯。'],
-        ['选型支持', '工程师一对一选型，提供工况核算与方案图纸。'],
-        ['行业经验', '服务市政水务、污水处理、化工、电力等上千个项目。'],
-        ['完善售后', '全国服务网络，7×24 小时技术响应。'],
-      ]
-    : [
-        ['Direct Manufacturer', 'In-house production & testing for reliable lead times and traceable quality.'],
-        ['Sizing Support', 'One-to-one engineering support with process calculations and drawings.'],
-        ['Industry Experience', 'Thousands of projects in water utilities, wastewater, chemical and power.'],
-        ['After-sales Service', 'Nationwide service network with 24/7 technical response.'],
-      ];
+const categories = activeCategories(all);
+const categoryNames = categories.map((c) => c.name[lang]);
+
+const homeCopy = await getEntry('home', 'home');
+if (!homeCopy) throw new Error('缺少 src/content/pages/home.yaml');
+const why = homeCopy.data.why.map((w) => [w.title[lang], w.desc[lang]] as const);
+
+// 规模数字复用 about.yaml 的 stats，避免同一组数据写两处
+const aboutCopy = await getEntry('about', 'about');
+const stats = (aboutCopy?.data.stats ?? []).map((s) => [s.value[lang], s.label[lang]] as const);
 ---
 
-<Base lang={lang} title={site.slogan[lang]}>
-  <section class="relative overflow-hidden bg-gradient-to-br from-brand-900 via-brand-700 to-brand-500 text-white">
-    <div class="container-x grid items-center gap-10 py-16 md:grid-cols-2 md:py-24">
-      <div>
-        <p class="text-sm font-medium uppercase tracking-widest text-white/70">{site.brand}</p>
-        <h1 class="mt-3 text-3xl font-bold leading-tight sm:text-5xl">{site.slogan[lang]}</h1>
-        <p class="mt-5 max-w-xl text-white/80">
-          {categories.map((c) => c.name[lang]).join(lang === 'zh' ? ' · ' : ' · ')}
+<Base lang={lang} title={site.slogan[lang]} preloadImage="/images/hero-1.webp">
+  {/* 首屏：两张背景图慢速淡入淡出轮播 + 文字覆盖 */}
+  <section class="relative isolate overflow-hidden bg-stone-100">
+    {/* 图1：水处理工厂航拍 */}
+    <picture class="hero-slide hero-slide-1 absolute inset-0">
+      <source srcset="/images/hero-1.webp" type="image/webp" />
+      <img
+        src="/images/hero-1.jpg"
+        alt={lang === 'zh' ? '现代化水处理工厂航拍' : 'Modern water treatment facility aerial view'}
+        width="1536"
+        height="920"
+        loading="eager"
+        fetchpriority="high"
+        decoding="async"
+        class="absolute inset-0 h-full w-full object-cover object-center"
+      />
+    </picture>
+    {/* 图2：主要产品展示。5 秒后才淡入，不和首图抢带宽 */}
+    <picture class="hero-slide hero-slide-2 absolute inset-0">
+      <source srcset="/images/hero-2.webp" type="image/webp" />
+      <img
+        src="/images/hero-2.jpg"
+        alt={lang === 'zh' ? '工业测量仪表产品' : 'Industrial measurement instruments'}
+        width="1536"
+        height="920"
+        loading="lazy"
+        fetchpriority="low"
+        decoding="async"
+        class="absolute inset-0 h-full w-full object-cover object-center"
+      />
+    </picture>
+    {/* 移动端文字占满宽度，用自上而下的白；桌面文字靠左，用自左向右的白。
+        图片本身很亮，蒙版只做过渡和兜底，压太重会把水纹洗掉 */}
+    <div
+      class="absolute inset-0 bg-linear-to-b from-white/80 via-white/50 to-white/10 sm:hidden"
+      aria-hidden="true">
+    </div>
+    <div
+      class="absolute inset-0 hidden bg-linear-to-r from-white/60 via-white/20 to-transparent sm:block"
+      aria-hidden="true">
+    </div>
+
+    <div
+      class="container-x relative flex min-h-[320px] flex-col justify-center py-14 sm:min-h-[clamp(330px,31.5vw,420px)] sm:py-20">
+      <div class="max-w-2xl">
+        <p class="eyebrow text-stone-700">{site.brand} · {site.company[lang]}</p>
+        <h1 class="mt-5 text-balance text-[2.125rem] font-medium leading-[1.2] tracking-tight text-stone-900 sm:text-[2.75rem]">
+          {lang === 'zh' ? (
+            <>浓度计、流量计、液位计<br />与水质分析仪</>
+          ) : (
+            site.slogan[lang]
+          )}
+        </h1>
+        <p class="mt-5 text-base leading-relaxed text-stone-700">
+          {categoryNames.join(' · ')}
         </p>
-        <div class="mt-8 flex flex-wrap gap-3">
-          <a href={localePath(lang, '/products/')} class="btn bg-white text-brand-700 hover:bg-brand-50">
-            {t('btn.all')}
-          </a>
-          <a href={localePath(lang, '/contact/')} class="btn border border-white/60 text-white hover:bg-white/10">
+        <div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+          <a href={localePath(lang, '/products/')} class="btn btn-primary">{t('btn.all')}</a>
+          <a
+            href={localePath(lang, '/contact/')}
+            class="inline-flex items-center gap-1.5 text-sm font-medium text-brand-600 transition hover:text-brand-700"
+          >
             {t('btn.inquiry')}
+            <span aria-hidden="true">→</span>
           </a>
         </div>
       </div>
-      <div class="grid grid-cols-2 gap-4">
+    </div>
+  </section>
+
+  <div class="border-b border-stone-200 bg-white">
+    <dl class="container-x grid grid-cols-2 gap-x-8 gap-y-6 py-10 sm:grid-cols-4">
+      {
+        stats.map(([value, label]) => (
+          <div>
+            <dt class="text-2xl font-bold tabular-nums text-stone-900">{value}</dt>
+            <dd class="mt-1.5 text-xs leading-snug text-stone-500">{label}</dd>
+          </div>
+        ))
+      }
+    </dl>
+  </div>
+
+  {/* 分区背景满幅贯通：底色挂在 section 上，容器只负责内边距 */}
+  <section class="bg-stone-100 py-section">
+    <div class="container-x">
+      <div class="flex items-end justify-between gap-6">
+        <div>
+          <h2 class="section-title">{t('home.categories')}</h2>
+          <p class="mt-2 max-w-2xl text-sm leading-relaxed text-stone-600">{t('home.categoriesDesc', { n: categories.length, names: categoryNames.join(lang === 'zh' ? '、' : ', ') })}</p>
+        </div>
+        <a href={localePath(lang, '/products/')} class="hidden shrink-0 text-sm font-medium text-brand-600 sm:block">
+          {t('btn.all')} →
+        </a>
+      </div>
+      <div class="mt-8 grid gap-4 grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
         {
           categories.map((c) => (
             <a
               href={localePath(lang, `/products/${c.id}/`)}
-              class="rounded-lg bg-white/10 p-4 backdrop-blur transition hover:bg-white/20"
+              class="card group flex flex-col overflow-hidden bg-stone-50 shadow-none transition hover:shadow-card"
             >
-              <img src={c.placeholder} alt="" class="mx-auto h-20 w-20" />
-              <div class="mt-2 text-center text-sm font-medium">{c.name[lang]}</div>
+              <div class="flex flex-1 flex-col p-5">
+                <h3 class="text-sm font-medium text-stone-900 group-hover:text-brand-600">{c.name[lang]}</h3>
+                <p class="mt-1.5 text-xs leading-relaxed text-stone-500 line-clamp-2">{c.desc[lang]}</p>
+                <p class="mt-3 text-xs font-medium text-brand-600">
+                  {t('products.count', { n: productsIn(all, c.id).length })}
+                  <span aria-hidden="true" class="ml-1 inline-block transition group-hover:translate-x-0.5">→</span>
+                </p>
+              </div>
             </a>
           ))
         }
@@ -63,63 +140,59 @@ const why =
     </div>
   </section>
 
-  <section class="container-x py-16">
-    <h2 class="section-title">{t('home.categories')}</h2>
-    <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-      {
-        categories.map((c) => (
-          <a
-            href={localePath(lang, `/products/${c.id}/`)}
-            class="rounded-lg border border-slate-200 p-6 transition hover:border-brand-500 hover:shadow-md"
-          >
-            <img src={c.placeholder} alt="" class="h-14 w-14" />
-            <h3 class="mt-4 font-semibold text-slate-900">{c.name[lang]}</h3>
-            <p class="mt-2 text-sm text-slate-500">{c.desc[lang]}</p>
-            <p class="mt-3 text-xs text-brand-600">
-              {t('products.count', { n: productsIn(all, c.id).length })}
-            </p>
-          </a>
-        ))
-      }
-    </div>
-  </section>
-
-  <section class="bg-slate-50 py-16">
+  {/* 常用产品与底部 CTA 已按需求去掉；why 改为白底，与上方 stone-100 分类带拉开层次 */}
+  <section class="bg-white py-section">
     <div class="container-x">
-      <div class="flex items-end justify-between">
-        <h2 class="section-title">{t('home.featured')}</h2>
-        <a href={localePath(lang, '/products/')} class="text-sm font-medium text-brand-600">{t('btn.all')} →</a>
+      <div class="grid gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:items-start">
+        <div>
+          <h2 class="section-title">{t('home.why')}</h2>
+          <p class="mt-4 text-sm leading-relaxed text-stone-600">{t('home.whyDesc')}</p>
+          <a
+            href={localePath(lang, '/contact/')}
+            class="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-brand-600 hover:text-brand-700"
+          >
+            {t('btn.inquiry')}
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <ul class="grid gap-5 sm:grid-cols-2">
+          {
+            why.map(([title, desc], i) => (
+              <li class="card p-6">
+                <div class="flex h-9 w-9 items-center justify-center bg-brand-600 text-sm font-bold tabular-nums text-white">
+                  {String(i + 1).padStart(2, '0')}
+                </div>
+                <h3 class="mt-4 font-medium text-stone-900">{title}</h3>
+                <p class="mt-2 text-sm leading-relaxed text-stone-600">{desc}</p>
+              </li>
+            ))
+          }
+        </ul>
       </div>
-      <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-        {featured.map((p) => <ProductCard lang={lang} product={p} />)}
-      </div>
-    </div>
-  </section>
-
-  <section class="container-x py-16">
-    <h2 class="section-title">{t('home.why')}</h2>
-    <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-      {
-        why.map(([title, desc], i) => (
-          <div class="rounded-lg border border-slate-200 p-6">
-            <div class="flex h-10 w-10 items-center justify-center rounded-full bg-brand-50 font-bold text-brand-600">
-              {i + 1}
-            </div>
-            <h3 class="mt-4 font-semibold text-slate-900">{title}</h3>
-            <p class="mt-2 text-sm text-slate-500">{desc}</p>
-          </div>
-        ))
-      }
-    </div>
-  </section>
-
-  <section class="bg-brand-600 text-white">
-    <div class="container-x flex flex-col items-center gap-4 py-12 text-center">
-      <h2 class="text-2xl font-bold">{t('home.cta')}</h2>
-      <p class="text-white/80">{t('home.ctaDesc')}</p>
-      <a href={localePath(lang, '/contact/')} class="btn bg-white text-brand-700 hover:bg-brand-50">
-        {t('btn.inquiry')}
-      </a>
     </div>
   </section>
 </Base>
+
+<style>
+  /* 两张 hero 背景图慢速淡入淡出轮播。
+     每张显示约 5 秒，淡入淡出约 1 秒，总周期 12 秒，无限循环。 */
+  .hero-slide {
+    will-change: opacity;
+  }
+  .hero-slide-1 {
+    animation: heroFade1 12s ease-in-out infinite;
+  }
+  .hero-slide-2 {
+    animation: heroFade2 12s ease-in-out infinite;
+  }
+  @keyframes heroFade1 {
+    0%, 42% { opacity: 1; }
+    50%, 92% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+  @keyframes heroFade2 {
+    0%, 42% { opacity: 0; }
+    50%, 92% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+</style>

@@ -31,4 +31,42 @@ const products = defineCollection({
   }),
 });
 
-export const collections = { products };
+// 页面文案：每页一个文件，由 Pages CMS 以「单文件」形式编辑
+const home = defineCollection({
+  loader: glob({ pattern: 'home.yaml', base: './src/content/pages' }),
+  schema: z.object({
+    why: z.array(z.object({ title: localized, desc: localized })),
+  }),
+});
+
+const about = defineCollection({
+  loader: glob({ pattern: 'about.yaml', base: './src/content/pages' }),
+  schema: z.object({
+    paragraphs: localizedList,
+    stats: z.array(z.object({ value: localized, label: localized })),
+  }),
+});
+
+const solutions = defineCollection({
+  loader: glob({ pattern: 'solutions.yaml', base: './src/content/pages' }),
+  schema: z.object({
+    items: z.array(
+      z.object({
+        title: localized,
+        desc: localized,
+        categories: z.array(z.enum(categoryIds)).nullish().transform((v) => v ?? []),
+      }),
+    ),
+  }),
+});
+
+const support = defineCollection({
+  loader: glob({ pattern: 'support.yaml', base: './src/content/pages' }),
+  schema: z.object({
+    services: z.array(z.object({ title: localized, desc: localized })),
+    steps: z.array(z.object({ title: localized, desc: localized })),
+  }),
+});
+
+export const collections = { products, home, about, solutions, support };
+
