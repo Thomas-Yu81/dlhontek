@@ -1,0 +1,112 @@
+model: "HTCN-2000-4FE"
+category: gas
+featured: true
+order: 40
+name:
+  zh: "在线气体探测器四合一"
+  en: "Online Gas Detector Four-in-One"
+summary:
+  zh: "在线气体探测器是一款可对多种气体（有毒有害气体、可燃气体和氧气以及挥发性有机化合物VOC、TVOC）进行连续检测并具有人员跌倒报警功能的智能化高性能检测仪器。可同时检测4种有毒有害气体，传感器可任意组合灵活配置，本安防爆设计，适应不同行业的检测需求。"
+  en: "The online gas detector is an intelligent high-performance detection instrument capable of continuous detection of multiple gases (toxic and harmful gases, combustible gases, oxygen, and volatile organic compounds VOCs, TVOCs) and features a personnel fall alarm function. It can simultaneously detect 4 types of toxic and harmful gases, with sensors freely combinable and flexibly configured. The intrinsically safe explosion-proof design adapts to detection needs in various industries."
+features:
+  zh:
+    - "◆超过70多种即插即用的智能原装进口传感器可供选择，如PID光离子、电化学毒气、氧气、催化燃烧和红外传感器等，传感器任意组合灵活配置"
+    - "◆多个气体传感器之间可独立打开或关闭，有效避免检测气体之间的交叉干扰"
+    - "◆采用嵌入式32位超低功耗微处理器，响应时间短、检测误差小分辨率高"
+    - "◆配置红外遥控器，通过遥控器可进行菜单操作，可实现在危险场合免开盖操作"
+    - "◆智能的温湿度和零点补偿算法，2级至4级以上的目标点全软件自动校准功能"
+    - "◆ 2.31寸彩色高清显示屏，大而清晰的背景光可在任何灯光条件下显示测量信息"
+    - "◆支持ppm和μmol/mol、ppm和mg/m3等浓度属性单位相同之间的切换"
+    - "◆支持中文、英文操作菜单界面切换"
+    - "◆具有数据上传功能，支持Modbus RS485协议和HJ212协议数据上传"
+    - "◆支持内置气泵的泵吸式的检测方式"
+    - "◆一流的机械设计，气室采用军工品质的高强度铝型材，耐磨耐腐蚀，适用于恶劣的工业环境"
+    - "◆自动存储数据，存储间隔可自定义，可存储20万组带日期时间标识的数据，如选配TF存储卡，可存储1000万组以上"
+    - "◆短距离的LoRa无线传输或不限距离的4G无线传输方式都可以通过内置无线模块将实时的检测数据和报警状态传到安全中心（选配）"
+  en:
+    - "◆ Over 70 types of plug-and-play intelligent original imported sensors are available, such as PID photoionization, electrochemical toxic gas, oxygen, catalytic combustion, and infrared sensors, with any combination and flexible configuration."
+    - "◆ Multiple gas sensors can be independently turned on or off to effectively avoid cross-interference between detected gases."
+    - "◆ Embedded 32-bit ultra-low-power microprocessor ensures short response time, small detection error, and high resolution."
+    - "◆ Equipped with an infrared remote control for menu operations, enabling operation without opening the cover in hazardous situations."
+    - "◆ Intelligent temperature, humidity, and zero-point compensation algorithms, with full-software automatic calibration function for target points of level 2 to 4 and above."
+    - "◆ 2.31-inch color high-definition display with large and clear backlight to show measurement information under any lighting conditions."
+    - "◆ Supports switching between concentration units such as ppm and μmol/mol, ppm and mg/m3."
+    - "◆ Supports switching between Chinese and English operation menu interfaces."
+    - "◆ Data upload function, supporting Modbus RS485 protocol and HJ212 protocol data upload."
+    - "◆ Supports pump-suction detection method with built-in air pump."
+    - "◆ First-class mechanical design: the gas chamber uses military-grade high-strength aluminum profiles, wear-resistant and corrosion-resistant, suitable for harsh industrial environments."
+    - "◆ Automatic data storage with customizable storage interval; can store 200,000 sets of data with date and time stamps. If a TF memory card is selected, it can store over 10 million sets."
+    - "◆ Short-distance LoRa wireless transmission or unlimited-distance 4G wireless transmission can transmit real-time detection data and alarm status to the safety center via built-in wireless modules (optional)."
+applications:
+  zh:
+    - "石油、石化、冶金、环保、燃气、消防、市政、化工、船舶、电力、污水处理、应急救援监测等行业"
+  en:
+    - "Oil, petrochemical, metallurgy, environmental protection, gas, fire protection, municipal, chemical, marine, power, wastewater treatment, emergency rescue monitoring, and other industries."
+specs:
+  - label: { zh: "产品名称", en: "Product Name" }
+    value: { zh: "在线气体探测器四合一", en: "Online Gas Detector Four-in-One" }
+  - label: { zh: "产品型号", en: "Product Model" }
+    value: { zh: "HTCN-2000-4FE", en: "HTCN-2000-4FE" }
+  - label: { zh: "检测气体", en: "Detected Gases" }
+    value: { zh: "空气中的可燃气体/有毒有害气体/挥发性有机化合物", en: "Combustible gases / toxic and harmful gases / volatile organic compounds in air" }
+  - label: { zh: "传感器", en: "Sensor" }
+    value: { zh: "电化学、红外、PID光离子、催化燃烧传感器等", en: "Electrochemical, infrared, PID photoionization, catalytic combustion sensors, etc." }
+  - label: { zh: "组合方式", en: "Combination Mode" }
+    value: { zh: "四合一", en: "Four-in-one" }
+  - label: { zh: "采样方式", en: "Sampling Method" }
+    value: { zh: "①扩散式—在线式连续检测，自由扩散式的检测方式；②泵吸式—选配流通式气室转接头和气泵，实现泵吸式检测方式", en: "① Diffusion type—online continuous detection, free diffusion detection method; ② Pump-suction type—optional flow-through gas chamber adapter and air pump to achieve pump-suction detection." }
+  - label: { zh: "示值误差", en: "Indication Error" }
+    value: { zh: "±3% FS（视具体气体类型）", en: "±3% FS (depending on specific gas type)" }
+  - label: { zh: "重复性", en: "Repeatability" }
+    value: { zh: "≤±1%", en: "≤±1%" }
+  - label: { zh: "零点漂移", en: "Zero Drift" }
+    value: { zh: "≤±1%（FS/年）", en: "≤±1% (FS/year)" }
+  - label: { zh: "响应时间", en: "Response Time" }
+    value: { zh: "T90 < 30秒（视具体气体类型）", en: "T90 < 30 seconds (depending on specific gas type)" }
+  - label: { zh: "供电电源", en: "Power Supply" }
+    value: { zh: "24VDC（标准工作电压）、15～28VDC（允许工作电压范围）", en: "24VDC (standard operating voltage), 15～28VDC (allowed operating voltage range)" }
+  - label: { zh: "功耗", en: "Power Consumption" }
+    value: { zh: "< 2.0W（可燃气体，不带声光报警）；< 1.5W（有毒气体，不带声光报警）", en: "< 2.0W (combustible gas, without sound and light alarm); < 1.5W (toxic gas, without sound and light alarm)" }
+  - label: { zh: "报警方式", en: "Alarm Method" }
+    value: { zh: "声光报警，可选配声光报警器，报警声音：> 95dB", en: "Sound and light alarm; optional sound and light alarm device, alarm sound: > 95dB" }
+  - label: { zh: "报警设置", en: "Alarm Settings" }
+    value: { zh: "A1低报警值、A2高报警值可自行设置，也可单独设置TWA、STEL报警值", en: "A1 low alarm value and A2 high alarm value can be set independently; TWA and STEL alarm values can also be set separately." }
+  - label: { zh: "显示屏", en: "Display" }
+    value: { zh: "2.31寸TFT高清彩色显示屏", en: "2.31-inch TFT high-definition color display" }
+  - label: { zh: "背光", en: "Backlight" }
+    value: { zh: "手动，报警时自动", en: "Manual, automatic during alarm" }
+  - label: { zh: "按键", en: "Buttons" }
+    value: { zh: "红外遥控器+四键操作", en: "Infrared remote control + four-button operation" }
+  - label: { zh: "直接读数", en: "Direct Reading" }
+    value: { zh: "测量值", en: "Measured value" }
+  - label: { zh: "数据记录", en: "Data Logging" }
+    value: { zh: "自动存储数据，存储间隔可自定义，可连续存储20万组以上带日期时间数据，选配微型TF16G存储卡，可存储1000万组以上数据", en: "Automatic data storage with customizable storage interval; can continuously store over 200,000 sets of data with date and time; optional micro TF 16G memory card can store over 10 million sets of data." }
+  - label: { zh: "校准", en: "Calibration" }
+    value: { zh: "2级以上的目标点校准功能，可设置校准标定值，一键调零", en: "Target point calibration function of level 2 and above; calibration standard values can be set; one-key zero adjustment." }
+  - label: { zh: "数据下载", en: "Data Download" }
+    value: { zh: "支持RS485串口测量数据下载", en: "Supports RS485 serial port measurement data download" }
+  - label: { zh: "数据上传", en: "Data Upload" }
+    value: { zh: "支持Modbus RS485协议和HJ212协议数据上传", en: "Supports Modbus RS485 protocol and HJ212 protocol data upload" }
+  - label: { zh: "连接螺纹", en: "Connection Thread" }
+    value: { zh: "M20X1.5, NPT3/4内螺纹(可选1/2NPT、G3/4、G1/2）", en: "M20X1.5, NPT3/4 internal thread (optional 1/2NPT, G3/4, G1/2)" }
+  - label: { zh: "防爆标志", en: "Explosion-proof Mark" }
+    value: { zh: "Ex db IIC T6 Gb，Ex tb IIIC T80℃ Db", en: "Ex db IIC T6 Gb, Ex tb IIIC T80℃ Db" }
+  - label: { zh: "防护等级", en: "Protection Class" }
+    value: { zh: "IP66", en: "IP66" }
+  - label: { zh: "操作模式", en: "Operation Mode" }
+    value: { zh: "用户模式、管理员模式2种操作模式可供选择", en: "Two operation modes available: user mode and administrator mode" }
+  - label: { zh: "压力范围", en: "Pressure Range" }
+    value: { zh: "86kPa～106kPa", en: "86kPa～106kPa" }
+  - label: { zh: "温度范围", en: "Temperature Range" }
+    value: { zh: "-20℃～55℃", en: "-20℃～55℃" }
+  - label: { zh: "湿度范围", en: "Humidity Range" }
+    value: { zh: "10%～95%RH（无凝露）", en: "10%～95%RH (non-condensing)" }
+  - label: { zh: "外型尺寸", en: "Dimensions" }
+    value: { zh: "高210mm×宽175mm×厚85mm", en: "Height 210mm × Width 175mm × Thickness 85mm" }
+  - label: { zh: "重量", en: "Weight" }
+    value: { zh: "约1.8Kg （铝合金壳体）", en: "Approx. 1.8Kg (aluminum alloy housing)" }
+  - label: { zh: "执行标准", en: "Standards" }
+    value: { zh: "GB 15322.3-2019，GB/T 3836.1-2021，GB/T 3836.4-2021，JJF 1368-2012，JJF 1363-2019，JJF 1421-2013，JJF 1364-2012，GB/T 4208-2017", en: "GB 15322.3-2019, GB/T 3836.1-2021, GB/T 3836.4-2021, JJF 1368-2012, JJF 1363-2019, JJF 1421-2013, JJF 1364-2012, GB/T 4208-2017" }
+tags: ["RS485", "Modbus", "IP66"]
+images:
+  - "/images/products/htcn-2000-4fe/htcn-2000-4fe-1.jpg"

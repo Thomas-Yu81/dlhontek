@@ -1,0 +1,117 @@
+model: "HT-LUGB"
+category: flow
+featured: false
+order: 60
+name:
+  zh: "涡街流量计"
+  en: "Vortex Flowmeter"
+summary:
+  zh: "涡街流量计基于卡门涡街效应测量流体流量‌，当流体流过管道内的非流线型阻流体时，下游两侧交替产生有规则的旋涡，旋涡频率与流速成正比，通过检测频率即可计算流量。"
+  en: "The vortex flowmeter measures fluid flow based on the Karman vortex street effect. When fluid flows past a non-streamlined bluff body in the pipe, regular vortices are alternately generated on both sides downstream, and the vortex frequency is proportional to the flow velocity; flow rate can be calculated by detecting this frequency."
+features:
+  zh:
+    - "检测元件不接触流体，可靠性高，介质适应性强"
+    - "无可动部件，耐磨损，结构牢固、简单"
+    - "良好的抗震性能"
+    - "允许工作温度范围宽，-40℃～+350℃"
+    - "测量范围宽，准确度高"
+    - "脉冲信号输出或二线制4～20mA电流信号输出"
+  en:
+    - "The sensing element does not contact the fluid, ensuring high reliability and strong medium adaptability"
+    - "No moving parts, wear-resistant, with a sturdy and simple structure"
+    - "Good vibration resistance"
+    - "Wide allowable operating temperature range, -40℃～+350℃"
+    - "Wide measuring range and high accuracy"
+    - "Pulse signal output or two-wire 4～20mA current signal output"
+applications:
+  zh:
+    - "各行业气体、液体、蒸汽流量的计量，也可测量含有微小颗粒、杂质的混浊液体"
+  en:
+    - "Metering of gas, liquid, and steam flow in various industries; also capable of measuring turbid liquids containing fine particles and impurities"
+specs: []
+tags: ["4-20mA", "IP65"]
+images:
+  - "/images/products/ht-lugb/ht-lugb-1.jpg"
+body:
+  zh: |-
+    <h2>技术参数</h2>
+    <table><tbody><tr><td><p>产品型号</p>
+    </td><td colspan="2"><p>HT-LUGB</p>
+    </td></tr><tr><td><p>测量介质</p>
+    </td><td colspan="2"><p>液体、气体、蒸汽(单相介质或可以认为是单相介质)</p>
+    </td></tr><tr><td><p>工作温度</p>
+    </td><td colspan="2"><p>-40℃～+350℃，高于350℃可定制</p>
+    </td></tr><tr><td><p>工作压力</p>
+    </td><td colspan="2"><p>1.6MPa 2.5MPa 4.0MPa(压力4.0MPa以上，需特殊定做)</p>
+    </td></tr><tr><td><p>准确度</p>
+    </td><td colspan="2"><p>1.0级 1.5级，插入式2.5级</p>
+    </td></tr><tr><td><p>量程比</p>
+    </td><td colspan="2"><p>1：8～1：30(参比标况下空气) </p>
+    <p>1：8～1：40(参比常温水)</p>
+    </td></tr><tr><td><p>流量范围</p>
+    </td><td colspan="2"><p>液体0.4～7.0m/s 气体4.0～60.0m/s 蒸汽5.0～70.0m/s</p>
+    </td></tr><tr><td><p>测量管径</p>
+    </td><td colspan="2"><p>DN25--DN300（管道式），DN200--DN1500（插入式）</p>
+    </td></tr><tr><td><p>材 质</p>
+    </td><td colspan="2"><p>1Crl8Ni9Ti</p>
+    </td></tr><tr><td><p>阻力系数</p>
+    </td><td colspan="2"><p>Cd≤2.6</p>
+    </td></tr><tr><td><p>允许振动</p>
+    <p>加速度</p>
+    </td><td colspan="2"><p>≤0.2g</p>
+    </td></tr><tr><td><p>工作电源</p>
+    </td><td colspan="2"><p>24VDC,电池供电</p>
+    </td></tr><tr><td><p>防护等级</p>
+    </td><td colspan="2"><p>IP65</p>
+    </td></tr><tr><td rowspan="3"><p>环境条件</p>
+    </td><td><p>环境温度</p>
+    </td><td><p>-40℃～+55℃(非防爆场所) -20℃～+55℃(防爆场所)</p>
+    </td></tr><tr><td><p>相对湿度</p>
+    </td><td><p>5%--85％</p>
+    </td></tr><tr><td><p>大气压力</p>
+    </td><td><p>86～106kPa</p>
+    </td></tr><tr><td rowspan="2"><p>输出信号</p>
+    </td><td colspan="2"><p>频率脉冲信号2～3000Hz 低电平≤1V 高电平≥6V</p>
+    </td></tr><tr><td colspan="2"><p>二线制4～20mA信号(隔离输出) 负载≤500Ω</p>
+    </td></tr></tbody></table>
+  en: |-
+    <h2>Technical Parameters</h2>
+    <table><tbody><tr><td><p>Product Model</p>
+    </td><td colspan="2"><p>HT-LUGB</p>
+    </td></tr><tr><td><p>Measured Medium</p>
+    </td><td colspan="2"><p>Liquid, gas, steam (single-phase medium or medium that can be regarded as single-phase)</p>
+    </td></tr><tr><td><p>Operating Temperature</p>
+    </td><td colspan="2"><p>-40℃～+350℃; customizable above 350℃</p>
+    </td></tr><tr><td><p>Operating Pressure</p>
+    </td><td colspan="2"><p>1.6MPa 2.5MPa 4.0MPa (pressures above 4.0MPa require special customization)</p>
+    </td></tr><tr><td><p>Accuracy</p>
+    </td><td colspan="2"><p>Class 1.0, Class 1.5; Class 2.5 for insertion type</p>
+    </td></tr><tr><td><p>Turndown Ratio</p>
+    </td><td colspan="2"><p>1:8～1:30 (referenced to air under standard conditions) </p>
+    <p>1:8～1:40 (referenced to water at normal temperature)</p>
+    </td></tr><tr><td><p>Flow Range</p>
+    </td><td colspan="2"><p>Liquid 0.4～7.0m/s Gas 4.0～60.0m/s Steam 5.0～70.0m/s</p>
+    </td></tr><tr><td><p>Measuring Pipe Diameter</p>
+    </td><td colspan="2"><p>DN25--DN300 (inline type), DN200--DN1500 (insertion type)</p>
+    </td></tr><tr><td><p>Material</p>
+    </td><td colspan="2"><p>1Crl8Ni9Ti</p>
+    </td></tr><tr><td><p>Drag Coefficient</p>
+    </td><td colspan="2"><p>Cd≤2.6</p>
+    </td></tr><tr><td><p>Allowable Vibration</p>
+    <p>Acceleration</p>
+    </td><td colspan="2"><p>≤0.2g</p>
+    </td></tr><tr><td><p>Power Supply</p>
+    </td><td colspan="2"><p>24VDC, battery-powered</p>
+    </td></tr><tr><td><p>Protection Class</p>
+    </td><td colspan="2"><p>IP65</p>
+    </td></tr><tr><td rowspan="3"><p>Ambient Conditions</p>
+    </td><td><p>Ambient Temperature</p>
+    </td><td><p>-40℃～+55℃ (non-explosion-proof areas) -20℃～+55℃ (explosion-proof areas)</p>
+    </td></tr><tr><td><p>Relative Humidity</p>
+    </td><td><p>5%--85%</p>
+    </td></tr><tr><td><p>Atmospheric Pressure</p>
+    </td><td><p>86～106kPa</p>
+    </td></tr><tr><td rowspan="2"><p>Output Signal</p>
+    </td><td colspan="2"><p>Frequency pulse signal 2～3000Hz, low level ≤1V, high level ≥6V</p>
+    </td></tr><tr><td colspan="2"><p>Two-wire 4～20mA signal (isolated output), load ≤500Ω</p>
+    </td></tr></tbody></table>

@@ -1,0 +1,88 @@
+model: "HTCN-505"
+category: water-quality
+featured: false
+order: 70
+name:
+  zh: "余氯分析仪"
+  en: "Residual Chlorine Analyzer"
+summary:
+  zh: "电解液和渗透膜把电解池和水样品隔开，渗透膜可以选择性让ClO-穿透；在两个电极之间有一个固定电位差，生成的电流强度可以换算成余氯浓度；"
+  en: "An electrolyte and a permeable membrane separate the electrolytic cell from the water sample; the permeable membrane selectively allows ClO- to pass through. A fixed potential difference is maintained between the two electrodes, and the resulting current can be converted into residual chlorine concentration."
+features:
+  zh:
+    - "高智能化：中文在线余氯分析仪采用高精度AD转换和单片机微处理技术，能完成余氯值测量、pH值测量（选配）、温度测量、等多种功能"
+    - "时间显示：中文在线余氯分析仪内置时钟芯片，可以显示当前时间"
+    - "数据存储：仪器内置的存储芯片，可以保存过去三天的历史数据，方便用户查找"
+    - "高低报警功能：高低报警隔离输出，迟滞量可任意调节"
+    - "抗干扰能力强：采用最新器件，阻抗高达1012Ω；电流输出采用光电耦合隔离技术，抗干扰能力强，实现远传。具有良好的电磁兼容性"
+    - "多参数同时显示：在液晶屏上同时显示时间、pH值、余氯值、温度、输出电流值。采用高亮度的128*64液晶显示模块,醒目且可视距离远"
+    - "RS485通讯接口（选配）：MODBUS RTU通讯协议可方便联入计算机进行监测和通讯"
+    - "工业控制式看门狗：确保仪表不会死机"
+  en:
+    - "High intelligence: The Chinese on-line residual chlorine analyzer uses high-precision AD conversion and single-chip microprocessor technology to perform residual chlorine measurement, pH measurement (optional), temperature measurement, and other functions."
+    - "Time display: The Chinese on-line residual chlorine analyzer has a built-in clock chip that displays the current time."
+    - "Data storage: The instrument's built-in memory chip can save historical data from the past three days for easy user retrieval."
+    - "High/low alarm function: Isolated high/low alarm outputs with freely adjustable hysteresis."
+    - "Strong anti-interference capability: Uses the latest components with impedance up to 1012Ω; the current output uses optocoupler isolation technology for strong anti-interference and remote transmission. Good electromagnetic compatibility."
+    - "Multi-parameter simultaneous display: Simultaneously displays time, pH value, residual chlorine value, temperature, and output current on the LCD. Uses a high-brightness 128*64 LCD module, clear and visible from a distance."
+    - "RS485 communication interface (optional): MODBUS RTU protocol allows easy connection to a computer for monitoring and communication."
+    - "Industrial control watchdog: Ensures the instrument will not freeze."
+applications:
+  zh:
+    - "电力、自来水厂、医院等行业中各种水质的余氯连续监测"
+  en:
+    - "Continuous residual chlorine monitoring of various water qualities in power, water treatment plants, hospitals, and other industries"
+specs:
+  - label: { zh: "产品型号", en: "Product Model" }
+    value: { zh: "HTCN-505", en: "HTCN-505" }
+  - label: { zh: "余氯测量范围", en: "Residual Chlorine Measuring Range" }
+    value: { zh: "0 ～20.00mg/L ，分辨率0.01mg/L；", en: "0 ～20.00mg/L, resolution 0.01mg/L;" }
+  - label: { zh: "余氯测量精度", en: "Residual Chlorine Accuracy" }
+    value: { zh: "±2%", en: "±2%" }
+  - label: { zh: "pH测量范围", en: "pH Measuring Range" }
+    value: { zh: "0～ 14.00pH；分度值：0.01pH ；选配", en: "0～ 14.00pH; resolution: 0.01pH; optional" }
+  - label: { zh: "pH测量精度", en: "pH Accuracy" }
+    value: { zh: "±0.02pH；", en: "±0.02pH;" }
+  - label: { zh: "HCLO测量范围", en: "HCLO Measuring Range" }
+    value: { zh: "0～ 10.00mg/L ，分辨率0.01mg/L；", en: "0～ 10.00mg/L, resolution 0.01mg/L;" }
+  - label: { zh: "HCLO测量精度", en: "HCLO Accuracy" }
+    value: { zh: "±2%", en: "±2%" }
+  - label: { zh: "温度测量范围", en: "Temperature Measuring Range" }
+    value: { zh: "0 ～99.9℃；分度值：0.1℃", en: "0 ～99.9℃; resolution: 0.1℃" }
+  - label: { zh: "温度测量精度", en: "Temperature Accuracy" }
+    value: { zh: "±0.5℃;", en: "±0.5℃;" }
+  - label: { zh: "自动温度补偿范围", en: "Automatic Temperature Compensation Range" }
+    value: { zh: "0 ～99.9℃ , 25℃为基准；", en: "0 ～99.9℃, reference at 25℃;" }
+  - label: { zh: "样品流速", en: "Sample Flow Rate" }
+    value: { zh: "200 to 250 mL/min；", en: "200 to 250 mL/min;" }
+  - label: { zh: "最低检测限", en: "Minimum Detection Limit" }
+    value: { zh: "0.01mg/L；", en: "0.01mg/L;" }
+  - label: { zh: "输入阻抗", en: "Input Impedance" }
+    value: { zh: "≥ 1012 Ω;", en: "≥ 1012 Ω;" }
+  - label: { zh: "电流隔离输出", en: "Isolated Current Output" }
+    value: { zh: "4 ～20mA（负载<750Ω) ;", en: "4 ～20mA (load <750Ω);" }
+  - label: { zh: "输出电流误差", en: "Output Current Error" }
+    value: { zh: "≤±1%FS；", en: "≤±1%FS;" }
+  - label: { zh: "高低报警继电器", en: "High/Low Alarm Relay" }
+    value: { zh: "AC220V、 3A；", en: "AC220V, 3A;" }
+  - label: { zh: "数据储存", en: "Data Storage" }
+    value: { zh: "72个点，三天数据。", en: "72 points, three days of data." }
+  - label: { zh: "RS485通讯接口", en: "RS485 Communication Interface" }
+    value: { zh: "MODBUS RTU协议；隔离（选配）；", en: "MODBUS RTU protocol; isolated (optional);" }
+  - label: { zh: "供电电源", en: "Power Supply" }
+    value: { zh: "AC220V ， 50Hz；可选配DC24V（订货指明）；", en: "AC220V, 50Hz; optional DC24V (specify when ordering);" }
+  - label: { zh: "防护等级", en: "Protection Class" }
+    value: { zh: "IP54；", en: "IP54;" }
+  - label: { zh: "外形尺寸", en: "Dimensions" }
+    value: { zh: "96（长） ×96（宽） × 120（深） mm；", en: "96 (L) ×96 (W) × 120 (D) mm;" }
+  - label: { zh: "开孔尺寸", en: "Cutout Dimensions" }
+    value: { zh: "92 ×92 mm；", en: "92 ×92 mm;" }
+  - label: { zh: "仪器重量", en: "Instrument Weight" }
+    value: { zh: "变送器：0.8kg ；", en: "Transmitter: 0.8kg;" }
+  - label: { zh: "工作条件", en: "Operating Conditions" }
+    value: { zh: "环境温度：0 ～60℃相对湿度：<85%；", en: "Ambient temperature: 0 ～60℃; relative humidity: <85%;" }
+  - label: { zh: "电极线长", en: "Electrode Cable Length" }
+    value: { zh: "标配5米；可配三复合或两复合电极。", en: "Standard 5 meters; available with three-in-one or two-in-one composite electrodes." }
+tags: ["4-20mA", "RS485", "Modbus"]
+images:
+  - "/images/products/htcn-505/htcn-505-1.jpg"

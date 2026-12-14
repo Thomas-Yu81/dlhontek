@@ -1,0 +1,60 @@
+model: "HTDS-200K"
+category: level
+featured: false
+order: 30
+name:
+  zh: "分体式超声波液位计"
+  en: "Split-Type Ultrasonic Level Meter"
+summary:
+  zh: "超声波传感器在微处理器的控制下，发射和接收超声波，并由超声波在空气中的传播时间t来计算超声传感器与被测物之间的距离s，由于声波在空气中的传播速度V是一定的，则根据：s=Vt/2可计算出s，又因为超声传感器与容器的底部的距离S是一定的，则被测液（物）位h=S-s"
+  en: "Under microprocessor control, the ultrasonic sensor transmits and receives ultrasonic waves, and the propagation time t of the ultrasonic wave in air is used to calculate the distance s between the ultrasonic sensor and the measured object. Since the propagation speed V of sound waves in air is constant, s can be calculated according to: s=Vt/2. Also, because the distance S between the ultrasonic sensor and the bottom of the container is constant, the measured liquid (material) level h=S-s"
+features:
+  zh:
+    - "采用SMD技术，提高仪器的可靠性"
+    - "自动功率调整、增益控制、温度补偿"
+    - "先进的检测技术，强大的软件功能适应各种复杂环境"
+    - "具有干扰回波的抑止功能保证测量数据的真实性"
+    - "16位D/A转换，提高电流输出的精度和分辨率"
+    - "传感器可采用聚四氟乙烯材料，用于各种腐蚀性场合"
+  en:
+    - "Adopts SMD technology to improve instrument reliability"
+    - "Automatic power adjustment, gain control, temperature compensation"
+    - "Advanced detection technology and powerful software functions adapt to various complex environments"
+    - "Interference echo suppression function ensures the authenticity of measurement data"
+    - "16-bit D/A conversion improves the accuracy and resolution of current output"
+    - "The sensor can be made of PTFE material for various corrosive applications"
+applications:
+  zh:
+    - "广泛用于各种液体的液位和固体物位测量，同时也可用于测距使用"
+  en:
+    - "Widely used for level measurement of various liquids and solid materials, and can also be used for distance measurement"
+specs:
+  - label: { zh: "产品型号", en: "Product Model" }
+    value: { zh: "HTDS-200K", en: "HTDS-200K" }
+  - label: { zh: "信号输出", en: "Output Signal" }
+    value: { zh: "默认4-20MA（650欧负载，12位D/A）或RS485,HART（选装）", en: "Default 4-20MA (650 ohm load, 12-bit D/A) or RS485, HART (optional)" }
+  - label: { zh: "供电电压", en: "Power Supply" }
+    value: { zh: "AC85-264或DC18-35V或DC110-370V，可定制DC12V供电，整机小于5W", en: "AC85-264 or DC18-35V or DC110-370V, DC12V power supply customizable, whole unit less than 5W" }
+  - label: { zh: "控制", en: "Control" }
+    value: { zh: "可编4路继电器（正常触点容量220V/3A）", en: "Configurable 4-channel relay (normal contact capacity 220V/3A)" }
+  - label: { zh: "量程", en: "Measuring Range" }
+    value: { zh: "5、10、15、20、30、40、50、60米", en: "5, 10, 15, 20, 30, 40, 50, 60 m" }
+  - label: { zh: "精度", en: "Accuracy" }
+    value: { zh: "0.25%(量程<20米), 0.5%(量程>20米)", en: "0.25% (range <20 m), 0.5% (range >20 m)" }
+  - label: { zh: "分辨率", en: "Resolution" }
+    value: { zh: "1mm(量程<20米), 1cm(量程>20米)", en: "1mm (range <20 m), 1cm (range >20 m)" }
+  - label: { zh: "盲区(死区)", en: "Blind Zone (Dead Zone)" }
+    value: { zh: "0.3~1.5米（视仪表量程而定）", en: "0.3~1.5 m (depending on instrument range)" }
+  - label: { zh: "显示类型", en: "Display Type" }
+    value: { zh: "128x64 LCD（中英可切换）", en: "128x64 LCD (Chinese/English switchable)" }
+  - label: { zh: "显示模式", en: "Display Mode" }
+    value: { zh: "液位，距离（空高）", en: "Level, distance (empty height)" }
+  - label: { zh: "过程温度", en: "Process Temperature" }
+    value: { zh: "变送器：-30℃~80℃，传感器：-40℃~80℃", en: "Transmitter: -30℃~80℃, Sensor: -40℃~80℃" }
+  - label: { zh: "防护等级", en: "Protection Class" }
+    value: { zh: "变送器：IP65；传感器：IP68（≤20米）,IP67（>20米）", en: "Transmitter: IP65; Sensor: IP68 (≤20 m), IP67 (>20 m)" }
+  - label: { zh: "故障报警", en: "Fault Alarm" }
+    value: { zh: "有", en: "Yes" }
+tags: ["4-20mA", "RS485", "HART", "IP65", "IP67", "IP68"]
+images:
+  - "/images/products/htds-200k/htds-200k-1.jpg"

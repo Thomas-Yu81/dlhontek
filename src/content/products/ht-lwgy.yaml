@@ -1,0 +1,250 @@
+model: "HT-LWGY"
+category: flow
+featured: false
+order: 50
+name:
+  zh: "涡轮流量计"
+  en: "Turbine Flowmeter"
+summary:
+  zh: "液体涡轮流量计是一种速度式流量仪表，以动量矩守恒原理为基础，流体冲击涡轮叶片使涡轮旋转，涡轮的旋转速度随流量的变化而变化，最终从涡轮的转数计算出流量值。"
+  en: "The liquid turbine flowmeter is a velocity-type flow instrument based on the principle of conservation of angular momentum. The fluid impacts the turbine blades, causing the turbine to rotate; the turbine's rotational speed varies with the flow rate, and the flow value is ultimately calculated from the turbine's revolutions."
+features:
+  zh:
+    - "高精度，一般可达0.5%，最高可达0.2%"
+    - "测量范围大，大中口径可达1：20，小口径为1：10"
+    - "适用范围宽，口径适用于DN4~ DN300"
+    - "具有脉冲频率、4-20mA电流等多种信号输出形式，并配有RS485、HART等多种通讯输出"
+    - "产品不仅可显示体积流量，还能通过设定被测介质密度来显示质量流量"
+  en:
+    - "High accuracy, generally up to 0.5%, and up to 0.2% at maximum"
+    - "Wide measuring range: up to 1:20 for medium and large diameters, 1:10 for small diameters"
+    - "Wide applicability, with diameters from DN4 to DN300"
+    - "Multiple signal outputs such as pulse frequency and 4-20mA current, plus communication outputs such as RS485 and HART"
+    - "The product can display not only volumetric flow but also mass flow by setting the density of the measured medium"
+applications:
+  zh:
+    - "卫生、食品、制药、精细化工、石油等行业"
+    - "可测量无杂质、低粘度(运动粘度在10mm'/s以下)、无强烈腐蚀性液体，防爆型可以直接安装在可燃、易爆场所"
+  en:
+    - "Sanitary, food, pharmaceutical, fine chemical, petroleum and other industries"
+    - "Can measure liquids free of impurities, with low viscosity (kinematic viscosity below 10mm²/s) and without strong corrosiveness; explosion-proof models can be installed directly in flammable and explosive locations"
+specs: []
+tags: ["4-20mA", "RS485", "HART"]
+images:
+  - "/images/products/ht-lwgy/ht-lwgy-1.jpg"
+  - "/images/products/ht-lwgy/ht-lwgy-2.jpg"
+  - "/images/products/ht-lwgy/ht-lwgy-3.jpg"
+  - "/images/products/ht-lwgy/ht-lwgy-4.jpg"
+body:
+  zh: |-
+    <h2>技术参数</h2>
+    <table><tbody><tr><td><p>产品型号</p>
+    </td><td colspan="3"><p>HT-LWGY</p>
+    </td></tr><tr><td><p>执行标准</p>
+    </td><td colspan="3"><p>JB/T9246〜2016《涡轮流量传感器》</p>
+    </td></tr><tr><td><p>适用介质</p>
+    </td><td colspan="3"><p>无杂质、低粘度 、无强烈腐蚀性液体</p>
+    </td></tr><tr><td><p>表体材质</p>
+    </td><td colspan="3"><p>304不锈钢/316不锈钢</p>
+    </td></tr><tr><td rowspan="4"><p>叶轮材质</p>
+    </td><td colspan="3"><p>2Cr13 不锈钢（DN4-DN125）</p>
+    </td></tr><tr><td colspan="3"><p>2205 双相不锈钢（DN4-DN125）</p>
+    </td></tr><tr><td colspan="3"><p>304 轮毂+430 叶片 （DN150~ DN300）</p>
+    </td></tr><tr><td colspan="3"><p>316 轮毂+2205 双相不锈钢（DN150~ DN300）</p>
+    </td></tr><tr><td rowspan="5"><p>过程连接</p>
+    </td><td rowspan="2"><p>螺纹连接型</p>
+    </td><td><p>外螺纹连接</p>
+    </td><td><p>DN4〜DN80</p>
+    </td></tr><tr><td><p>内螺纹连接</p>
+    </td><td><p>DN4〜DN50</p>
+    </td></tr><tr><td rowspan="2"><p>法兰连接型</p>
+    </td><td><p>法兰对接</p>
+    </td><td><p>DN4〜DN300</p>
+    </td></tr><tr><td><p>法兰夹持</p>
+    </td><td><p>DN15〜DN200</p>
+    </td></tr><tr><td><p>卡箍连接</p>
+    </td><td><p>卫生级卡箍连接</p>
+    </td><td><p>DN4〜DN100</p>
+    </td></tr><tr><td><p>工作温度</p>
+    </td><td colspan="3"><p>-40℃ 〜+120℃或-40℃ 〜+150℃</p>
+    </td></tr><tr><td><p>精度等级</p>
+    </td><td colspan="3"><p>1.0级、0.5级、0.3级、0.2级（需定制）</p>
+    </td></tr><tr><td><p>公称压力</p>
+    </td><td colspan="3"><p>PN16〜PN400</p>
+    </td></tr><tr><td><p>环境温度</p>
+    </td><td colspan="3"><p>-20℃ 〜+60℃</p>
+    </td></tr><tr><td><p>相对湿度</p>
+    </td><td colspan="3"><p>5%〜95%</p>
+    </td></tr><tr><td><p>仪表类型</p>
+    </td><td colspan="3"><p>脉冲型，变送器，智能型</p>
+    </td></tr></tbody></table>
+    <h2>测量范围</h2>
+    <table><tbody><tr><td><p><img src="/images/products/ht-lwgy/doc-2.png"></p>
+    </td><td><p><img src="/images/products/ht-lwgy/doc-3.png"></p>
+    </td><td><p><img src="/images/products/ht-lwgy/doc-4.png"></p>
+    </td><td><p><img src="/images/products/ht-lwgy/doc-5.png"></p>
+    </td><td><p><img src="/images/products/ht-lwgy/doc-6.png"></p>
+    </td><td><p><img src="/images/products/ht-lwgy/doc-7.png"></p>
+    </td></tr><tr><td><p>DN4</p>
+    </td><td><p>0.04～0.25</p>
+    </td><td><p>0.04～0.4</p>
+    </td><td><p>DN65</p>
+    </td><td><p>7～70</p>
+    </td><td><p>5～70</p>
+    </td></tr><tr><td><p>DN6</p>
+    </td><td><p>0.1～0.6</p>
+    </td><td><p>0.06～0.6</p>
+    </td><td><p>DN80</p>
+    </td><td><p>10～100</p>
+    </td><td><p>7～100</p>
+    </td></tr><tr><td><p>DN10</p>
+    </td><td><p>0.2～1.2</p>
+    </td><td><p>0.15～1.5</p>
+    </td><td><p>DN100</p>
+    </td><td><p>20～200</p>
+    </td><td><p>10～200</p>
+    </td></tr><tr><td><p>DN15</p>
+    </td><td><p>0.6～6</p>
+    </td><td><p>0.5～5</p>
+    </td><td><p>DN125</p>
+    </td><td><p>25～250</p>
+    </td><td><p>13～250</p>
+    </td></tr><tr><td><p>DN20</p>
+    </td><td><p>0.8～8</p>
+    </td><td><p>0.45～9</p>
+    </td><td><p>DN150</p>
+    </td><td><p>30～300</p>
+    </td><td><p>15~300</p>
+    </td></tr><tr><td><p>DN25</p>
+    </td><td><p>1～10</p>
+    </td><td><p>0.5～10</p>
+    </td><td><p>DN200</p>
+    </td><td><p>80～800</p>
+    </td><td><p>40～800</p>
+    </td></tr><tr><td><p>DN32</p>
+    </td><td><p>1.5～15</p>
+    </td><td><p>0.8～15</p>
+    </td><td><p>DN250</p>
+    </td><td><p>100～1000</p>
+    </td><td><p>/</p>
+    </td></tr><tr><td><p>DN40</p>
+    </td><td><p>2～20</p>
+    </td><td><p>1～20</p>
+    </td><td><p>DN300</p>
+    </td><td><p>120～1200</p>
+    </td><td><p>/</p>
+    </td></tr><tr><td><p>DN50</p>
+    </td><td><p>4～40</p>
+    </td><td><p>2～40</p>
+    </td><td></td><td></td><td></td></tr></tbody></table>
+    <h2>仪表类型</h2>
+    <p><strong> <img alt="" src="/images/products/ht-lwgy/doc-8.png"> <img alt="" src="/images/products/ht-lwgy/doc-9.png"> <img alt="" src="/images/products/ht-lwgy/doc-10.png"></strong></p>
+    <p>涡轮传感器</p>
+    <p>涡轮变送器</p>
+    <p>涡轮流量计</p>
+  en: |-
+    <h2>Technical Parameters</h2>
+    <table><tbody><tr><td><p>Product Model</p>
+    </td><td colspan="3"><p>HT-LWGY</p>
+    </td></tr><tr><td><p>Executive Standard</p>
+    </td><td colspan="3"><p>JB/T9246〜2016《Turbine Flow Sensor》</p>
+    </td></tr><tr><td><p>Applicable Medium</p>
+    </td><td colspan="3"><p>Liquid free of impurities, with low viscosity and without strong corrosiveness</p>
+    </td></tr><tr><td><p>Body Material</p>
+    </td><td colspan="3"><p>304 stainless steel/316 stainless steel</p>
+    </td></tr><tr><td rowspan="4"><p>Impeller Material</p>
+    </td><td colspan="3"><p>2Cr13 stainless steel (DN4-DN125)</p>
+    </td></tr><tr><td colspan="3"><p>2205 duplex stainless steel (DN4-DN125)</p>
+    </td></tr><tr><td colspan="3"><p>304 hub + 430 blades (DN150~DN300)</p>
+    </td></tr><tr><td colspan="3"><p>316 hub + 2205 duplex stainless steel (DN150~DN300)</p>
+    </td></tr><tr><td rowspan="5"><p>Process Connection</p>
+    </td><td rowspan="2"><p>Threaded Type</p>
+    </td><td><p>External Thread</p>
+    </td><td><p>DN4〜DN80</p>
+    </td></tr><tr><td><p>Internal Thread</p>
+    </td><td><p>DN4〜DN50</p>
+    </td></tr><tr><td rowspan="2"><p>Flanged Type</p>
+    </td><td><p>Flange Butt Joint</p>
+    </td><td><p>DN4〜DN300</p>
+    </td></tr><tr><td><p>Flange Clamp</p>
+    </td><td><p>DN15〜DN200</p>
+    </td></tr><tr><td><p>Clamp Connection</p>
+    </td><td><p>Sanitary Clamp Connection</p>
+    </td><td><p>DN4〜DN100</p>
+    </td></tr><tr><td><p>Operating Temperature</p>
+    </td><td colspan="3"><p>-40℃ 〜+120℃ or -40℃ 〜+150℃</p>
+    </td></tr><tr><td><p>Accuracy Class</p>
+    </td><td colspan="3"><p>Class 1.0, Class 0.5, Class 0.3, Class 0.2 (customized)</p>
+    </td></tr><tr><td><p>Nominal Pressure</p>
+    </td><td colspan="3"><p>PN16〜PN400</p>
+    </td></tr><tr><td><p>Ambient Temperature</p>
+    </td><td colspan="3"><p>-20℃ 〜+60℃</p>
+    </td></tr><tr><td><p>Relative Humidity</p>
+    </td><td colspan="3"><p>5%〜95%</p>
+    </td></tr><tr><td><p>Instrument Type</p>
+    </td><td colspan="3"><p>Pulse Type, Transmitter, Smart Type</p>
+    </td></tr></tbody></table>
+    <h2>Measuring Range</h2>
+    <table><tbody><tr><td><p><img src="/images/products/ht-lwgy/doc-2.png"></p>
+    </td><td><p><img src="/images/products/ht-lwgy/doc-3.png"></p>
+    </td><td><p><img src="/images/products/ht-lwgy/doc-4.png"></p>
+    </td><td><p><img src="/images/products/ht-lwgy/doc-5.png"></p>
+    </td><td><p><img src="/images/products/ht-lwgy/doc-6.png"></p>
+    </td><td><p><img src="/images/products/ht-lwgy/doc-7.png"></p>
+    </td></tr><tr><td><p>DN4</p>
+    </td><td><p>0.04～0.25</p>
+    </td><td><p>0.04～0.4</p>
+    </td><td><p>DN65</p>
+    </td><td><p>7～70</p>
+    </td><td><p>5～70</p>
+    </td></tr><tr><td><p>DN6</p>
+    </td><td><p>0.1～0.6</p>
+    </td><td><p>0.06～0.6</p>
+    </td><td><p>DN80</p>
+    </td><td><p>10～100</p>
+    </td><td><p>7～100</p>
+    </td></tr><tr><td><p>DN10</p>
+    </td><td><p>0.2～1.2</p>
+    </td><td><p>0.15～1.5</p>
+    </td><td><p>DN100</p>
+    </td><td><p>20～200</p>
+    </td><td><p>10～200</p>
+    </td></tr><tr><td><p>DN15</p>
+    </td><td><p>0.6～6</p>
+    </td><td><p>0.5～5</p>
+    </td><td><p>DN125</p>
+    </td><td><p>25～250</p>
+    </td><td><p>13～250</p>
+    </td></tr><tr><td><p>DN20</p>
+    </td><td><p>0.8～8</p>
+    </td><td><p>0.45～9</p>
+    </td><td><p>DN150</p>
+    </td><td><p>30～300</p>
+    </td><td><p>15~300</p>
+    </td></tr><tr><td><p>DN25</p>
+    </td><td><p>1～10</p>
+    </td><td><p>0.5～10</p>
+    </td><td><p>DN200</p>
+    </td><td><p>80～800</p>
+    </td><td><p>40～800</p>
+    </td></tr><tr><td><p>DN32</p>
+    </td><td><p>1.5～15</p>
+    </td><td><p>0.8～15</p>
+    </td><td><p>DN250</p>
+    </td><td><p>100～1000</p>
+    </td><td><p>/</p>
+    </td></tr><tr><td><p>DN40</p>
+    </td><td><p>2～20</p>
+    </td><td><p>1～20</p>
+    </td><td><p>DN300</p>
+    </td><td><p>120～1200</p>
+    </td><td><p>/</p>
+    </td></tr><tr><td><p>DN50</p>
+    </td><td><p>4～40</p>
+    </td><td><p>2～40</p>
+    </td><td></td><td></td><td></td></tr></tbody></table>
+    <h2>Instrument Type</h2>
+    <p><strong> <img alt="" src="/images/products/ht-lwgy/doc-8.png"> <img alt="" src="/images/products/ht-lwgy/doc-9.png"> <img alt="" src="/images/products/ht-lwgy/doc-10.png"></strong></p>
+    <p>Turbine Sensor</p>
+    <p>Turbine Transmitter</p>
+    <p>Turbine Flowmeter</p>

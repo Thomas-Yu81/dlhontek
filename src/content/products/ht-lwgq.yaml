@@ -1,0 +1,270 @@
+model: "HT-LWGQ"
+category: gas
+featured: true
+order: 10
+name:
+  zh: "气体涡轮流量计"
+  en: "Gas Turbine Flowmeter"
+summary:
+  zh: "HT-LWGQ系列气体涡轮流量计是一种速度式流量仪表，以动量矩守恒原理为基础，流体冲击涡轮叶片使涡轮旋转，涡轮的旋转速度随流量的变化而变化，最终从涡轮的转数计算出流量值。"
+  en: "The HT-LWGQ series gas turbine flowmeter is a velocity-type flow instrument based on the principle of conservation of angular momentum. The fluid impacts the turbine blades and causes the turbine to rotate; the turbine's rotational speed varies with the flow rate, and the flow value is ultimately calculated from the turbine's revolutions."
+features:
+  zh:
+    - "计量范围宽，产品型号齐全，涵盖DN25-DN400口径"
+    - "准确度高，最高可达1.0级，重复性可达0.15%R"
+    - "仪表具有本安和隔爆功能，防护等级为IP65"
+    - "具有实时数据存储功能，可防止仪表突然掉电时数据丢失，在停电状态下，内部数据可永久性保存"
+    - "可拆卸式全封闭机芯(专利号:ZL201420591807.2)结构，抗杂质能力强，精度高，压损低、互换性好"
+    - "进口仪表专用精密轴承，耐磨性好，稳定程度高，同时提高了仪表的下限灵敏度，降低了始动流量"
+    - "具有脉冲信号、4-20mA信号输出，配有RS485(MODBUS-RTU协议)通讯输出，同时还有1C卡信号输出，可与IC卡预付费系统配套使用，便于贸易结算"
+    - "搭配一体式注油泵，保障轴承长期运转可靠性"
+  en:
+    - "Wide measuring range with a complete range of models, covering DN25-DN400 diameters"
+    - "High accuracy, up to Class 1.0, with repeatability up to 0.15%R"
+    - "The instrument offers intrinsically safe and explosion-proof versions, with protection class IP65"
+    - "Real-time data storage function prevents data loss in the event of a sudden power failure; internal data is permanently retained when power is off"
+    - "Detachable fully enclosed movement (patent no.: ZL201420591807.2) with strong resistance to impurities, high accuracy, low pressure loss and good interchangeability"
+    - "Imported precision bearings specially designed for instruments offer good wear resistance and high stability, while improving the instrument's lower-limit sensitivity and reducing the starting flow rate"
+    - "Pulse signal and 4-20mA signal output, RS485 (MODBUS-RTU protocol) communication output, and IC card signal output for use with IC card prepayment systems, facilitating trade settlement"
+    - "Equipped with an integrated oil injection pump to ensure long-term reliable bearing operation"
+applications:
+  zh:
+    - "城市燃气、石油、化工、电力、冶金等行业的气体测量"
+  en:
+    - "Gas measurement in urban gas, petroleum, chemical, power, metallurgy and other industries"
+specs:
+  - label: { zh: "产品型号", en: "Product Model" }
+    value: { zh: "HT-LWGQ", en: "HT-LWGQ" }
+  - label: { zh: "执行标准", en: "Executive Standard" }
+    value: { zh: "GB/T18940-2003《封闭管道中气体流量的测量-涡轮流量计》", en: "GB/T18940-2003 \"Measurement of Gas Flow in Closed Conduits - Turbine Flowmeters\"" }
+  - label: { zh: "检定规程", en: "Verification Regulation" }
+    value: { zh: "JJG 1037-2008《涡轮流量计检定规程》", en: "JJG 1037-2008 \"Verification Regulation of Turbine Flowmeters\"" }
+  - label: { zh: "适用介质", en: "Applicable Medium" }
+    value: { zh: "天然气、丙烷、丁烷、二氧化碳、氮气等非腐蚀性、中低流速气体介质", en: "Non-corrosive, medium-to-low velocity gas media such as natural gas, propane, butane, carbon dioxide and nitrogen" }
+  - label: { zh: "公称通径", en: "Nominal Diameter" }
+    value: { zh: "DN25~ DN400", en: "DN25~DN400" }
+  - label: { zh: "精度等级", en: "Accuracy Class" }
+    value: { zh: "1.0级，1.5级", en: "Class 1.0, Class 1.5" }
+  - label: { zh: "仪表外壳材质", en: "Meter Housing Material" }
+    value: { zh: "铸造铝合金、304不锈钢、碳钢", en: "Cast aluminum alloy, 304 stainless steel, carbon steel" }
+  - label: { zh: "仪表叶轮材质", en: "Meter Impeller Material" }
+    value: { zh: "铝合金", en: "Aluminum alloy" }
+  - label: { zh: "过程连接方式", en: "Process Connection" }
+    value: { zh: "法兰对接", en: "Flange connection" }
+  - label: { zh: "适用介质温度", en: "Applicable Medium Temperature" }
+    value: { zh: "-25℃ ~+55℃", en: "-25℃ ~+55℃" }
+  - label: { zh: "大气压力", en: "Atmospheric Pressure" }
+    value: { zh: "86kPa-106kPa", en: "86kPa-106kPa" }
+  - label: { zh: "公称压力", en: "Nominal Pressure" }
+    value: { zh: "PN16~ PN63、Class150 ，详见“表4-2”", en: "PN16~PN63, Class150, see \"Table 4-2\" for details" }
+  - label: { zh: "安装环境温度", en: "Installation Ambient Temperature" }
+    value: { zh: "-20℃ ~+60℃", en: "-20℃ ~+60℃" }
+  - label: { zh: "安装环境相对湿度", en: "Installation Ambient Relative Humidity" }
+    value: { zh: "5%~95%", en: "5%~95%" }
+tags: ["4-20mA", "RS485", "Modbus", "IP65"]
+images:
+  - "/images/products/ht-lwgq/ht-lwgq-1.jpg"
+  - "/images/products/ht-lwgq/ht-lwgq-2.jpg"
+  - "/images/products/ht-lwgq/ht-lwgq-3.jpg"
+  - "/images/products/ht-lwgq/ht-lwgq-4.jpg"
+body:
+  zh: |-
+    <h2>测量范围</h2>
+    <table><tbody><tr><td><p>公称通径(mm)</p>
+    </td><td><p>型号规格</p>
+    </td><td><p>量程范围(m³/h)</p>
+    </td><td><p>精度等级</p>
+    </td><td><p>始动流量(m³/h)</p>
+    </td><td><p>最大压损*(kPa)</p>
+    </td></tr><tr><td><p>DN25</p>
+    </td><td><p>S</p>
+    </td><td><p>4～40</p>
+    </td><td rowspan="20"><p>1.5、1.0</p>
+    </td><td><p>≤1.3</p>
+    </td><td><p>1.5</p>
+    </td></tr><tr><td><p>DN40</p>
+    </td><td><p>S</p>
+    </td><td><p>6～65</p>
+    </td><td><p>≤1.3</p>
+    </td><td><p>1.5</p>
+    </td></tr><tr><td rowspan="3"><p>DN50</p>
+    </td><td><p>S1</p>
+    </td><td><p>7～70</p>
+    </td><td><p>≤1.3</p>
+    </td><td><p>0.5</p>
+    </td></tr><tr><td><p>S2</p>
+    </td><td><p>10～100</p>
+    </td><td><p>≤1.6</p>
+    </td><td><p>1.0</p>
+    </td></tr><tr><td><p>S3</p>
+    </td><td><p>16～160</p>
+    </td><td><p>≤2.4</p>
+    </td><td><p>1.0</p>
+    </td></tr><tr><td><p>DN65</p>
+    </td><td><p>S</p>
+    </td><td><p>13～250</p>
+    </td><td><p>≤2.4</p>
+    </td><td><p>1.0</p>
+    </td></tr><tr><td rowspan="2"><p>DN80</p>
+    </td><td><p>S1</p>
+    </td><td><p>13~250</p>
+    </td><td><p>≤3.0</p>
+    </td><td><p>1.0</p>
+    </td></tr><tr><td><p>S2</p>
+    </td><td><p>20～400</p>
+    </td><td><p>≤5.0</p>
+    </td><td><p>1.5</p>
+    </td></tr><tr><td rowspan="2"><p>DN100</p>
+    </td><td><p>S1</p>
+    </td><td><p>20～400</p>
+    </td><td><p>≤4.2</p>
+    </td><td><p>1.0</p>
+    </td></tr><tr><td><p>S2</p>
+    </td><td><p>32～650</p>
+    </td><td><p>≤6.7</p>
+    </td><td><p>1.5</p>
+    </td></tr><tr><td rowspan="3"><p>DN150</p>
+    </td><td><p>S1</p>
+    </td><td><p>32～650</p>
+    </td><td><p>≤10.0</p>
+    </td><td><p>1.0</p>
+    </td></tr><tr><td><p>S2</p>
+    </td><td><p>50～1000</p>
+    </td><td><p>≤11.0</p>
+    </td><td><p>2.0</p>
+    </td></tr><tr><td><p>S3</p>
+    </td><td><p>80～1600</p>
+    </td><td><p>≤12.0</p>
+    </td><td><p>2.0</p>
+    </td></tr><tr><td rowspan="2"><p>DN200</p>
+    </td><td><p>S1</p>
+    </td><td><p>80～1600</p>
+    </td><td></td><td><p>-</p>
+    </td></tr><tr><td><p>S2</p>
+    </td><td><p>130～2500</p>
+    </td><td></td><td><p>-</p>
+    </td></tr><tr><td rowspan="2"><p>DN250</p>
+    </td><td><p>S1</p>
+    </td><td><p>130～2500</p>
+    </td><td></td><td><p>-</p>
+    </td></tr><tr><td><p>S2</p>
+    </td><td><p>200～4000</p>
+    </td><td></td><td><p>-</p>
+    </td></tr><tr><td><p>DN300</p>
+    </td><td><p>S</p>
+    </td><td><p>320～6500</p>
+    </td><td></td><td><p>-</p>
+    </td></tr><tr><td><p>DN350</p>
+    </td><td><p>S</p>
+    </td><td><p>400～8000</p>
+    </td><td></td><td><p>-</p>
+    </td></tr><tr><td><p>DN400</p>
+    </td><td><p>S</p>
+    </td><td><p>650～13000</p>
+    </td><td></td><td><p>-</p>
+    </td></tr></tbody></table>
+    <h2>仪表类型</h2>
+    <p><strong> <img alt="" src="/images/products/ht-lwgq/doc-2.png"> <img alt="" src="/images/products/ht-lwgq/doc-3.png"> <img alt="" src="/images/products/ht-lwgq/doc-4.png"> </strong></p>
+    <p>隔爆温压补偿型</p>
+    <p>不锈钢材质</p>
+    <p>铝合金材质</p>
+  en: |-
+    <h2>Measuring Range</h2>
+    <table><tbody><tr><td><p>Nominal Diameter (mm)</p>
+    </td><td><p>Model Specification</p>
+    </td><td><p>Range (m³/h)</p>
+    </td><td><p>Accuracy Class</p>
+    </td><td><p>Starting Flow Rate (m³/h)</p>
+    </td><td><p>Maximum Pressure Loss* (kPa)</p>
+    </td></tr><tr><td><p>DN25</p>
+    </td><td><p>S</p>
+    </td><td><p>4～40</p>
+    </td><td rowspan="20"><p>1.5, 1.0</p>
+    </td><td><p>≤1.3</p>
+    </td><td><p>1.5</p>
+    </td></tr><tr><td><p>DN40</p>
+    </td><td><p>S</p>
+    </td><td><p>6～65</p>
+    </td><td><p>≤1.3</p>
+    </td><td><p>1.5</p>
+    </td></tr><tr><td rowspan="3"><p>DN50</p>
+    </td><td><p>S1</p>
+    </td><td><p>7～70</p>
+    </td><td><p>≤1.3</p>
+    </td><td><p>0.5</p>
+    </td></tr><tr><td><p>S2</p>
+    </td><td><p>10～100</p>
+    </td><td><p>≤1.6</p>
+    </td><td><p>1.0</p>
+    </td></tr><tr><td><p>S3</p>
+    </td><td><p>16～160</p>
+    </td><td><p>≤2.4</p>
+    </td><td><p>1.0</p>
+    </td></tr><tr><td><p>DN65</p>
+    </td><td><p>S</p>
+    </td><td><p>13～250</p>
+    </td><td><p>≤2.4</p>
+    </td><td><p>1.0</p>
+    </td></tr><tr><td rowspan="2"><p>DN80</p>
+    </td><td><p>S1</p>
+    </td><td><p>13~250</p>
+    </td><td><p>≤3.0</p>
+    </td><td><p>1.0</p>
+    </td></tr><tr><td><p>S2</p>
+    </td><td><p>20～400</p>
+    </td><td><p>≤5.0</p>
+    </td><td><p>1.5</p>
+    </td></tr><tr><td rowspan="2"><p>DN100</p>
+    </td><td><p>S1</p>
+    </td><td><p>20～400</p>
+    </td><td><p>≤4.2</p>
+    </td><td><p>1.0</p>
+    </td></tr><tr><td><p>S2</p>
+    </td><td><p>32～650</p>
+    </td><td><p>≤6.7</p>
+    </td><td><p>1.5</p>
+    </td></tr><tr><td rowspan="3"><p>DN150</p>
+    </td><td><p>S1</p>
+    </td><td><p>32～650</p>
+    </td><td><p>≤10.0</p>
+    </td><td><p>1.0</p>
+    </td></tr><tr><td><p>S2</p>
+    </td><td><p>50～1000</p>
+    </td><td><p>≤11.0</p>
+    </td><td><p>2.0</p>
+    </td></tr><tr><td><p>S3</p>
+    </td><td><p>80～1600</p>
+    </td><td><p>≤12.0</p>
+    </td><td><p>2.0</p>
+    </td></tr><tr><td rowspan="2"><p>DN200</p>
+    </td><td><p>S1</p>
+    </td><td><p>80～1600</p>
+    </td><td></td><td><p>-</p>
+    </td></tr><tr><td><p>S2</p>
+    </td><td><p>130～2500</p>
+    </td><td></td><td><p>-</p>
+    </td></tr><tr><td rowspan="2"><p>DN250</p>
+    </td><td><p>S1</p>
+    </td><td><p>130～2500</p>
+    </td><td></td><td><p>-</p>
+    </td></tr><tr><td><p>S2</p>
+    </td><td><p>200～4000</p>
+    </td><td></td><td><p>-</p>
+    </td></tr><tr><td><p>DN300</p>
+    </td><td><p>S</p>
+    </td><td><p>320～6500</p>
+    </td><td></td><td><p>-</p>
+    </td></tr><tr><td><p>DN350</p>
+    </td><td><p>S</p>
+    </td><td><p>400～8000</p>
+    </td><td></td><td><p>-</p>
+    </td></tr><tr><td><p>DN400</p>
+    </td><td><p>S</p>
+    </td><td><p>650～13000</p>
+    </td><td></td><td><p>-</p>
+    </td></tr></tbody></table>
+    <h2>Instrument Types</h2>
+    <p><strong> <img alt="" src="/images/products/ht-lwgq/doc-2.png"> <img alt="" src="/images/products/ht-lwgq/doc-3.png"> <img alt="" src="/images/products/ht-lwgq/doc-4.png"> </strong></p>
+    <p>Explosion-proof temperature and pressure compensation type</p>
+    <p>Stainless steel material</p>
+    <p>Aluminum alloy material</p>

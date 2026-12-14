@@ -3,75 +3,84 @@ category: concentration
 featured: true
 order: 10
 name:
-  zh: "HT-UPD系列超声波矿浆浓度计"
-  en: "HT-UPD Ultrasonic Slurry Concentration Meter"
+  zh: "超声波矿浆浓度计"
+  en: "Ultrasonic Slurry Concentration Meter"
 summary:
-  zh: "HT-UPD系列超声波矿浆浓度计是为选矿、洗煤、冶金、造纸、污泥处理等过程处理中高浓度浆料监测而设计的在线监测仪表。可以实时在线监测0%至70%的浆料浓度变化并实现相关工艺过程自动控制。"
-  en: "The HT-UPD ultrasonic slurry concentration meter is an online instrument designed for monitoring high-concentration slurries in mineral processing, coal washing, metallurgy, papermaking and sludge treatment. It monitors slurry concentration from 0% to 70% in real time and enables automatic process control."
+  zh: "超声波矿浆浓度计利用水中固体悬浮浮物对超声波的衰减，测量悬浮物浓度；超声波在悬浮物中的衰减与液体中的污泥和悬浮物的浓度有关，根据这一原理超声波矿浆浓度计实现了矿浆和悬浮物浓度的在线测量和监控"
+  en: "The ultrasonic slurry concentration meter uses the attenuation of ultrasound by suspended solids in water to measure the concentration of suspended solids. The attenuation of ultrasound in suspended solids is related to the concentration of sludge and suspended solids in the liquid. Based on this principle, the ultrasonic slurry concentration meter achieves online measurement and monitoring of slurry and suspended solids concentration."
 features:
   zh:
-    - "超声波测量方法，无射线污染，绝对安全"
-    - "超声波发射能量自动调节，能够适应各种测量介质和宽广的量程"
-    - "先进的电路设计和软件算法，能够消除现场干扰，稳定精确测量"
-    - "管道插入式安装或者管道法兰式安装可满足不同现场要求"
-    - "大屏幕液晶显示，可显示趋势线"
-    - "测量单位%或g/l可现场选择"
+    - "适合不同种类矿浆中的悬浮物的测量"
+    - "现场标定简便"
+    - "可输出污泥浓度%或g/l，现场选择"
+    - "管段式为全不锈钢材质，耐腐蚀、抗沾附性更强"
+    - "浸没式传感器为不锈钢焊接结构"
+    - "防护等级：IP68"
+    - "超宽液晶，棒图显示"
+    - "可选2点或3点标定，测量精度高"
+    - "输出电流值（4mA-20mA）与测量浓度值成比例"
+    - "用户可以自由设定继电器的触发值"
+    - "用户可以设定故障报警电流输出值"
     - "中文菜单，操作简便"
-    - "4～20mA隔离电流输出"
+    - "设定参数存贮在EEPROM，断电也能长期保持"
+    - "时间显示，可设时间间隔自动记录浓度变化趋势线"
     - "可选现场总线接口"
-    - "设定限值报警和故障报警继电器输出"
   en:
-    - "Ultrasonic measurement with no radiation, completely safe"
-    - "Automatic adjustment of ultrasonic transmit power for various media and wide ranges"
-    - "Advanced circuitry and algorithms reject field interference for stable, accurate measurement"
-    - "Pipe insertion or flange mounting to suit different sites"
-    - "Large LCD with trend display"
-    - "Unit selectable on site: % or g/L"
-    - "Chinese menu, easy operation"
-    - "Isolated 4-20mA current output"
+    - "Suitable for measuring suspended solids in different types of slurry"
+    - "Simple on-site calibration"
+    - "Output sludge concentration in % or g/L, selectable on site"
+    - "Pipe section type is made of all stainless steel, with stronger corrosion resistance and anti-adhesion"
+    - "Submersible sensor has a stainless steel welded structure"
+    - "Protection class: IP68"
+    - "Ultra-wide LCD with bar graph display"
+    - "Optional 2-point or 3-point calibration for high measurement accuracy"
+    - "Output current (4-20mA) is proportional to the measured concentration value"
+    - "Users can freely set the relay trigger value"
+    - "Users can set the fault alarm current output value"
+    - "Chinese menu for easy operation"
+    - "Set parameters are stored in EEPROM and retained long-term even after power off"
+    - "Time display, with adjustable interval for automatic recording of concentration trend curves"
     - "Optional fieldbus interface"
-    - "Relay outputs for limit and fault alarms"
 applications:
-  zh: []
-  en: []
+  zh:
+    - "工矿企业：洗煤厂、矿山、造纸、电力矿浆浓度、煤浆浓度、灰浆浓度、纸浆浓度等"
+  en:
+    - "Industrial and mining enterprises: coal washing plants, mines, papermaking, power plant slurry concentration, coal slurry concentration, mortar concentration, pulp concentration, etc."
 specs:
-  - label: { zh: "量程", en: "Range" }
-    value: { zh: "0-70%", en: "0-70%" }
+  - label: { zh: "测量范围", en: "Measuring Range" }
+    value: { zh: "矿浆、泥沙:0～60%/0～600g/L，支持定制", en: "Slurry, sediment: 0～60%/0～600g/L, customizable" }
+  - label: { zh: "测量单位", en: "Measurement Unit" }
+    value: { zh: "g/L和%可选", en: "g/L and % selectable" }
+  - label: { zh: "精确度", en: "Accuracy" }
+    value: { zh: "±3%FS，±5%FS", en: "±3%FS, ±5%FS" }
   - label: { zh: "分辨率", en: "Resolution" }
     value: { zh: "0.05%", en: "0.05%" }
-  - label: { zh: "测量精度", en: "Accuracy" }
-    value: { zh: "±3%FS，±5%FS", en: "±3%FS, ±5%FS" }
-  - label: { zh: "功率", en: "Power consumption" }
-    value: { zh: "≤15W", en: "≤15W" }
-  - label: { zh: "显示", en: "Display" }
+  - label: { zh: "重复性", en: "Repeatability" }
+    value: { zh: "±1.0%", en: "±1.0%" }
+  - label: { zh: "功率", en: "Power" }
+    value: { zh: "≤15 W", en: "≤15 W" }
+  - label: { zh: "信号输出", en: "Output Signal" }
+    value: { zh: "4-20mA、负载750Ω", en: "4-20mA, load 750Ω" }
+  - label: { zh: "供电电源", en: "Power Supply" }
+    value: { zh: "AC220V±10%", en: "AC220V±10%" }
+  - label: { zh: "开关输出", en: "Switch Output" }
+    value: { zh: "2个继电器、容量220V/ 2 A", en: "2 relays, capacity 220V/2 A" }
+  - label: { zh: "显示方式", en: "Display" }
     value: { zh: "LCD", en: "LCD" }
-  - label: { zh: "信号输出", en: "Signal output" }
-    value: { zh: "4～20mA，负载上限750Ω", en: "4-20mA, max. load 750Ω" }
-  - label: { zh: "开关输出", en: "Switch output" }
-    value: { zh: "2个继电器、容量220V/2A", en: "2 relays, 220V/2A" }
-  - label: { zh: "防护等级", en: "Protection" }
+  - label: { zh: "传感器·介质温度", en: "Sensor · Medium Temperature" }
+    value: { zh: "0℃～60℃", en: "0℃～60℃" }
+  - label: { zh: "传感器·材质", en: "Sensor · Material" }
+    value: { zh: "316不锈钢线缆：屏蔽双绞线", en: "316 stainless steel, cable: shielded twisted pair" }
+  - label: { zh: "传感器·防护等级", en: "Sensor · Protection Class" }
     value: { zh: "IP68", en: "IP68" }
-  - label: { zh: "工作电源", en: "Power supply" }
-    value: { zh: "220VAC+10%", en: "220VAC+10%" }
-  - label: { zh: "安装方式", en: "Installation" }
-    value: { zh: "浸没式、管段式和插入式", en: "Submersion, spool or insertion" }
-  - label: { zh: "信号线缆", en: "Signal cable" }
-    value: { zh: "10m(标配）可延长", en: "10 m (standard), extendable" }
+  - label: { zh: "传感器·压力", en: "Sensor · Pressure" }
+    value: { zh: "≤7.5 bar", en: "≤7.5 bar" }
+  - label: { zh: "传感器·信号线缆", en: "Sensor · Signal Cable" }
+    value: { zh: "10m（标配）可延长", en: "10m (standard), extendable" }
+  - label: { zh: "传感器·过程连接", en: "Sensor · Process Connection" }
+    value: { zh: "3/4管螺纹", en: "3/4 pipe thread" }
+  - label: { zh: "传感器·安装方式", en: "Sensor · Installation Method" }
+    value: { zh: "浸没式、管段式和插入式", en: "Submersible, pipe section, and insertion types" }
 tags: ["4-20mA", "IP68"]
 images:
   - "/images/products/ht-upd/ht-upd-1.jpg"
-body:
-  zh: |-
-    <h2>安装使用</h2>
-    <p>（1）浸没式安装方式</p>
-    <p>浸没式传感器的最小浸没深度为30cm，或者浸没至取样时通常所达到的深度，并避免强光直射。</p>
-    <p>（2）管道式安装方式</p>
-    <p>管道式传感器有法兰连接安装和插入式安装两种方式，法兰连接安装方式用法兰将传感器管段嵌入管道中；插入式安装直接在原有管道上打孔，将传感器通过底座和球阀插入管道中。</p>
-    <img src="/images/products/ht-upd/ht-upd-2.png" alt="HT-UPD系列超声波矿浆浓度计 安装使用">
-  en: |-
-    <h2>Installation &amp; Use</h2>
-    <p>(1) Submersion installation</p>
-    <p>The submersion sensor must be immersed at least 30 cm deep, or to the depth normally reached when sampling, and kept out of strong direct light.</p>
-    <p>(2) Pipe installation</p>
-    <p>Pipe sensors can be flange-mounted or inserted. Flange mounting fits the sensor spool into the pipeline; insertion mounting drills a hole in the existing pipe and inserts the sensor through a base and ball valve.</p>
-    <img src="/images/products/ht-upd/ht-upd-2.png" alt="HT-UPD Installation &amp; Use">

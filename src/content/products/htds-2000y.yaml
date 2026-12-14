@@ -1,0 +1,62 @@
+model: "HTDS-2000Y"
+category: level
+featured: false
+order: 20
+name:
+  zh: "一体式超声波液位计（增强型）"
+  en: "Integrated Ultrasonic Level Meter (Enhanced)"
+summary:
+  zh: "一体增强型超声波液（物）位计是智能型非接触式液（物）位测量仪表。产品具有自动功率调整，增益控制，温度补偿，采用先进的检测和计算技术，对干扰信号有抑制功能，从而在根本上提高了仪表的测量精度，保证测量结果的真实。"
+  en: "The integrated enhanced ultrasonic liquid (solid) level meter is an intelligent non-contact liquid (solid) level measuring instrument. The product features automatic power adjustment, gain control, temperature compensation, and adopts advanced detection and calculation technology with interference signal suppression, fundamentally improving the measurement accuracy of the instrument and ensuring the authenticity of measurement results."
+features:
+  zh:
+    - "采用SMD技术，提高仪器的可靠性"
+    - "自动功率调整、增益控制、温度补偿"
+    - "先进的检测技术，强大的软件功能适应各种复杂环境"
+    - "具有干扰回波的抑止功能保证测量数据的真实性"
+    - "16位D/A转换，提高电流输出的精度和分辨率"
+    - "传感器可采用聚四氟乙烯材料，用于各种腐蚀性场合"
+    - "中/英文显示，可智能实现管道测量"
+  en:
+    - "Adopts SMD technology to improve instrument reliability"
+    - "Automatic power adjustment, gain control, temperature compensation"
+    - "Advanced detection technology and powerful software functions adapt to various complex environments"
+    - "Interference echo suppression function ensures the authenticity of measurement data"
+    - "16-bit D/A conversion improves the accuracy and resolution of current output"
+    - "The sensor can be made of PTFE material for various corrosive occasions"
+    - "Chinese/English display, intelligently realizes pipeline measurement"
+applications:
+  zh:
+    - "广泛用于各种液体的液位和固体物位测量，同时也可用于测距使用"
+  en:
+    - "Widely used for liquid level and solid level measurement of various liquids, and can also be used for distance measurement"
+specs:
+  - label: { zh: "规格参数", en: "Specifications" }
+    value: { zh: "一体四线；一体两线", en: "Integrated four-wire; integrated two-wire" }
+  - label: { zh: "产品型号", en: "Product Model" }
+    value: { zh: "一体四线：HTDS-2000Y4；一体两线：HTDS-2000Y2", en: "Integrated four-wire: HTDS-2000Y4; integrated two-wire: HTDS-2000Y2" }
+  - label: { zh: "工作电源", en: "Power Supply" }
+    value: { zh: "一体四线：DC-24V, AC-220V/DC12V供电(可定制)；一体两线：DC24V(15-30V)", en: "Integrated four-wire: DC-24V, AC-220V/DC12V power supply (customizable); integrated two-wire: DC24V (15-30V)" }
+  - label: { zh: "信号输出", en: "Output Signal" }
+    value: { zh: "一体四线：4-20mA、RS485，HART(可定制)；一体两线：4—20mA (两线制)", en: "Integrated four-wire: 4-20mA, RS485, HART (customizable); integrated two-wire: 4-20mA (two-wire system)" }
+  - label: { zh: "工作量程", en: "Measuring Range" }
+    value: { zh: "一体四线：0-20m任何段；一体两线：0—20m任何段", en: "Integrated four-wire: 0-20m any section; integrated two-wire: 0-20m any section" }
+  - label: { zh: "控制输出", en: "Control Output" }
+    value: { zh: "一体四线：二路继电器，可编程；一体两线：无", en: "Integrated four-wire: two relays, programmable; integrated two-wire: none" }
+  - label: { zh: "工作盲区", en: "Dead Zone" }
+    value: { zh: "30mm—0.6m", en: "30mm-0.6m" }
+  - label: { zh: "工作压力", en: "Working Pressure" }
+    value: { zh: "常压", en: "Normal pressure" }
+  - label: { zh: "分辨率", en: "Resolution" }
+    value: { zh: "1mm", en: "1mm" }
+  - label: { zh: "精确度", en: "Accuracy" }
+    value: { zh: "0.25%", en: "0.25%" }
+  - label: { zh: "环境温度", en: "Ambient Temperature" }
+    value: { zh: "-25℃—80℃", en: "-25℃-80℃" }
+  - label: { zh: "防护等级", en: "Protection Class" }
+    value: { zh: "IP68(线径7-12mm)", en: "IP68 (cable diameter 7-12mm)" }
+  - label: { zh: "电气接口", en: "Electrical Interface" }
+    value: { zh: "M20 x1.5(线径7-12mm)", en: "M20 x1.5 (cable diameter 7-12mm)" }
+tags: ["4-20mA", "RS485", "HART", "IP68"]
+images:
+  - "/images/products/htds-2000y/htds-2000y-1.jpg"

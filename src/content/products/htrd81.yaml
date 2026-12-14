@@ -1,0 +1,54 @@
+model: "HTRD81"
+category: level
+featured: true
+order: 80
+name:
+  zh: "80G雷达液位计"
+  en: "80G Radar Level Meter"
+summary:
+  zh: "80G雷达物位计采用调频连续波（FMCW）技术。天线发射高频的调频雷达信号，雷达信号的频率线性增加。发射的雷达信号经被测量介质反射后由同一天线接收。在同一时刻，发射信号频率与接收信号频率的频率差与被测距离成正比。采集到的频率差信号，经快速傅里叶变换（FFT）得到反射回波的频谱，并以此计算得出待测目标的距离"
+  en: "The 80G radar level meter uses frequency-modulated continuous wave (FMCW) technology. The antenna transmits a high-frequency frequency-modulated radar signal, and the frequency of the radar signal increases linearly. The transmitted radar signal is reflected by the measured medium and received by the same antenna. At the same moment, the frequency difference between the transmitted signal frequency and the received signal frequency is proportional to the measured distance. The acquired frequency difference signal is processed by fast Fourier transform (FFT) to obtain the spectrum of the reflected echo, and the distance to the target to be measured is calculated from this."
+features:
+  zh:
+    - "80G雷达相对于26G或6G雷达具有频率更高，波长更短，波束角更小，能量更加集中的特点；加上FMCW技术的应用，使其具有以下特点：1.量程大，盲区小"
+    - "波束角小，天线尺寸小，便于安装。受罐体接管尺寸、障碍物影响小"
+    - "测量精度高，抗干扰能力强，可靠性高"
+    - "专利天线（专利号：ZL2019206646326），大量程，多种安装方式"
+  en:
+    - "Compared with 26G or 6G radar, 80G radar has the characteristics of higher frequency, shorter wavelength, smaller beam angle, and more concentrated energy; combined with the application of FMCW technology, it has the following features: 1. Large range, small blind zone"
+    - "Small beam angle, small antenna size, easy to install. Little affected by tank nozzle size and obstacles"
+    - "High measurement accuracy, strong anti-interference capability, high reliability"
+    - "Patented antenna (Patent No.: ZL2019206646326), large range, multiple installation methods"
+applications:
+  zh:
+    - "水利、简单工况"
+  en:
+    - "Water conservancy, simple working conditions"
+specs:
+  - label: { zh: "产品型号", en: "Product Model" }
+    value: { zh: "HTRD81-PBGDGPXBBMD", en: "HTRD81-PBGDGPXBBMD" }
+  - label: { zh: "量程范围", en: "Measuring Range" }
+    value: { zh: "0～30m,0～100m", en: "0～30m,0～100m" }
+  - label: { zh: "测量精度", en: "Accuracy" }
+    value: { zh: "±2mm,±10mm", en: "±2mm,±10mm" }
+  - label: { zh: "天线材料", en: "Antenna Material" }
+    value: { zh: "PP", en: "PP" }
+  - label: { zh: "过程温度", en: "Process Temperature" }
+    value: { zh: "(-40～90)℃", en: "(-40～90)℃" }
+  - label: { zh: "过程压力", en: "Process Pressure" }
+    value: { zh: "(-0.1～0.1)MPa", en: "(-0.1～0.1)MPa" }
+  - label: { zh: "频率范围", en: "Frequency Range" }
+    value: { zh: "80GHz", en: "80GHz" }
+  - label: { zh: "信号输出", en: "Output Signal" }
+    value: { zh: "4～20mA/HART,RS485/MODBUS协议", en: "4～20mA/HART,RS485/MODBUS protocol" }
+  - label: { zh: "工作电源", en: "Power Supply" }
+    value: { zh: "两线制单腔（4～20)mA （12～30）VDC标准型四线制单腔（RS485） （9～27）VDC标准型", en: "Two-wire single chamber (4～20)mA (12～30)VDC standard type; four-wire single chamber (RS485) (9～27)VDC standard type" }
+  - label: { zh: "安装方式", en: "Installation Method" }
+    value: { zh: "GP G型螺纹G1½， MP螺纹M94X2", en: "GP G-type thread G1½, MP thread M94X2" }
+  - label: { zh: "电缆进线", en: "Cable Entry" }
+    value: { zh: "M20x1.5", en: "M20x1.5" }
+  - label: { zh: "防护等级", en: "Protection Class" }
+    value: { zh: "塑料PBT/IP66", en: "Plastic PBT/IP66" }
+tags: ["4-20mA", "RS485", "HART", "Modbus", "IP66"]
+images:
+  - "/images/products/htrd81/htrd81-1.jpg"

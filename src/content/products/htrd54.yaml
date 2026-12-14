@@ -1,0 +1,52 @@
+model: "HTRD54"
+category: level
+featured: false
+order: 70
+name:
+  zh: "导波雷达液位计"
+  en: "Guided Wave Radar Level Meter"
+summary:
+  zh: "导波雷达发出的高频微波脉冲沿着探测组件（钢缆或钢棒）传播，遇到被测介质，由于介电常数突变，引起反射，一部分脉冲能量被反射回来。发射脉冲与反射脉冲的时间间隔与被测介质的距离成正比。"
+  en: "The high-frequency microwave pulses emitted by the guided wave radar propagate along the probe (steel cable or steel rod). When they encounter the measured medium, a sudden change in dielectric constant causes reflection, and part of the pulse energy is reflected back. The time interval between the transmitted pulse and the reflected pulse is proportional to the distance to the measured medium."
+features:
+  zh:
+    - "由于采用了先进的微处理器和独特的Echo Discovery回波处理技术，导波雷达物位计可以应用于各种复杂工况"
+    - "多种过程连接方式及探测组件的型式，使得GD GW5X系列导波雷达物位计适于各种复杂工况及应用场合。如：高温、高压及小介电常数介质等"
+    - "采用脉冲工作方式，导波雷达物位计发射功率极低，可安装于各种金属、非金属容器内，对人体及环境均无伤害"
+  en:
+    - "Thanks to the advanced microprocessor and proprietary Echo Discovery echo processing technology, the guided wave radar level meter can be used in various complex working conditions"
+    - "Multiple process connection methods and probe types make the GD GW5X series guided wave radar level meter suitable for various complex working conditions and applications, such as high temperature, high pressure, and media with low dielectric constant"
+    - "Using pulse operation mode, the guided wave radar level meter has extremely low emission power and can be installed in various metal and non-metal containers, causing no harm to people or the environment"
+applications:
+  zh:
+    - "液体测量，高温高压工况，复杂过程条件"
+  en:
+    - "Liquid measurement, high-temperature and high-pressure conditions, complex process conditions"
+specs:
+  - label: { zh: "产品型号", en: "Product Model" }
+    value: { zh: "HTRD54-PAGPABBMXLX", en: "HTRD54-PAGPABBMXLX" }
+  - label: { zh: "量程范围", en: "Measuring Range" }
+    value: { zh: "缆：30m/棒：6m", en: "Cable: 30m / Rod: 6m" }
+  - label: { zh: "测量精度", en: "Accuracy" }
+    value: { zh: "±3mm,±5mm", en: "±3mm, ±5mm" }
+  - label: { zh: "组件材料", en: "Probe Material" }
+    value: { zh: "不锈钢316L", en: "Stainless Steel 316L" }
+  - label: { zh: "缆/棒直径", en: "Cable/Rod Diameter" }
+    value: { zh: "Φ4mm、Φ6mm/Φ10mm", en: "Φ4mm, Φ6mm / Φ10mm" }
+  - label: { zh: "过程温度", en: "Process Temperature" }
+    value: { zh: "（-40～200）℃", en: "(-40 to 200)°C" }
+  - label: { zh: "过程压力", en: "Process Pressure" }
+    value: { zh: "(-0.1～4)MPa", en: "(-0.1 to 4)MPa" }
+  - label: { zh: "过程连接", en: "Process Connection" }
+    value: { zh: "G1½ / 1½NPT", en: "G1½ / 1½NPT" }
+  - label: { zh: "信号输出", en: "Output Signal" }
+    value: { zh: "4～20mA/HART,", en: "4-20mA/HART," }
+  - label: { zh: "电子组件", en: "Electronic Unit" }
+    value: { zh: "B （4～20）mA/HART两线制（单腔）C （4～20）mA/（22.8～26.4）V DC /HART四线制（两腔）D （198～242）V AC/HART四线制（两腔）E （4～20）mA/（22.8～26.4）V DC /HART两线制（两腔）", en: "B (4-20)mA/HART two-wire (single chamber) C (4-20)mA/(22.8-26.4)V DC/HART four-wire (dual chamber) D (198-242)V AC/HART four-wire (dual chamber) E (4-20)mA/(22.8-26.4)V DC/HART two-wire (dual chamber)" }
+  - label: { zh: "电缆进线", en: "Cable Entry" }
+    value: { zh: "M M20x1.5N ½NPT", en: "M M20x1.5 N ½NPT" }
+  - label: { zh: "防护等级", en: "Protection Class" }
+    value: { zh: "B塑料PBT/IP66A铝ADC12/IP67G不锈钢316L/IP67D铝两腔ADC12/IP67H不锈钢两腔316L/IP67", en: "B Plastic PBT/IP66 A Aluminum ADC12/IP67 G Stainless Steel 316L/IP67 D Aluminum Dual Chamber ADC12/IP67 H Stainless Steel Dual Chamber 316L/IP67" }
+tags: ["4-20mA", "HART", "IP66", "IP67"]
+images:
+  - "/images/products/htrd54/htrd54-1.jpg"

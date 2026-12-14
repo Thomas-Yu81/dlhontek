@@ -3,9 +3,9 @@ items:
       zh: "给水与污水处理"
       en: "Water & Wastewater"
     desc:
-      zh: "曝气池溶解氧、pH/ORP、余氯在线监测，回流污泥、二沉池、浓缩池的污泥浓度与泥水界面测量。"
-      en: "Online DO, pH/ORP and residual chlorine monitoring; sludge concentration and sludge blanket measurement in return sludge, clarifiers and thickeners."
-    categories: [water-quality, concentration]
+      zh: "曝气池溶解氧、pH/ORP、电导率、余氯、浊度在线监测，回流污泥、二沉池、浓缩池的污泥浓度与泥水界面测量，以及泵站、污泥间的硫化氢与甲烷检测。"
+      en: "Online DO, pH/ORP, conductivity, residual chlorine and turbidity monitoring; sludge concentration and sludge blanket measurement in return sludge, clarifiers and thickeners; H2S and methane detection in pump stations and sludge rooms."
+    categories: [water-quality, concentration, gas]
 
   - title:
       zh: "选矿、洗煤与造纸"
@@ -19,14 +19,14 @@ items:
       zh: "石油、化工与电力"
       en: "Oil, Chemical & Power"
     desc:
-      zh: "电磁、涡街、涡轮及超声波流量计，适用于导电液体、蒸汽、气体和腐蚀性介质的流量测量。"
-      en: "Electromagnetic, vortex, turbine and ultrasonic flowmeters for conductive liquids, steam, gas and corrosive media."
-    categories: [flow, water-quality]
+      zh: "电磁、涡街、涡轮及超声波流量计，适用于导电液体、蒸汽、气体和腐蚀性介质的流量测量；气体涡轮流量计、硫化氢与甲烷等有毒可燃气体在线及便携检测。"
+      en: "Electromagnetic, vortex, turbine and ultrasonic flowmeters for conductive liquids, steam, gas and corrosive media; gas turbine flowmeters and online/portable detection of toxic and combustible gases such as H2S and methane."
+    categories: [flow, gas]
 
   - title:
       zh: "水利、供热与环境工程"
       en: "Hydrology, Heating & Environment"
     desc:
-      zh: "明渠流量、河道/水库水位、罐池液位与液位差测量，以及供热管网的超声波热量计量。"
-      en: "Open channel flow, river and reservoir water level, tank level and level difference, and ultrasonic heat metering for heating networks."
+      zh: "明渠流量、河道/水库水位、罐池液位与液位差测量，导波雷达与 80G 雷达液位计适用于复杂工况。"
+      en: "Open channel flow, river and reservoir water level, tank level and level difference measurement, with guided wave and 80 GHz radar level meters for demanding conditions."
     categories: [level, flow]

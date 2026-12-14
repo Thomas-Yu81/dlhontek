@@ -1,0 +1,114 @@
+model: "HTCN-2000-4XE"
+category: gas
+featured: false
+order: 50
+name:
+  zh: "便携式气体探测器"
+  en: "Portable Gas Detector"
+summary:
+  zh: "便携式气体探测器采用高性能智能化气体传感器，是一款可对多种气体（有毒有害气体、可燃气体和氧气以及挥发性有机化合物VOC、TVOC）进行连续检测并具有人员跌倒报警功能的智能化高性能检测仪器。可同时检测1-7种有毒有害气体，传感器可任意组合灵活配置，本安防爆设计，适应不同行业的检测需求。"
+  en: "The portable gas detector uses high-performance intelligent gas sensors and is an intelligent high-performance detection instrument capable of continuous detection of multiple gases (toxic and harmful gases, combustible gases, oxygen, and volatile organic compounds VOC, TVOC) with a personnel fall alarm function. It can simultaneously detect 1-7 toxic and harmful gases, and sensors can be freely combined and flexibly configured. Intrinsically safe explosion-proof design adapts to the detection needs of different industries."
+features:
+  zh:
+    - "超过70多种即插即用的高性能智能化传感器可供选择，如PID光离子、电化学毒气、氧气、催化燃烧和红外传感器等，传感器任意组合灵活配置"
+    - "多个气体传感器之间可独立打开或关闭，有效避免检测气体之间的交叉干扰"
+    - "内置温湿度传感器，实时显示环境温、湿度（选配）"
+    - "主动泵吸式，响应时间短、采用嵌入式32位超低功耗微处理器，检测误差小分辨率高"
+    - "智能的温湿度和零点补偿算法，2级至4级以上的目标点全软件自动校准功能"
+    - "31寸高清彩色显示屏，大而清晰的背景光可在任何灯光条件下显示测量信息"
+    - "支持ppm和μmol/mol、ppm和mg/m3等浓度属性单位相同之间的切换"
+    - "支持中文、英文操作菜单界面切换"
+    - "一流的机械设计，高强度耐磨聚碳酸酯外壳，防水防腐防电磁辐射"
+    - "自动存储数据，存储间隔可自定义，可存储20万组带日期时间标识的数据，如选配微型TF存储卡，可存储1000万组以上"
+    - "支持USB测量数据下载"
+    - "支持微型便携式打印机蓝牙无线打印（选配）"
+    - "短距离的LORA无线传输或不限距离的4G无线信号传输方式都可以通过内置无线模块将实时的检测数据和报警状态传到安全中心（选配）"
+  en:
+    - "More than 70 types of plug-and-play high-performance intelligent sensors are available, such as PID photoionization, electrochemical toxic gas, oxygen, catalytic combustion and infrared sensors, with sensors freely combined and flexibly configured"
+    - "Multiple gas sensors can be independently turned on or off to effectively avoid cross-interference between detected gases"
+    - "Built-in temperature and humidity sensor, real-time display of ambient temperature and humidity (optional)"
+    - "Active pump-sampling, short response time, embedded 32-bit ultra-low-power microprocessor, small detection error and high resolution"
+    - "Intelligent temperature/humidity and zero-point compensation algorithms, 2-level to 4-level and above target-point full-software automatic calibration function"
+    - "31-inch high-definition color display, large and clear backlight displays measurement information under any lighting conditions"
+    - "Supports switching between concentration units such as ppm and μmol/mol, ppm and mg/m3"
+    - "Supports switching between Chinese and English operation menu interfaces"
+    - "First-class mechanical design, high-strength wear-resistant polycarbonate housing, waterproof, corrosion-proof and electromagnetic radiation-proof"
+    - "Automatic data storage, customizable storage interval, can store 200,000 sets of date- and time-stamped data; if a micro TF memory card is selected, more than 10 million sets can be stored"
+    - "Supports USB measurement data download"
+    - "Supports Bluetooth wireless printing with a micro portable printer (optional)"
+    - "Short-range LORA wireless transmission or unlimited-distance 4G wireless signal transmission can transmit real-time detection data and alarm status to the safety center via built-in wireless modules (optional)"
+applications:
+  zh:
+    - "石油、石化、冶金、环保、燃气、消防、市政、化工、船舶、电力、污水处理、应急救援监测等行业"
+  en:
+    - "Petroleum, petrochemical, metallurgy, environmental protection, gas, fire protection, municipal, chemical, marine, power, wastewater treatment, emergency rescue monitoring and other industries"
+specs:
+  - label: { zh: "产品名称", en: "Product Name" }
+    value: { zh: "便携式气体探测器", en: "Portable Gas Detector" }
+  - label: { zh: "产品型号", en: "Product Model" }
+    value: { zh: "HTCN-2000-4XE", en: "HTCN-2000-4XE" }
+  - label: { zh: "检测气体", en: "Detected Gases" }
+    value: { zh: "可燃：0-100%LEL&0.1%LEL，催化燃烧原理；氧气：0-30%VOL&0.1%VOL，电化学原理；一氧化碳：0-1000PPM&1PPM，电化学原理；硫化氢：0-100PPM&0.1PPM，电化学原理", en: "Combustible: 0-100%LEL & 0.1%LEL, catalytic combustion principle; Oxygen: 0-30%VOL & 0.1%VOL, electrochemical principle; Carbon monoxide: 0-1000PPM & 1PPM, electrochemical principle; Hydrogen sulfide: 0-100PPM & 0.1PPM, electrochemical principle" }
+  - label: { zh: "传感器", en: "Sensor" }
+    value: { zh: "电化学、红外、PID光离子、催化燃烧传感器，半导体，任意组合，灵活配置", en: "Electrochemical, infrared, PID photoionization, catalytic combustion sensors, semiconductor, freely combined and flexibly configured" }
+  - label: { zh: "组合方式", en: "Combination" }
+    value: { zh: "四合一", en: "Four-in-one" }
+  - label: { zh: "采样方式", en: "Sampling Method" }
+    value: { zh: "主动泵吸式，内置气泵可独立打开或关闭", en: "Active pump-sampling, built-in pump can be independently turned on or off" }
+  - label: { zh: "示值误差", en: "Indication Error" }
+    value: { zh: "±3% FS（视具体气体类型）", en: "±3% FS (depending on specific gas type)" }
+  - label: { zh: "重复性", en: "Repeatability" }
+    value: { zh: "≤±1%", en: "≤±1%" }
+  - label: { zh: "零点漂移", en: "Zero Drift" }
+    value: { zh: "≤±1%（FS/年）", en: "≤±1% (FS/year)" }
+  - label: { zh: "响应时间", en: "Response Time" }
+    value: { zh: "T90 < 30秒（视具体气体类型）", en: "T90 < 30s (depending on specific gas type)" }
+  - label: { zh: "主体材质", en: "Main Material" }
+    value: { zh: "高强度耐磨聚碳酸酯PC+不锈钢", en: "High-strength wear-resistant polycarbonate PC + stainless steel" }
+  - label: { zh: "供电电源", en: "Power Supply" }
+    value: { zh: "可充电大容量锂电池，泵吸四合一组合连续工作时间≥18小时", en: "Rechargeable large-capacity lithium battery, continuous working time ≥18 hours for pump-sampling four-in-one combination" }
+  - label: { zh: "充电器", en: "Charger" }
+    value: { zh: "USB充电器，通用Micro-USB充电接口", en: "USB charger, universal Micro-USB charging interface" }
+  - label: { zh: "报警方式", en: "Alarm Method" }
+    value: { zh: "声音报警，LED光报警，振动报警，人员跌倒报警", en: "Sound alarm, LED light alarm, vibration alarm, personnel fall alarm" }
+  - label: { zh: "声音强度", en: "Sound Intensity" }
+    value: { zh: "95dB@10cm", en: "95dB@10cm" }
+  - label: { zh: "报警设置", en: "Alarm Settings" }
+    value: { zh: "A1低报警值、A2高报警值可自行设置，也可单独设置TWA、STEL报警值", en: "A1 low alarm value and A2 high alarm value can be set independently; TWA and STEL alarm values can also be set separately" }
+  - label: { zh: "显示屏", en: "Display" }
+    value: { zh: "2.31寸TFT高清彩色显示屏", en: "2.31-inch TFT high-definition color display" }
+  - label: { zh: "背光", en: "Backlight" }
+    value: { zh: "手动，报警时自动", en: "Manual, automatic during alarm" }
+  - label: { zh: "按键", en: "Keys" }
+    value: { zh: "7键导航键", en: "7-key navigation keys" }
+  - label: { zh: "直接读数", en: "Direct Reading" }
+    value: { zh: "测量值，数据记录状态，泵工作状态，环境温度、湿度", en: "Measured value, data logging status, pump working status, ambient temperature and humidity" }
+  - label: { zh: "数据记录", en: "Data Logging" }
+    value: { zh: "自动存储数据，存储间隔可自定义，可连续存储20万组以上带日期时间数据，选配微型TF16G存储卡，可存储1000万组以上数据", en: "Automatic data storage, customizable storage interval, continuous storage of more than 200,000 sets of date- and time-stamped data; optional micro TF 16G memory card stores more than 10 million sets of data" }
+  - label: { zh: "数据传输", en: "Data Transmission" }
+    value: { zh: "支持USB数据下载及传输；支持4G无线传输或短距离LORA无线传输（选配）", en: "Supports USB data download and transmission; supports 4G wireless transmission or short-range LORA wireless transmission (optional)" }
+  - label: { zh: "数据打印", en: "Data Printing" }
+    value: { zh: "支持微型便携式数据打印机蓝牙无线打印", en: "Supports Bluetooth wireless printing with a micro portable data printer" }
+  - label: { zh: "校准", en: "Calibration" }
+    value: { zh: "2级至4级以上的目标点校准功能，可设置校准标定值，一键调零", en: "2-level to 4-level and above target-point calibration function, settable calibration values, one-key zero adjustment" }
+  - label: { zh: "防爆标志", en: "Explosion-proof Mark" }
+    value: { zh: "Ex ia IIC T4 Ga", en: "Ex ia IIC T4 Ga" }
+  - label: { zh: "防护等级", en: "Protection Class" }
+    value: { zh: "IP66", en: "IP66" }
+  - label: { zh: "操作模式", en: "Operation Mode" }
+    value: { zh: "用户模式、管理员模式2种操作模式可供选择", en: "Two operation modes available: User Mode and Administrator Mode" }
+  - label: { zh: "压力范围", en: "Pressure Range" }
+    value: { zh: "86kPa～106kPa", en: "86kPa～106kPa" }
+  - label: { zh: "温度范围", en: "Temperature Range" }
+    value: { zh: "-40℃～+70℃；（更高温度、湿度检测环境可选配我司的高温采样探针）", en: "-40℃～+70℃; (for higher temperature and humidity detection environments, our high-temperature sampling probe is optional)" }
+  - label: { zh: "湿度范围", en: "Humidity Range" }
+    value: { zh: "10%～95%RH（无凝露）", en: "10%～95%RH (non-condensing)" }
+  - label: { zh: "外型尺寸", en: "Dimensions" }
+    value: { zh: "宽80mm×高190mm×厚58mm", en: "Width 80mm × Height 190mm × Thickness 58mm" }
+  - label: { zh: "重量", en: "Weight" }
+    value: { zh: "约0.52Kg （视具体配置）", en: "Approx. 0.52Kg (depending on specific configuration)" }
+  - label: { zh: "执行标准", en: "Standards" }
+    value: { zh: "GB 15322.3-2019，GB/T 3836.1-2021，GB/T 3836.4-2021，JJF 1368-2012，JJF 1363-2019，JJF 1421-2013，JJF 1364-2012，GB/T 4208-2017", en: "GB 15322.3-2019, GB/T 3836.1-2021, GB/T 3836.4-2021, JJF 1368-2012, JJF 1363-2019, JJF 1421-2013, JJF 1364-2012, GB/T 4208-2017" }
+tags: ["IP66"]
+images:
+  - "/images/products/htcn-2000-4xe/htcn-2000-4xe-1.jpg"

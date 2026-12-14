@@ -1,0 +1,58 @@
+model: "HTCN-503"
+category: water-quality
+featured: false
+order: 50
+name:
+  zh: "电导率仪"
+  en: "Conductivity Meter"
+summary:
+  zh: "HTCN-503具有测量精确、环境适应性强、清晰的显示、操作简单等特点，可广泛应用于火电、化工化肥、冶金、环保、制药、生化、食品和自来水等场合。"
+  en: "The HTCN-503 features accurate measurement, strong environmental adaptability, clear display, and simple operation. It is widely used in thermal power, chemical fertilizer, metallurgy, environmental protection, pharmaceutical, biochemical, food, and tap water applications."
+features:
+  zh:
+    - "高精度的AD转换技术，精度高，重复性好"
+    - "采用两点校正法，可纠正传感器误差"
+    - "内置芯片，记录历史数据和显示当前时间"
+    - "高清的液晶显示,精致的外观"
+  en:
+    - "High-precision AD conversion technology for high accuracy and good repeatability"
+    - "Two-point calibration method corrects sensor errors"
+    - "Built-in chip records historical data and displays current time"
+    - "High-definition LCD display with refined appearance"
+applications:
+  zh: []
+  en: []
+specs:
+  - label: { zh: "型号", en: "Model" }
+    value: { zh: "HTCN-503", en: "HTCN-503" }
+  - label: { zh: "测量范围", en: "Measuring Range" }
+    value: { zh: "0.01～20μS/cm（配0.01电极）；；0.1～200μS/cm（配0.1电极） ；；1.0～2000μS/cm（配1.0电极）；；10.0μS/cm～20.0mS/cm（配10.0电极）；", en: "0.01～20μS/cm (with 0.01 electrode);;0.1～200μS/cm (with 0.1 electrode);;1.0～2000μS/cm (with 1.0 electrode);;10.0μS/cm～20.0mS/cm (with 10.0 electrode);" }
+  - label: { zh: "稳定性", en: "Stability" }
+    value: { zh: "±0.02pH/24h", en: "±0.02pH/24h" }
+  - label: { zh: "基本误差", en: "Basic Error" }
+    value: { zh: "电子单元：电导率±0.5%FS，温度±0.5℃(0～60℃)；；仪器：电导率±1.0% FS，温度±1.0℃(0～60℃)；", en: "Electronic unit: conductivity ±0.5%FS, temperature ±0.5℃ (0～60℃);;Instrument: conductivity ±1.0% FS, temperature ±1.0℃ (0～60℃);" }
+  - label: { zh: "信号输出", en: "Output Signal" }
+    value: { zh: "4-20mA输出", en: "4-20mA output" }
+  - label: { zh: "显示方式", en: "Display" }
+    value: { zh: "高清液晶显示", en: "High-definition LCD display" }
+  - label: { zh: "重复性", en: "Repeatability" }
+    value: { zh: "±0.02pH", en: "±0.02pH" }
+  - label: { zh: "环境温度", en: "Ambient Temperature" }
+    value: { zh: "0-60℃", en: "0-60℃" }
+  - label: { zh: "数据储存", en: "Data Storage" }
+    value: { zh: "60个点，2天数据", en: "60 points, 2 days data" }
+  - label: { zh: "继电器", en: "Relay" }
+    value: { zh: "双路继电器，容量AC220V、3A", en: "Dual relay, capacity AC220V, 3A" }
+  - label: { zh: "电源", en: "Power Supply" }
+    value: { zh: "AC220V±22V ，50±1Hz；可选配DC24V±2.4V；", en: "AC220V±22V, 50±1Hz; optional DC24V±2.4V;" }
+  - label: { zh: "外型尺寸", en: "Dimensions" }
+    value: { zh: "96×96×110mm", en: "96×96×110mm" }
+  - label: { zh: "重量", en: "Weight" }
+    value: { zh: "800g", en: "800g" }
+  - label: { zh: "防护等级", en: "Protection Class" }
+    value: { zh: "IP54", en: "IP54" }
+  - label: { zh: "电缆长度", en: "Cable Length" }
+    value: { zh: "标配5米，可配三复合电极或两复合电极", en: "Standard 5 meters, can be equipped with three-composite electrode or two-composite electrode" }
+tags: ["4-20mA"]
+images:
+  - "/images/products/htcn-503/htcn-503-1.jpg"

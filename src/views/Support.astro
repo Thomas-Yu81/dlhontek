@@ -15,6 +15,9 @@ const copy = await getEntry('support', 'support');
 if (!copy) throw new Error('缺少 src/content/pages/support.yaml');
 const services = copy.data.services.map((s) => ({ title: s.title[lang], desc: s.desc[lang] }));
 const steps = copy.data.steps.map((s) => ({ title: s.title[lang], desc: s.desc[lang] }));
+const commitments = copy.data.commitments.map((c) => [c.value[lang], c.label[lang]] as const);
+const flow = copy.data.flow;
+const L = (x: { zh: string; en: string }) => x[lang];
 ---
 
 <Base lang={lang} title={t('nav.support')} description={t('support.servicesDesc')}>
@@ -23,6 +26,21 @@ const steps = copy.data.steps.map((s) => ({ title: s.title[lang], desc: s.desc[l
     subtitle={t('support.lead')}
     crumbs={[{ href: localePath(lang, '/'), label: t('nav.home') }]}
   />
+
+  {
+    commitments.length > 0 && (
+      <section class="border-b border-stone-200 bg-stone-100" aria-label={t('support.commit')}>
+        <dl class="container-x grid grid-cols-2 gap-x-8 gap-y-6 py-10 sm:grid-cols-4">
+          {commitments.map(([v, l]) => (
+            <div>
+              <dt class="text-2xl font-bold tabular-nums text-brand-600 sm:text-3xl">{v}</dt>
+              <dd class="mt-1.5 text-xs leading-snug text-stone-600">{l}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+    )
+  }
 
   <section class="bg-white py-section">
     <div class="container-x">
@@ -43,6 +61,45 @@ const steps = copy.data.steps.map((s) => ({ title: s.title[lang], desc: s.desc[l
       </div>
     </div>
   </section>
+
+  {
+    flow && (
+      <section class="border-t border-stone-200 bg-white py-section">
+        <div class="container-x">
+          <h2 class="section-title">{t('support.flow')}</h2>
+          <p class="mt-2 max-w-2xl text-sm leading-relaxed text-stone-600">{t('support.flowDesc')}</p>
+          {/* 流程图用 HTML 重绘：桌面端横向分支，手机端纵向堆叠 */}
+          <div class="flow mt-10">
+            <div class="flex justify-center">
+              <div class="flow-root-node">{L(flow.root)}</div>
+            </div>
+            <div class="flow-branches">
+              {flow.branches.map((b) => (
+                <div class="flow-branch" style={b.children.length ? `--span:${b.children.length}` : undefined}>
+                  <div class="flow-node flow-node-head">{L(b.title)}</div>
+                  {b.steps.map((s) => (
+                    <div class="flow-node">{L(s)}</div>
+                  ))}
+                  {b.children.length > 0 && (
+                    <div class="flow-children">
+                      {b.children.map((c) => (
+                        <div class="flow-branch">
+                          <div class="flow-node flow-node-head">{L(c.title)}</div>
+                          {c.steps.map((s) => (
+                            <div class="flow-node">{L(s)}</div>
+                          ))}
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+    )
+  }
 
   {/* 流程用顶部粗线代替卡片，和上面的服务卡片区分开 */}
   <section class="border-t border-stone-200 bg-stone-100 py-section">
@@ -76,3 +133,77 @@ const steps = copy.data.steps.map((s) => ({ title: s.title[lang], desc: s.desc[l
     </div>
   </section>
 </Base>
+
+<style>
+  @reference '../styles/global.css';
+  .flow-root-node {
+    @apply border-2 border-stone-900 bg-stone-900 px-10 py-3 font-medium text-white;
+  }
+  .flow-node {
+    @apply relative w-full border border-stone-300 bg-white px-3 py-2.5 text-center text-sm text-stone-700;
+  }
+  .flow-node-head {
+    @apply border-brand-600 bg-brand-600 font-medium text-white;
+  }
+  /* 节点之间的向下箭头 */
+  .flow-node + .flow-node,
+  .flow-children {
+    @apply mt-8;
+  }
+  .flow-node + .flow-node::before,
+  .flow-children > .flow-branch > .flow-node-head::before,
+  .flow-branches > .flow-branch > .flow-node-head::before {
+    content: '';
+    @apply absolute bottom-full left-1/2 h-8 border-l border-stone-400;
+  }
+  .flow-node + .flow-node::after,
+  .flow-children > .flow-branch > .flow-node-head::after,
+  .flow-branches > .flow-branch > .flow-node-head::after {
+    content: '';
+    @apply absolute bottom-full left-1/2 -ml-[5px] border-x-[5px] border-t-[6px] border-x-transparent border-t-stone-400;
+  }
+  .flow-branches {
+    @apply mt-8 grid gap-10;
+  }
+  .flow-branch {
+    @apply flex flex-col items-stretch;
+  }
+  .flow-children {
+    @apply grid gap-8 sm:grid-cols-2;
+  }
+  @media (min-width: 64rem) {
+    .flow-branches {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      @apply relative gap-8 border-t border-stone-400 pt-0;
+    }
+    .flow-branches > .flow-branch {
+      @apply pt-8;
+      grid-column: span var(--span, 1);
+    }
+    .flow-branches > .flow-branch > .flow-node-head::before,
+    .flow-branches > .flow-branch > .flow-node-head::after {
+      @apply hidden;
+    }
+    .flow-branches > .flow-branch {
+      @apply relative;
+    }
+    .flow-branches > .flow-branch::before {
+      content: '';
+      @apply absolute top-0 left-1/2 h-8 border-l border-stone-400;
+    }
+    .flow-children {
+      @apply relative border-t border-stone-400 pt-0;
+    }
+    .flow-children > .flow-branch {
+      @apply relative pt-8;
+    }
+    .flow-children > .flow-branch > .flow-node-head::before,
+    .flow-children > .flow-branch > .flow-node-head::after {
+      @apply hidden;
+    }
+    .flow-children > .flow-branch::before {
+      content: '';
+      @apply absolute top-0 left-1/2 h-8 border-l border-stone-400;
+    }
+  }
+</style>

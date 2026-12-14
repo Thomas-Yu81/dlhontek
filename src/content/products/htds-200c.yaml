@@ -1,0 +1,70 @@
+model: "HTDS-200C"
+category: level
+featured: false
+order: 50
+name:
+  zh: "超声波液位差计"
+  en: "Ultrasonic Level Difference Meter"
+summary:
+  zh: "HTDS-200C超声波液（物）位差计由2个超声波探头和1台主机两部分组成，是一种先进的非接触式物位测量仪器，超声波探头直接安装在被测介质的上方。可同时显示高液位、低液位、液位差值；可输出4－20mA模拟信号或RS485通讯。"
+  en: "The HTDS-200C ultrasonic level (solids) difference meter consists of two ultrasonic probes and one main unit. It is an advanced non-contact level measuring instrument; the ultrasonic probes are installed directly above the measured medium. It can simultaneously display high level, low level, and level difference; it can output a 4-20mA analog signal or RS485 communication."
+features:
+  zh:
+    - "采用SMD技术，提高仪器的可靠性"
+    - "自动功率调整、增益控制、温度补偿"
+    - "先进的检测技术，强大的软件功能适应各种复杂环境"
+    - "具有干扰回波的抑止功能保证测量数据的真实性"
+    - "16位D/A转换，提高电流输出的精度和分辨率"
+    - "传感器可采用聚四氟乙烯材料，用于各种腐蚀性场合"
+  en:
+    - "Adopts SMD technology to improve instrument reliability"
+    - "Automatic power adjustment, gain control, temperature compensation"
+    - "Advanced detection technology and powerful software functions adapt to various complex environments"
+    - "Interference echo suppression function ensures the authenticity of measurement data"
+    - "16-bit D/A conversion improves the accuracy and resolution of current output"
+    - "The sensor can use PTFE material for various corrosive applications"
+applications:
+  zh:
+    - "广泛用于各种液体的液位差和固体物位差测量"
+  en:
+    - "Widely used for level difference measurement of various liquids and solids"
+specs:
+  - label: { zh: "产品型号", en: "Product Model" }
+    value: { zh: "HTDS-200C", en: "HTDS-200C" }
+  - label: { zh: "信号输出", en: "Output Signal" }
+    value: { zh: "4-20 mA ，2路电流(负载750欧，12位D/A)；RS485(选配)", en: "4-20 mA, 2 current channels (load 750 ohms, 12-bit D/A); RS485 (optional)" }
+  - label: { zh: "供电电压", en: "Power Supply" }
+    value: { zh: "AC85-264或DC18-35V或DC110-370V，可定制DC12V供电，整机小于6W", en: "AC85-264 or DC18-35V or DC110-370V, DC12V power supply customizable, whole unit less than 6W" }
+  - label: { zh: "控制", en: "Control" }
+    value: { zh: "可编程4路继电器（触点容量220V/3A）", en: "Programmable 4-channel relay (contact capacity 220V/3A)" }
+  - label: { zh: "量程(液位)", en: "Measuring Range (Level)" }
+    value: { zh: "5、10、15、20米", en: "5, 10, 15, 20 m" }
+  - label: { zh: "精度", en: "Accuracy" }
+    value: { zh: "0.25%（<30米）,0.5%（>30米）", en: "0.25% (<30 m), 0.5% (>30 m)" }
+  - label: { zh: "分辨率", en: "Resolution" }
+    value: { zh: "1mm", en: "1mm" }
+  - label: { zh: "盲区(死区)", en: "Blind Zone (Dead Zone)" }
+    value: { zh: "0.3~1.5米（视仪表量程而定）", en: "0.3~1.5 m (depending on instrument range)" }
+  - label: { zh: "显示类型", en: "Display Type" }
+    value: { zh: "128x64 LCD（中英可切换）", en: "128x64 LCD (Chinese/English switchable)" }
+  - label: { zh: "显示模式", en: "Display Mode" }
+    value: { zh: "液位，距离（空高）", en: "Level, distance (empty height)" }
+  - label: { zh: "过程温度", en: "Process Temperature" }
+    value: { zh: "变送器：-30℃~80℃，传感器：-40℃~80℃", en: "Transmitter: -30℃~80℃, Sensor: -40℃~80℃" }
+  - label: { zh: "防护等级", en: "Protection Class" }
+    value: { zh: "变送器：IP65；传感器：IP68（≤20米）,IP67（>20米）", en: "Transmitter: IP65; Sensor: IP68 (≤20 m), IP67 (>20 m)" }
+  - label: { zh: "故障报警", en: "Fault Alarm" }
+    value: { zh: "有", en: "Yes" }
+  - label: { zh: "信号搜寻功能", en: "Signal Search Function" }
+    value: { zh: "无", en: "No" }
+tags: ["4-20mA", "RS485", "IP65", "IP67", "IP68"]
+images:
+  - "/images/products/htds-200c/htds-200c-1.jpg"
+  - "/images/products/htds-200c/htds-200c-2.jpg"
+body:
+  zh: |-
+    <h2>产品配置</h2>
+    <p><strong><img alt="" src="/images/products/htds-200c/doc-2.png"> <img alt="" src="/images/products/htds-200c/doc-3.png"></strong></p>
+  en: |-
+    <h2>Product Configuration</h2>
+    <p><strong><img alt="" src="/images/products/htds-200c/doc-2.png"> <img alt="" src="/images/products/htds-200c/doc-3.png"></strong></p>

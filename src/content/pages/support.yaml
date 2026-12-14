@@ -1,4 +1,4 @@
-# 服务支持页文案。措辞沿用首页「为什么选择我们」里已有的承诺，未新增量化指标。
+# 服务支持页文案。服务承诺与流程图来源：网站2026/关于我们.docx、服务支持/售后服务流程图.png。
 services:
   - title:
       zh: "选型与核算"
@@ -18,15 +18,15 @@ services:
       zh: "安装与调试"
       en: "Installation & Commissioning"
     desc:
-      zh: "现场或远程指导安装、标定与参数设置，确认投运后的实际测量数据。"
-      en: "On-site or remote guidance for installation, calibration and parameter setup, with actual readings confirmed after start-up."
+      zh: "现场服务：现场指导安装调试及技能培训；远程服务：电话或网络进行技术指导。"
+      en: "On-site service: installation, commissioning and skills training at your site. Remote service: technical guidance by phone or online."
 
   - title:
       zh: "售后维修"
       en: "Repair & Service"
     desc:
-      zh: "全国服务网络，7×24 小时技术响应，故障报修后按约定时限给出处理方案。"
-      en: "Nationwide service network with 24/7 technical response; every fault report gets a handling plan within the agreed time."
+      zh: "24 小时内及时响应，72 小时内及时到位；简单问题电话指导，机械故障返厂维修或应客户要求上门。"
+      en: "Response within 24 hours and on site within 72 hours; simple issues are solved by phone, mechanical faults by factory repair or an on-site visit on request."
 
   - title:
       zh: "校准与备件"
@@ -84,3 +84,52 @@ steps:
     desc:
       zh: "记录运行情况，处理异常与备件需求。"
       en: "Track operating status and handle exceptions and spare-part requests."
+
+commitments:
+  - value:
+      zh: "24 小时"
+      en: "24 h"
+    label:
+      zh: "内及时响应"
+      en: "Response time"
+  - value:
+      zh: "72 小时"
+      en: "72 h"
+    label:
+      zh: "内及时到位"
+      en: "On site"
+  - value:
+      zh: "现场 + 远程"
+      en: "On-site + Remote"
+    label:
+      zh: "服务方式"
+      en: "Service modes"
+  - value:
+      zh: "客户至上"
+      en: "Customer First"
+    label:
+      zh: "信誉保障"
+      en: "Reliability guaranteed"
+
+flow:
+  root: { zh: "客户", en: "Customer" }
+  branches:
+    - title: { zh: "购买新表", en: "New purchase" }
+      steps:
+        - { zh: "电话讲解培训", en: "Phone briefing & training" }
+        - { zh: "核对信息", en: "Confirm details" }
+        - { zh: "发货", en: "Ship" }
+    - title: { zh: "现场问题", en: "On-site issue" }
+      steps:
+        - { zh: "电话分析问题", en: "Analyze by phone" }
+        - { zh: "拟定方案", en: "Draft a solution" }
+        - { zh: "解决问题", en: "Resolved" }
+    - title: { zh: "仪表本身问题", en: "Instrument issue" }
+      children:
+        - title: { zh: "机械故障", en: "Mechanical fault" }
+          steps:
+            - { zh: "返厂维修或应客户要求上门", en: "Factory repair, or on-site visit on request" }
+        - title: { zh: "简单问题", en: "Simple issue" }
+          steps:
+            - { zh: "电话指导", en: "Phone guidance" }
+            - { zh: "解决问题", en: "Resolved" }
