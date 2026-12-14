@@ -9,6 +9,10 @@ interface Props {
 }
 const { lang, product: p } = Astro.props;
 const t = useT(lang);
+// 参数表里「产品型号」列出的完整型号（如 HTDS-2000Y4）也要能搜到
+const models = p.data.specs
+  .filter((s) => s.label.zh.includes('型号'))
+  .map((s) => (typeof s.value === 'string' ? s.value : s.value.zh));
 ---
 
 {/* 直角卡片 + 灰色描边；hover 只让描边加深，不做位移和阴影 */}
@@ -18,7 +22,7 @@ const t = useT(lang);
   data-product
   data-category={p.data.category}
   data-tags={p.data.tags.join(',')}
-  data-search={`${p.data.model} ${p.data.name.zh} ${p.data.name.en}`.toLowerCase()}
+  data-search={[p.data.model, p.data.name.zh, p.data.name.en, ...models].join(' ').toLowerCase()}
 >
   <div class="relative aspect-[4/3] overflow-hidden border-b border-stone-200 bg-white">
     <ProductImage
