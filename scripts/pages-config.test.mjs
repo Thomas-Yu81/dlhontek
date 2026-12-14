@@ -31,3 +31,9 @@ test('产品文件名不与分类名冲突', () => {
   const slugs = readdirSync(new URL('src/content/products', ROOT)).map((f) => f.replace(/\.ya?ml$/, ''));
   assert.deepEqual(slugs.filter((s) => categoryIds.includes(s)), []);
 });
+
+test('Word 导入脚本的分类列表与 categories.ts 一致', () => {
+  const src = readFileSync(new URL('scripts/import-docx.mjs', ROOT), 'utf8');
+  const list = [...src.match(/const CATEGORIES = \[([^\]]*)\]/)[1].matchAll(/'([^']+)'/g)].map((m) => m[1]);
+  assert.deepEqual(list, categoryIds);
+});
