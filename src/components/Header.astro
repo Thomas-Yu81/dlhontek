@@ -23,16 +23,17 @@ const isActive = (href: string) =>
 ---
 
 <div class="hidden border-b border-stone-200 bg-stone-100 sm:block">
-  <div class="container-x flex h-9 items-center justify-between gap-6 text-xs text-stone-500">
-    <div class="flex items-center gap-5">
-      <a href={`tel:${site.phone}`} class="text-stone-700 transition hover:text-brand-600">
-        {t('contact.phone')}：{site.phone}
-      </a>
-      <a href={`mailto:${site.email}`} class="hidden transition hover:text-brand-600 md:inline">
-        {site.email}
-      </a>
-    </div>
-    <p class="hidden lg:block">{site.address[lang]}</p>
+  <div class="container-x flex h-10 items-center justify-end">
+    <a
+      href={`tel:${site.phone}`}
+      class="flex items-center gap-2 text-brand-600 transition hover:text-brand-700"
+    >
+      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" />
+      </svg>
+      <span class="text-sm text-stone-600">{t('contact.phone')}</span>
+      <span class="text-lg font-bold tracking-wide">{site.phone}</span>
+    </a>
   </div>
 </div>
 

@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import InquiryForm from '../components/InquiryForm.astro';
 import { site } from '../data/site';
-import { localePath, useT, type Lang } from '../i18n';
+import { useT, type Lang } from '../i18n';
 
 interface Props {
   lang: Lang;
@@ -13,7 +13,7 @@ const t = useT(lang);
 ---
 
 <Base lang={lang} title={t('nav.contact')}>
-  <PageHero title={t('nav.contact')} subtitle={t('home.ctaDesc')} crumbs={[{ href: localePath(lang, '/'), label: t('nav.home') }]} />
+  <PageHero banner="contact" title={t('nav.contact')} subtitle={t('home.ctaDesc')} />
   <section class="container-x grid gap-10 py-block lg:grid-cols-3">
     <div class="card p-6 lg:col-span-2">
       <h2 class="section-title text-xl">{t('form.title')}</h2>

@@ -1,9 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
 import ProductGrid from '../components/ProductGrid.astro';
 import { getCategory, type CategoryId } from '../data/categories';
 import { getProducts } from '../data/products';
-import { localePath, useT, type Lang } from '../i18n';
+import { useT, type Lang } from '../i18n';
 
 interface Props {
   lang: Lang;
@@ -13,45 +14,11 @@ const { lang, category } = Astro.props;
 const t = useT(lang);
 const all = await getProducts();
 const cat = category ? getCategory(category) : undefined;
-const crumbs = [
-  { href: localePath(lang, '/'), label: t('nav.home') },
-  ...(cat ? [{ href: localePath(lang, '/products/'), label: t('nav.products') }] : []),
-];
 const title = cat ? cat.name[lang] : t('products.title');
 ---
 
 <Base lang={lang} title={title} description={cat?.desc[lang] ?? t('products.lead')}>
-  {/* 产品中心横幅：深色科技背景，文字压在左侧暗部 */}
-  <section class="relative overflow-hidden bg-stone-950 text-white">
-    <picture>
-      <source srcset="/images/products-banner.webp" type="image/webp" />
-      <img
-        src="/images/products-banner.jpg"
-        alt=""
-        width="1536"
-        height="560"
-        class="absolute inset-0 h-full w-full object-cover object-right"
-      />
-    </picture>
-    <div class="absolute inset-0 bg-gradient-to-r from-stone-950/90 via-stone-950/60 to-stone-950/10"></div>
-    <div class="container-x relative py-14 sm:py-20">
-      <nav class="mb-3 text-xs text-white/60">
-        {
-          crumbs.map((c) => (
-            <>
-              <a href={c.href} class="transition hover:text-white">
-                {c.label}
-              </a>
-              <span class="mx-1">/</span>
-            </>
-          ))
-        }
-        <span class="text-white/90">{title}</span>
-      </nav>
-      <h1 class="display-title text-white">{title}</h1>
-      <p class="mt-3 max-w-2xl leading-relaxed text-white/80">{cat ? cat.desc[lang] : t('products.lead')}</p>
-    </div>
-  </section>
+  <PageHero banner="products" title={title} subtitle={cat ? cat.desc[lang] : t('products.lead')} />
   <section class="container-x py-band">
     <ProductGrid lang={lang} all={all} current={category} />
   </section>

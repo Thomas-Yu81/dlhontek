@@ -3,7 +3,7 @@ import { getEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import { site } from '../data/site';
-import { localePath, useT, type Lang } from '../i18n';
+import { useT, type Lang } from '../i18n';
 
 interface Props {
   lang: Lang;
@@ -19,9 +19,20 @@ const culture = aboutCopy.data.culture.map((c) => ({ title: c.title[lang], items
 ---
 
 <Base lang={lang} title={t('nav.about')}>
-  <PageHero title={t('nav.about')} crumbs={[{ href: localePath(lang, '/'), label: t('nav.home') }]} />
-  <section class="container-x py-block">
-    <div class="max-w-3xl space-y-4 text-stone-600">
+  <PageHero banner="about" title={t('nav.about')} />
+  <section class="container-x grid gap-10 py-block lg:grid-cols-5 lg:gap-14">
+    <picture class="lg:col-span-2">
+      <source srcset="/images/about-intro.webp" type="image/webp" />
+      <img
+        src="/images/about-intro.jpg"
+        alt={site.company[lang]}
+        width="800"
+        height="1200"
+        loading="lazy"
+        class="aspect-[4/3] w-full object-cover lg:aspect-auto lg:h-full"
+      />
+    </picture>
+    <div class="space-y-4 text-stone-600 lg:col-span-3">
       <h2 class="section-title">{site.company[lang]}</h2>
       {paragraphs.map((p) => <p>{p}</p>)}
     </div>
