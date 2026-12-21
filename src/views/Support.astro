@@ -21,11 +21,7 @@ const L = (x: { zh: string; en: string }) => x[lang];
 ---
 
 <Base lang={lang} title={t('nav.support')} description={t('support.servicesDesc')}>
-  <PageHero
-    title={t('nav.support')}
-    subtitle={t('support.lead')}
-    crumbs={[{ href: localePath(lang, '/'), label: t('nav.home') }]}
-  />
+  <PageHero banner="support" title={t('nav.support')} subtitle={t('support.lead')} />
 
   {
     commitments.length > 0 && (
