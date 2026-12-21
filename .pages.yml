@@ -258,6 +258,7 @@ content:
           - name: file
             label: PDF 文件
             type: file
+            required: true
             options: { media: files, path: public/files/support/guides, extensions: [pdf] }
       - name: manuals
         label: 资料下载（产品说明书）
@@ -271,11 +272,13 @@ content:
           - name: category
             label: 分类
             type: select
+            required: true
             options:
               values: *categoryValues
           - name: file
             label: PDF 文件
             type: file
+            required: true
             options: { media: files, path: public/files/support/manuals, extensions: [pdf] }
           - name: products
             label: 适用产品（产品文件名，如 ht-lde）
