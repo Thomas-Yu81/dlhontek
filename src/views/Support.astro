@@ -3,6 +3,9 @@ import { getEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import { site } from '../data/site';
+import { categories } from '../data/categories';
+import { getSupportDocs } from '../data/support';
+import { getProducts } from '../data/products';
 import { localePath, useT, type Lang } from '../i18n';
 
 interface Props {
@@ -18,6 +21,20 @@ const steps = copy.data.steps.map((s) => ({ title: s.title[lang], desc: s.desc[l
 const commitments = copy.data.commitments.map((c) => [c.value[lang], c.label[lang]] as const);
 const flow = copy.data.flow;
 const L = (x: { zh: string; en: string }) => x[lang];
+
+const { guides, manuals } = await getSupportDocs();
+const products = await getProducts();
+const modelOf = (id: string) => products.find((p) => p.id === id)!.data.model;
+const manualGroups = categories
+  .map((c) => ({ cat: c, items: manuals.filter((m) => m.category === c.id) }))
+  .filter((g) => g.items.length > 0);
+const jump = [
+  { id: 'services', label: t('support.services') },
+  ...(flow ? [{ id: 'flow', label: t('support.flow') }] : []),
+  { id: 'steps', label: t('support.steps') },
+  ...(guides.length ? [{ id: 'guides', label: t('support.guides') }] : []),
+  ...(manuals.length ? [{ id: 'downloads', label: t('support.manuals') }] : []),
+];
 ---
 
 <Base lang={lang} title={t('nav.support')} description={t('support.servicesDesc')}>
@@ -38,7 +55,21 @@ const L = (x: { zh: string; en: string }) => x[lang];
     )
   }
 
-  <section class="bg-white py-section">
+  <nav class="border-b border-stone-200 bg-white" aria-label={t('support.jump')}>
+    <ul class="container-x flex gap-x-8 overflow-x-auto whitespace-nowrap text-sm">
+      {
+        jump.map((j) => (
+          <li>
+            <a href={`#${j.id}`} class="block border-b-2 border-transparent py-3.5 text-stone-600 hover:border-brand-600 hover:text-stone-900">
+              {j.label}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </nav>
+
+  <section id="services" class="scroll-mt-20 bg-white py-section">
     <div class="container-x">
       <h2 class="section-title">{t('support.services')}</h2>
       <p class="mt-2 max-w-2xl text-sm leading-relaxed text-stone-600">{t('support.servicesDesc')}</p>
@@ -60,7 +91,7 @@ const L = (x: { zh: string; en: string }) => x[lang];
 
   {
     flow && (
-      <section class="border-t border-stone-200 bg-white py-section">
+      <section id="flow" class="scroll-mt-20 border-t border-stone-200 bg-white py-section">
         <div class="container-x">
           <h2 class="section-title">{t('support.flow')}</h2>
           <p class="mt-2 max-w-2xl text-sm leading-relaxed text-stone-600">{t('support.flowDesc')}</p>
@@ -98,7 +129,7 @@ const L = (x: { zh: string; en: string }) => x[lang];
   }
 
   {/* 流程用顶部粗线代替卡片，和上面的服务卡片区分开 */}
-  <section class="border-t border-stone-200 bg-stone-100 py-section">
+  <section id="steps" class="scroll-mt-20 border-t border-stone-200 bg-stone-100 py-section">
     <div class="container-x">
       <h2 class="section-title">{t('support.steps')}</h2>
       <p class="mt-2 max-w-2xl text-sm leading-relaxed text-stone-600">{t('support.stepsDesc')}</p>
@@ -116,6 +147,86 @@ const L = (x: { zh: string; en: string }) => x[lang];
     </div>
   </section>
 
+  {
+    guides.length > 0 && (
+      <section id="guides" class="scroll-mt-20 border-t border-stone-200 bg-white py-section">
+        <div class="container-x">
+          <h2 class="section-title">{t('support.guides')}</h2>
+          <p class="mt-2 max-w-2xl text-sm leading-relaxed text-stone-600">
+            {t('support.guidesDesc')} {t('support.manualsLang')}
+          </p>
+          <ul class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {guides.map((g) => (
+              <li class="card flex items-start gap-4 p-5">
+                <span class="doc-icon">PDF</span>
+                <div class="min-w-0 flex-1">
+                  <a href={g.file} target="_blank" rel="noopener" class="font-medium text-stone-900 hover:text-brand-600">
+                    {g.title[lang]}
+                  </a>
+                  <div class="mt-2 flex items-center gap-4 text-xs text-stone-500">
+                    <span class="tabular-nums">{g.size}</span>
+                    <a href={g.file} target="_blank" rel="noopener" class="doc-link">{t('support.view')}</a>
+                    <a href={g.file} download class="doc-link">{t('support.download')}</a>
+                  </div>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    )
+  }
+
+  {
+    manualGroups.length > 0 && (
+      <section id="downloads" class="scroll-mt-20 border-t border-stone-200 bg-stone-100 py-section">
+        <div class="container-x">
+          <h2 class="section-title">{t('support.manuals')}</h2>
+          <p class="mt-2 max-w-2xl text-sm leading-relaxed text-stone-600">
+            {t('support.manualsDesc')} {t('support.manualsLang')}
+          </p>
+          <div class="mt-8 grid gap-8 lg:grid-cols-2">
+            {manualGroups.map((g) => (
+              <div>
+                <h3 class="border-b-2 border-stone-900 pb-2 font-medium text-stone-900">
+                  <a href={localePath(lang, `/products/${g.cat.id}/`)} class="hover:text-brand-600">{g.cat.name[lang]}</a>
+                  <span class="ml-2 text-xs font-normal tabular-nums text-stone-500">{g.items.length}</span>
+                </h3>
+                <ul class="divide-y divide-stone-200 border-b border-stone-200 bg-white">
+                  {g.items.map((m) => (
+                    <li class="flex flex-col gap-2 px-4 py-3.5 sm:flex-row sm:items-center sm:gap-4">
+                      <div class="min-w-0 flex-1">
+                        <a href={m.file} target="_blank" rel="noopener" class="text-sm font-medium text-stone-900 hover:text-brand-600">
+                          {m.title[lang]}
+                        </a>
+                        {m.products.length > 0 && (
+                          <div class="mt-1 text-xs text-stone-500">
+                            {t('support.related')}:{' '}
+                            {m.products.map((id, i) => (
+                              <>
+                                {i > 0 && ' / '}
+                                <a href={localePath(lang, `/products/${id}/`)} class="hover:text-brand-600">{modelOf(id)}</a>
+                              </>
+                            ))}
+                          </div>
+                        )}
+                      </div>
+                      <div class="flex shrink-0 items-center gap-4 text-xs text-stone-500">
+                        <span class="tabular-nums">PDF · {m.size}</span>
+                        <a href={m.file} target="_blank" rel="noopener" class="doc-link">{t('support.view')}</a>
+                        <a href={m.file} download class="doc-link">{t('support.download')}</a>
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
   <section class="border-t border-stone-200 bg-white py-section">
     <div class="container-x flex flex-col items-start gap-6 sm:flex-row sm:items-end sm:justify-between">
       <div>
@@ -132,6 +243,12 @@ const L = (x: { zh: string; en: string }) => x[lang];
 
 <style>
   @reference '../styles/global.css';
+  .doc-icon {
+    @apply flex h-10 w-9 shrink-0 items-center justify-center border border-brand-600 text-[10px] font-bold tracking-wide text-brand-600;
+  }
+  .doc-link {
+    @apply font-medium text-brand-600 hover:text-brand-700 hover:underline;
+  }
   .flow-root-node {
     @apply border-2 border-stone-900 bg-stone-900 px-10 py-3 font-medium text-white;
   }

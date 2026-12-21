@@ -90,6 +90,22 @@ const support = defineCollection({
         ),
       })
       .nullish(),
+    // 安装操作指南与产品说明书，file 为 public/ 下的路径（/files/support/...）
+    guides: z
+      .array(z.object({ title: localized, file: z.string().startsWith('/files/') }))
+      .nullish()
+      .transform((v) => v ?? []),
+    manuals: z
+      .array(
+        z.object({
+          title: localized,
+          category: z.enum(categoryIds),
+          file: z.string().startsWith('/files/'),
+          products: strings,
+        }),
+      )
+      .nullish()
+      .transform((v) => v ?? []),
   }),
 });
 
