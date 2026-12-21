@@ -10,8 +10,10 @@ import { localePath, useT, type Lang } from '../i18n';
 
 interface Props {
   lang: Lang;
+  /** 子页面：安装操作 / 资料下载；不填为服务支持总览 */
+  section?: 'guides' | 'downloads';
 }
-const { lang } = Astro.props;
+const { lang, section } = Astro.props;
 const t = useT(lang);
 
 const copy = await getEntry('support', 'support');
@@ -28,20 +30,34 @@ const modelOf = (id: string) => products.find((p) => p.id === id)!.data.model;
 const manualGroups = categories
   .map((c) => ({ cat: c, items: manuals.filter((m) => m.category === c.id) }))
   .filter((g) => g.items.length > 0);
-const jump = [
-  { id: 'services', label: t('support.services') },
-  ...(flow ? [{ id: 'flow', label: t('support.flow') }] : []),
-  { id: 'steps', label: t('support.steps') },
-  ...(guides.length ? [{ id: 'guides', label: t('support.guides') }] : []),
-  ...(manuals.length ? [{ id: 'downloads', label: t('support.manuals') }] : []),
-];
+const tabs = [
+  { key: undefined, href: localePath(lang, '/support/'), label: t('nav.support') },
+  { key: 'guides', href: localePath(lang, '/support/guides/'), label: t('support.guides'), n: guides.length },
+  { key: 'downloads', href: localePath(lang, '/support/downloads/'), label: t('support.manuals'), n: manuals.length },
+] as const;
+const title = section === 'guides' ? t('support.guides') : section === 'downloads' ? t('support.manuals') : t('nav.support');
+const subtitle =
+  section === 'guides' ? t('support.guidesDesc') : section === 'downloads' ? t('support.manualsDesc') : t('support.lead');
 ---
 
-<Base lang={lang} title={t('nav.support')} description={t('support.servicesDesc')}>
-  <PageHero banner="support" title={t('nav.support')} subtitle={t('support.lead')} />
+<Base lang={lang} title={title} description={section ? subtitle : t('support.servicesDesc')}>
+  <PageHero banner="support" title={title} subtitle={subtitle} />
+
+  <div class="border-b border-stone-300 bg-white">
+    <nav class="container-x -mb-px flex flex-wrap gap-x-6 gap-y-1 sm:gap-x-8" aria-label={t('nav.support')}>
+      {
+        tabs.map((tab) => (
+          <a href={tab.href} class="tab" aria-current={section === tab.key ? 'page' : undefined}>
+            {tab.label}
+            {'n' in tab && <span class="tab-n">{tab.n}</span>}
+          </a>
+        ))
+      }
+    </nav>
+  </div>
 
   {
-    commitments.length > 0 && (
+    !section && commitments.length > 0 && (
       <section class="border-b border-stone-200 bg-stone-100" aria-label={t('support.commit')}>
         <dl class="container-x grid grid-cols-2 gap-x-8 gap-y-6 py-10 sm:grid-cols-4">
           {commitments.map(([v, l]) => (
@@ -55,20 +71,8 @@ const jump = [
     )
   }
 
-  <nav class="border-b border-stone-200 bg-white" aria-label={t('support.jump')}>
-    <ul class="container-x flex gap-x-8 overflow-x-auto whitespace-nowrap text-sm">
-      {
-        jump.map((j) => (
-          <li>
-            <a href={`#${j.id}`} class="block border-b-2 border-transparent py-3.5 text-stone-600 hover:border-brand-600 hover:text-stone-900">
-              {j.label}
-            </a>
-          </li>
-        ))
-      }
-    </ul>
-  </nav>
-
+  {!section && (
+  <>
   <section id="services" class="scroll-mt-20 bg-white py-section">
     <div class="container-x">
       <h2 class="section-title">{t('support.services')}</h2>
@@ -147,15 +151,15 @@ const jump = [
     </div>
   </section>
 
+  </>
+  )}
+
   {
-    guides.length > 0 && (
-      <section id="guides" class="scroll-mt-20 border-t border-stone-200 bg-white py-section">
+    section === 'guides' && (
+      <section id="guides" class="bg-white py-section">
         <div class="container-x">
-          <h2 class="section-title">{t('support.guides')}</h2>
-          <p class="mt-2 max-w-2xl text-sm leading-relaxed text-stone-600">
-            {t('support.guidesDesc')} {t('support.manualsLang')}
-          </p>
-          <ul class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {t('support.manualsLang') && <p class="text-sm text-stone-600">{t('support.manualsLang')}</p>}
+          <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {guides.map((g) => (
               <li class="card flex items-start gap-4 p-5">
                 <span class="doc-icon">PDF</span>
@@ -178,14 +182,11 @@ const jump = [
   }
 
   {
-    manualGroups.length > 0 && (
-      <section id="downloads" class="scroll-mt-20 border-t border-stone-200 bg-stone-100 py-section">
+    section === 'downloads' && (
+      <section id="downloads" class="bg-stone-100 py-section">
         <div class="container-x">
-          <h2 class="section-title">{t('support.manuals')}</h2>
-          <p class="mt-2 max-w-2xl text-sm leading-relaxed text-stone-600">
-            {t('support.manualsDesc')} {t('support.manualsLang')}
-          </p>
-          <div class="mt-8 grid gap-8 lg:grid-cols-2">
+          {t('support.manualsLang') && <p class="mb-8 text-sm text-stone-600">{t('support.manualsLang')}</p>}
+          <div class="grid gap-8 lg:grid-cols-2">
             {manualGroups.map((g) => (
               <div>
                 <h3 class="border-b-2 border-stone-900 pb-2 font-medium text-stone-900">
@@ -243,6 +244,15 @@ const jump = [
 
 <style>
   @reference '../styles/global.css';
+  .tab {
+    @apply flex items-center gap-1.5 border-b-2 border-transparent py-3.5 text-sm text-stone-600 transition hover:text-stone-900 sm:text-base;
+  }
+  .tab[aria-current='page'] {
+    @apply border-brand-600 font-medium text-stone-900;
+  }
+  .tab-n {
+    @apply text-xs tabular-nums text-stone-400;
+  }
   .doc-icon {
     @apply flex h-10 w-9 shrink-0 items-center justify-center border border-brand-600 text-[10px] font-bold tracking-wide text-brand-600;
   }

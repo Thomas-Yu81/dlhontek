@@ -12,8 +12,19 @@ const categories = activeCategories(await getProducts());
 const path = Astro.url.pathname;
 const nav = [
   { href: localePath(lang, '/'), label: t('nav.home') },
-  { href: localePath(lang, '/products/'), label: t('nav.products'), sub: true },
-  { href: localePath(lang, '/support/'), label: t('nav.support') },
+  {
+    href: localePath(lang, '/products/'),
+    label: t('nav.products'),
+    sub: categories.map((c) => ({ href: localePath(lang, `/products/${c.id}/`), label: c.name[lang] })),
+  },
+  {
+    href: localePath(lang, '/support/'),
+    label: t('nav.support'),
+    sub: [
+      { href: localePath(lang, '/support/guides/'), label: t('support.guides') },
+      { href: localePath(lang, '/support/downloads/'), label: t('support.manuals') },
+    ],
+  },
   { href: localePath(lang, '/solutions/'), label: t('nav.solutions') },
   { href: localePath(lang, '/about/'), label: t('nav.about') },
   { href: localePath(lang, '/contact/'), label: t('nav.contact') },
@@ -62,12 +73,12 @@ const isActive = (href: string) =>
             </a>
             {n.sub && (
               <div class="invisible absolute left-0 top-full w-64 border border-stone-200 bg-white py-2 opacity-0 shadow-pop transition group-hover:visible group-hover:opacity-100">
-                {categories.map((c) => (
+                {n.sub.map((c) => (
                   <a
-                    href={localePath(lang, `/products/${c.id}/`)}
+                    href={c.href}
                     class="block px-4 py-2.5 text-sm text-stone-700 hover:bg-stone-100 hover:text-stone-900"
                   >
-                    {c.name[lang]}
+                    {c.label}
                   </a>
                 ))}
               </div>
