@@ -9,6 +9,7 @@
   "scripts": {
     "dev": "astro dev",
     "build": "node scripts/optimize-images.mjs && astro build && pagefind --site dist",
+    "build:pages": "node scripts/optimize-images.mjs && astro build && node scripts/rebase.mjs /dlhontek/ && pagefind --site dist",
     "preview": "astro preview",
     "check": "astro check",
     "test": "node --test scripts/*.test.mjs",

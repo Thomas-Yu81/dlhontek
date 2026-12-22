@@ -107,6 +107,15 @@ npm run import:docx -- ./en/DH-LDE.docx --category flow --lang en   # 英文版�
 | `PUBLIC_CHAT_SCRIPT` | 在线客服脚本地址（53KF、企业微信客服等） |
 | `PUBLIC_BAIDU_TONGJI` | 百度统计站点 ID |
 
+## 预览部署到 GitHub Pages
+
+公开预览地址：<https://thomas-yu81.github.io/dlhontek/>（服务器在境外，正式上线仍用 OSS）。
+
+1. 仓库 Settings → Pages → Build and deployment → Source 选 **GitHub Actions**（只需设置一次）。
+2. 推送到 `main` 会自动运行 `.github/workflows/deploy-pages.yml`，用 `npm run build:pages` 构建并发布。
+
+`build:pages` 在普通构建后运行 `scripts/rebase.mjs`，给页面里所有以 `/` 开头的站内链接加上 `/dlhontek/` 前缀。代码和 YAML 里照常写 `/images/...`、`/products/...`，不用改。
+
 ## 部署到阿里云 OSS
 
 1. 创建 Bucket（标准存储、公共读），在「数据管理 → 静态页面」中设置默认首页 `index.html`、默认 404 页 `404.html`，并开启子目录首页。
