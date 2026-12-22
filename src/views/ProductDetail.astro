@@ -7,6 +7,7 @@ import { getCategory } from '../data/categories';
 import { webpFor } from '../data/images';
 import { getProducts, productImage, productUrl, productsIn, type Product } from '../data/products';
 import { breadcrumbSchema, productSchema } from '../data/schema';
+import { manualsFor } from '../data/support';
 import { localePath, useT, type Lang } from '../i18n';
 
 interface Props {
@@ -18,6 +19,12 @@ const t = useT(lang);
 const d = p.data;
 const cat = getCategory(d.category);
 const images = d.images.length ? d.images : [productImage(p)];
+const manuals = await manualsFor(p.id);
+const docs = manuals.length
+  ? manuals.map((m) => ({ href: m.file, label: manuals.length > 1 ? m.title[lang] : t('btn.datasheet'), size: m.size }))
+  : d.datasheet
+    ? [{ href: d.datasheet, label: t('btn.datasheet'), size: '' }]
+    : [];
 const related = productsIn(await getProducts(), d.category)
   .filter((x) => x.id !== p.id)
   .slice(0, 3);
@@ -124,7 +131,12 @@ const jsonLd = [
         }
         <div class="mt-8 flex flex-wrap gap-3">
           <a href="#inquiry" class="btn btn-primary">{t('btn.inquiry')}</a>
-          {d.datasheet && <a href={d.datasheet} class="btn btn-outline" download>{t('btn.datasheet')}</a>}
+          {docs.map((doc) => (
+            <a href={doc.href} class="btn btn-outline" target="_blank" rel="noopener">
+              {doc.label}
+              <span class="ml-1.5 text-xs font-normal text-stone-500">PDF{doc.size && ` · ${doc.size}`}</span>
+            </a>
+          ))}
         </div>
       </div>
     </div>

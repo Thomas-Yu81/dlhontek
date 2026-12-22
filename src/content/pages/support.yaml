@@ -133,3 +133,119 @@ flow:
           steps:
             - { zh: "电话指导", en: "Phone guidance" }
             - { zh: "解决问题", en: "Resolved" }
+
+# 安装操作：安装、标定与维护指南（PDF 放在 public/files/support/guides/）
+guides:
+  - title: { zh: "电磁流量计的安装及要求", en: "Electromagnetic Flowmeter Installation Requirements" }
+    file: /files/support/guides/electromagnetic-flowmeter-installation.pdf
+  - title: { zh: "超声波流量计安装", en: "Ultrasonic Flowmeter Installation" }
+    file: /files/support/guides/ultrasonic-flowmeter-installation.pdf
+  - title: { zh: "超声波液位计安装操作说明", en: "Ultrasonic Level Meter Installation & Operation" }
+    file: /files/support/guides/ultrasonic-level-meter-installation.pdf
+  - title: { zh: "超声波泥水界面安装注意事项", en: "Ultrasonic Sludge Blanket Meter Installation Notes" }
+    file: /files/support/guides/sludge-blanket-meter-installation.pdf
+  - title: { zh: "电极护套管及接线盒的安装", en: "Electrode Sleeve & Junction Box Installation" }
+    file: /files/support/guides/electrode-sleeve-junction-box-installation.pdf
+  - title: { zh: "PH 标定方法", en: "pH Calibration" }
+    file: /files/support/guides/ph-calibration.pdf
+  - title: { zh: "PH 电极的保养与维护", en: "pH Electrode Care & Maintenance" }
+    file: /files/support/guides/ph-electrode-maintenance.pdf
+  - title: { zh: "溶氧仪标定方法", en: "Dissolved Oxygen Meter Calibration" }
+    file: /files/support/guides/dissolved-oxygen-calibration.pdf
+  - title: { zh: "悬浮物浓度计标定方法", en: "Suspended Solids Meter Calibration" }
+    file: /files/support/guides/suspended-solids-calibration.pdf
+
+# 资料下载：产品说明书，按分类分组；products 填产品文件名（slug），产品详情页会显示下载按钮
+manuals:
+  - title: { zh: "超声波矿浆浓度计说明书", en: "Ultrasonic Slurry Density Meter Manual" }
+    category: concentration
+    file: /files/support/manuals/ht-upd-manual.pdf
+    products: [ht-upd]
+  - title: { zh: "PH（ORP）计说明书", en: "pH (ORP) Meter Manual" }
+    category: water-quality
+    file: /files/support/manuals/htcn-501-manual.pdf
+    products: [htcn-501]
+  - title: { zh: "荧光法溶氧仪说明书", en: "Fluorescent Dissolved Oxygen Meter Manual" }
+    category: water-quality
+    file: /files/support/manuals/htcn-502-manual.pdf
+    products: [htcn-502]
+  - title: { zh: "电导率仪说明书", en: "Conductivity Meter Manual" }
+    category: water-quality
+    file: /files/support/manuals/htcn-503-manual.pdf
+    products: [htcn-503]
+  - title: { zh: "余氯分析仪说明书", en: "Residual Chlorine Analyzer Manual" }
+    category: water-quality
+    file: /files/support/manuals/htcn-505-manual.pdf
+    products: [htcn-505]
+  - title: { zh: "浊度分析仪说明书", en: "Turbidity Analyzer Manual" }
+    category: water-quality
+    file: /files/support/manuals/ht-tss-manual.pdf
+    products: [ht-tss]
+  - title: { zh: "悬浮物浓度计说明书", en: "Suspended Solids Meter Manual" }
+    category: water-quality
+    file: /files/support/manuals/ht-mlss-manual.pdf
+    products: [ht-mlss]
+  - title: { zh: "超声波泥水界面仪说明书", en: "Ultrasonic Sludge Blanket Meter Manual" }
+    category: water-quality
+    file: /files/support/manuals/ht-usl-manual.pdf
+    products: [ht-usl]
+  - title: { zh: "HT-LDE 电磁流量计说明书", en: "HT-LDE Electromagnetic Flowmeter Manual" }
+    category: flow
+    file: /files/support/manuals/ht-lde-manual.pdf
+    products: [ht-lde]
+  - title: { zh: "固定式超声波流量计说明书", en: "Fixed Ultrasonic Flowmeter Manual" }
+    category: flow
+    file: /files/support/manuals/htds-100f-manual.pdf
+    products: [htds-100f]
+  - title: { zh: "便携式、手持式超声波流量计说明书", en: "Portable & Handheld Ultrasonic Flowmeter Manual" }
+    category: flow
+    file: /files/support/manuals/htds-100p-100h-manual.pdf
+    products: [htds-100p, htds-100h]
+  - title: { zh: "HT-LMZ 超声波明渠流量计说明书", en: "HT-LMZ Ultrasonic Open Channel Flowmeter Manual" }
+    category: flow
+    file: /files/support/manuals/ht-lmz-manual.pdf
+    products: [ht-lmz]
+  - title: { zh: "涡街流量计说明书", en: "Vortex Flowmeter Manual" }
+    category: flow
+    file: /files/support/manuals/ht-lugb-manual.pdf
+    products: [ht-lugb]
+  - title: { zh: "液体涡轮流量计说明书", en: "Liquid Turbine Flowmeter Manual" }
+    category: flow
+    file: /files/support/manuals/ht-lwgy-manual.pdf
+    products: [ht-lwgy]
+  - title: { zh: "HTDS-200Y2 一体式超声波液位计（二线制）说明书", en: "HTDS-200Y2 Integrated Ultrasonic Level Meter (2-wire) Manual" }
+    category: level
+    file: /files/support/manuals/htds-200y2-manual.pdf
+    products: [htds-200y]
+  - title: { zh: "HTDS-200Y4 一体式超声波液位计（四线制）说明书", en: "HTDS-200Y4 Integrated Ultrasonic Level Meter (4-wire) Manual" }
+    category: level
+    file: /files/support/manuals/htds-200y4-manual.pdf
+    products: [htds-200y]
+  - title: { zh: "一体式超声波液位计（增强型）说明书", en: "Integrated Ultrasonic Level Meter (Enhanced) Manual" }
+    category: level
+    file: /files/support/manuals/htds-2000y-manual.pdf
+    products: [htds-2000y]
+  - title: { zh: "HTDS-200K 分体式超声波液位计说明书", en: "HTDS-200K Split Ultrasonic Level Meter Manual" }
+    category: level
+    file: /files/support/manuals/htds-200k-manual.pdf
+    products: [htds-200k]
+  - title: { zh: "分体式超声波液位计（旗舰型）说明书", en: "Split Ultrasonic Level Meter (Flagship) Manual" }
+    category: level
+    file: /files/support/manuals/htds-2000k-manual.pdf
+    products: [htds-2000k]
+  - title: { zh: "HTDS-200C 超声波液位差计说明书", en: "HTDS-200C Ultrasonic Level Difference Meter Manual" }
+    category: level
+    file: /files/support/manuals/htds-200c-manual.pdf
+    products: [htds-200c]
+  - title: { zh: "导波雷达物位计（圆壳）说明书", en: "Guided Wave Radar Level Meter (Round Housing) Manual" }
+    category: level
+    file: /files/support/manuals/htrd52-htrd54-guided-wave-radar-manual.pdf
+    products: [htrd52, htrd54]
+  - title: { zh: "在线气体探测器四合一说明书", en: "4-in-1 Fixed Gas Detector Manual" }
+    category: gas
+    file: /files/support/manuals/htcn-2000-4fe-manual.pdf
+    products: [htcn-2000-4fe]
+  - title: { zh: "气体涡轮流量计说明书", en: "Gas Turbine Flowmeter Manual" }
+    category: gas
+    file: /files/support/manuals/ht-lwgq-manual.pdf
+    products: [ht-lwgq]
