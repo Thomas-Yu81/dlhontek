@@ -1,12 +1,12 @@
 @import 'tailwindcss';
 
 @theme {
-  --color-brand-50: #fdf2f7;
-  --color-brand-100: #fce7f0;
-  --color-brand-500: #c7006e;
-  --color-brand-600: #a8005c;
-  --color-brand-700: #8a004c;
-  --color-brand-900: #4a0028;
+  --color-brand-50: #eef5fb;
+  --color-brand-100: #dbe9f6;
+  --color-brand-500: #0a6fc2;
+  --color-brand-600: #0057a8;
+  --color-brand-700: #00468a;
+  --color-brand-900: #002a55;
   --color-accent-500: #10a37f;
 
   /* 字体参照 Endress：标题用衬线（宋体系）、常规字重；正文用人文无衬线。
@@ -18,7 +18,7 @@
 
   /* ─────────────────────────────────────────────────────────────
      设计变量：换视觉风格只改这一段，不需要动组件。
-     当前风格：直角 + 暖中性灰 + 玫红（#a8005c）强调色。
+     当前风格：直角 + 暖中性灰 + 工业深蓝（#0057a8）强调色。
      中性色统一用 Tailwind 的 stone 系（暖灰），不用 slate（冷灰）。
      ───────────────────────────────────────────────────────────── */
 
@@ -62,7 +62,7 @@
   .container-x {
     @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
   }
-  /* 直角按钮，主色底（玫红 #a8005c）。44px 高，达到可点击区域的最小推荐值 */
+  /* 直角按钮，主色底（深蓝 #0057a8）。44px 高，达到可点击区域的最小推荐值 */
   .btn {
     @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-none px-6 py-2.5 text-sm font-medium transition-colors;
   }
