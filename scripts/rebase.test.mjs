@@ -19,3 +19,7 @@ test('srcset、data-thumb 和 Pagefind baseUrl', () => {
     '<source srcset="/r/a.webp 1x, /r/b.webp 2x"><i data-thumb="/r/t.jpg"></i>{ baseUrl: \'/r/\' }',
   );
 });
+
+test('单引号属性也加前缀', () => {
+  assert.equal(rebase("<a href='/x/'><img src='/a.png'></a>", '/r/'), "<a href='/r/x/'><img src='/r/a.png'></a>");
+});

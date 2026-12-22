@@ -4,19 +4,19 @@ import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const ATTR = /\b(href|src|srcset|action|poster|data-thumb|data-thumb-webp)="([^"]*)"/g;
+const ATTR = /\b(href|src|srcset|action|poster|data-thumb|data-thumb-webp)=(["'])(.*?)\2/g;
 
 const prefix = (url, base) =>
   url.startsWith('/') && !url.startsWith('//') && !url.startsWith(base) ? base + url.slice(1) : url;
 
 export function rebase(html, base) {
   return html
-    .replace(ATTR, (_, name, value) => {
+    .replace(ATTR, (_, name, q, value) => {
       const v =
         name === 'srcset'
           ? value.split(',').map((part) => part.replace(/^(\s*)(\S+)/, (_, sp, u) => sp + prefix(u, base))).join(',')
           : prefix(value, base);
-      return `${name}="${v}"`;
+      return `${name}=${q}${v}${q}`;
     })
     .replace(/baseUrl: '\/'/g, `baseUrl: '${base}'`);
 }
