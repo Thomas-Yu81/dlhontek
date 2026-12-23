@@ -27,7 +27,7 @@ const total = groups.reduce((n, g) => n + g.items.length, 0);
         class="tab"
         aria-current={current ? undefined : 'page'}
       >
-        {t('products.all')}<span class="tab-n">{all.length}</span>
+        {t('products.all')}
       </a>
       {
         tabs.map((c) => (
@@ -37,7 +37,6 @@ const total = groups.reduce((n, g) => n + g.items.length, 0);
             aria-current={current === c.id ? 'page' : undefined}
           >
             {c.name[lang]}
-            <span class="tab-n">{productsIn(all, c.id).length}</span>
           </a>
         ))
       }
@@ -89,9 +88,6 @@ const total = groups.reduce((n, g) => n + g.items.length, 0);
   }
   .tab[aria-current='page'] {
     @apply border-brand-600 font-medium text-slate-900;
-  }
-  .tab-n {
-    @apply text-xs tabular-nums text-slate-400;
   }
 </style>
 
