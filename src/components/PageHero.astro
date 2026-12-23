@@ -24,7 +24,7 @@ const { title, subtitle, banner, crumbs = [] } = Astro.props;
       </picture>
       {/* 手机上文字压在主体上，整体蒙白；宽屏只在左侧渐变 */}
       <div class="absolute inset-0 bg-white/70 sm:bg-transparent sm:bg-gradient-to-r sm:from-white/85 sm:via-white/50 sm:to-white/0" />
-      <div class="container-x relative py-16 sm:py-24">
+      <div class="container-x relative py-12 sm:py-16">
         <h1 class="display-title text-slate-900">{title}</h1>
         {subtitle && <p class="mt-3 max-w-2xl leading-relaxed text-slate-700">{subtitle}</p>}
       </div>
