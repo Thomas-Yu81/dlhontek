@@ -32,8 +32,8 @@ const manualGroups = categories
   .filter((g) => g.items.length > 0);
 const tabs = [
   { key: undefined, href: localePath(lang, '/support/'), label: t('nav.support') },
-  { key: 'guides', href: localePath(lang, '/support/guides/'), label: t('support.guides'), n: guides.length },
-  { key: 'downloads', href: localePath(lang, '/support/downloads/'), label: t('support.manuals'), n: manuals.length },
+  { key: 'guides', href: localePath(lang, '/support/guides/'), label: t('support.guides') },
+  { key: 'downloads', href: localePath(lang, '/support/downloads/'), label: t('support.manuals') },
 ] as const;
 const title = section === 'guides' ? t('support.guides') : section === 'downloads' ? t('support.manuals') : t('nav.support');
 const subtitle =
@@ -49,7 +49,6 @@ const subtitle =
         tabs.map((tab) => (
           <a href={tab.href} class="tab" aria-current={section === tab.key ? 'page' : undefined}>
             {tab.label}
-            {'n' in tab && <span class="tab-n">{tab.n}</span>}
           </a>
         ))
       }
@@ -191,7 +190,6 @@ const subtitle =
               <div>
                 <h3 class="border-b-2 border-slate-900 pb-2 font-medium text-slate-900">
                   <a href={localePath(lang, `/products/${g.cat.id}/`)} class="hover:text-brand-600">{g.cat.name[lang]}</a>
-                  <span class="ml-2 text-xs font-normal tabular-nums text-slate-500">{g.items.length}</span>
                 </h3>
                 <ul class="divide-y divide-slate-200 border-b border-slate-200 bg-white">
                   {g.items.map((m) => (
@@ -249,9 +247,6 @@ const subtitle =
   }
   .tab[aria-current='page'] {
     @apply border-brand-600 font-medium text-slate-900;
-  }
-  .tab-n {
-    @apply text-xs tabular-nums text-slate-400;
   }
   .doc-icon {
     @apply flex h-10 w-9 shrink-0 items-center justify-center border border-brand-600 text-[10px] font-bold tracking-wide text-brand-600;

@@ -1,7 +1,7 @@
 ---
 import { getEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import { activeCategories, getProducts, productsIn } from '../data/products';
+import { activeCategories, getProducts } from '../data/products';
 import { site } from '../data/site';
 import { localePath, useT, type Lang } from '../i18n';
 
@@ -79,15 +79,8 @@ const stats = (aboutCopy?.data.stats ?? []).map((s) => [s.value[lang], s.label[l
         <p class="mt-5 text-base leading-relaxed text-slate-700">
           {categoryNames.join(' · ')}
         </p>
-        <div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+        <div class="mt-8">
           <a href={localePath(lang, '/products/')} class="btn btn-primary">{t('btn.all')}</a>
-          <a
-            href={localePath(lang, '/contact/')}
-            class="inline-flex items-center gap-1.5 text-sm font-medium text-brand-600 transition hover:text-brand-700"
-          >
-            {t('btn.inquiry')}
-            <span aria-hidden="true">→</span>
-          </a>
         </div>
       </div>
     </div>
@@ -129,7 +122,7 @@ const stats = (aboutCopy?.data.stats ?? []).map((s) => [s.value[lang], s.label[l
                 <h3 class="text-sm font-medium text-slate-900 group-hover:text-brand-600">{c.name[lang]}</h3>
                 <p class="mt-1.5 text-sm leading-relaxed text-slate-500 line-clamp-2">{c.desc[lang]}</p>
                 <p class="mt-3 text-sm font-medium text-brand-600">
-                  {t('products.count', { n: productsIn(all, c.id).length })}
+                  {t('btn.viewProducts')}
                   <span aria-hidden="true" class="ml-1 inline-block transition group-hover:translate-x-0.5">→</span>
                 </p>
               </div>
@@ -147,13 +140,6 @@ const stats = (aboutCopy?.data.stats ?? []).map((s) => [s.value[lang], s.label[l
         <div>
           <h2 class="section-title">{t('home.why')}</h2>
           <p class="mt-4 text-sm leading-relaxed text-slate-600">{t('home.whyDesc')}</p>
-          <a
-            href={localePath(lang, '/contact/')}
-            class="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-brand-600 hover:text-brand-700"
-          >
-            {t('btn.inquiry')}
-            <span aria-hidden="true">→</span>
-          </a>
         </div>
         <ul class="grid gap-5 sm:grid-cols-2">
           {
