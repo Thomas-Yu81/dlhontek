@@ -15,7 +15,7 @@ const t = useT(lang);
   <section class="container-x py-band">
     <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
     <div id="search"></div>
-    {import.meta.env.DEV && <p class="mt-4 text-sm text-stone-500">{t('search.devNote')}</p>}
+    {import.meta.env.DEV && <p class="mt-4 text-sm text-slate-500">{t('search.devNote')}</p>}
     <script is:inline src="/pagefind/pagefind-ui.js"></script>
     <script is:inline>
       window.addEventListener('DOMContentLoaded', () => {

@@ -9,7 +9,7 @@ interface Props {
 const { lang, product = '' } = Astro.props;
 const t = useT(lang);
 const input =
-  'w-full rounded-control border border-stone-300 px-3 py-2 text-sm focus:border-stone-900 focus-visible:border-stone-900';
+  'w-full rounded-control border border-slate-300 px-3 py-2 text-sm focus:border-slate-900 focus-visible:border-slate-900';
 ---
 
 <form
@@ -76,7 +76,7 @@ const input =
       const ts = Number(data.get('_ts') ?? 0);
       if (!ts || Date.now() - ts < 3000) {
         status.textContent = tooFast ?? '';
-        status.className = 'text-sm text-stone-500';
+        status.className = 'text-sm text-slate-500';
         return;
       }
       status.textContent = '';
@@ -91,7 +91,7 @@ const input =
         return;
       }
       status.textContent = sending ?? '';
-      status.className = 'text-sm text-stone-500';
+      status.className = 'text-sm text-slate-500';
       try {
         const res = await fetch(endpoint, {
           method: 'POST',

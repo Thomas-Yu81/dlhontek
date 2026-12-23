@@ -25,7 +25,7 @@ const stats = (aboutCopy?.data.stats ?? []).map((s) => [s.value[lang], s.label[l
 
 <Base lang={lang} title={site.slogan[lang]} preloadImage="/images/hero-1.webp">
   {/* 首屏：两张背景图慢速淡入淡出轮播 + 文字覆盖 */}
-  <section class="relative isolate overflow-hidden bg-stone-100">
+  <section class="relative isolate overflow-hidden bg-slate-100">
     {/* 图1：水处理工厂航拍 */}
     <picture class="hero-slide hero-slide-1 absolute inset-0">
       <source srcset="/images/hero-1.webp" type="image/webp" />
@@ -68,15 +68,15 @@ const stats = (aboutCopy?.data.stats ?? []).map((s) => [s.value[lang], s.label[l
     <div
       class="container-x relative flex min-h-[320px] flex-col justify-center py-14 sm:min-h-[clamp(330px,31.5vw,420px)] sm:py-20">
       <div class="max-w-2xl">
-        <p class="eyebrow text-stone-700">{site.brand} · {site.company[lang]}</p>
-        <h1 class="mt-5 text-balance text-[2.125rem] font-medium leading-[1.2] tracking-tight text-stone-900 sm:text-[2.75rem]">
+        <p class="eyebrow text-slate-700">{site.brand} · {site.company[lang]}</p>
+        <h1 class="mt-5 text-balance text-[2.125rem] font-semibold leading-[1.2] tracking-tight text-slate-900 sm:text-[2.75rem]">
           {lang === 'zh' ? (
             <>浓度计、流量计、液位计<br />与水质分析仪</>
           ) : (
             site.slogan[lang]
           )}
         </h1>
-        <p class="mt-5 text-base leading-relaxed text-stone-700">
+        <p class="mt-5 text-base leading-relaxed text-slate-700">
           {categoryNames.join(' · ')}
         </p>
         <div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
@@ -93,13 +93,13 @@ const stats = (aboutCopy?.data.stats ?? []).map((s) => [s.value[lang], s.label[l
     </div>
   </section>
 
-  <div class="border-b border-stone-200 bg-white">
+  <div class="border-b border-slate-200 bg-white">
     <dl class="container-x grid grid-cols-2 gap-x-8 gap-y-6 py-10 sm:grid-cols-4">
       {
         stats.map(([value, label]) => (
           <div>
-            <dt class="text-2xl font-bold tabular-nums text-stone-900">{value}</dt>
-            <dd class="mt-1.5 text-xs leading-snug text-stone-500">{label}</dd>
+            <dt class="text-2xl font-bold tabular-nums text-slate-900">{value}</dt>
+            <dd class="mt-1.5 text-sm leading-snug text-slate-500">{label}</dd>
           </div>
         ))
       }
@@ -107,12 +107,12 @@ const stats = (aboutCopy?.data.stats ?? []).map((s) => [s.value[lang], s.label[l
   </div>
 
   {/* 分区背景满幅贯通：底色挂在 section 上，容器只负责内边距 */}
-  <section class="bg-stone-100 py-section">
+  <section class="bg-slate-100 py-section">
     <div class="container-x">
       <div class="flex items-end justify-between gap-6">
         <div>
           <h2 class="section-title">{t('home.categories')}</h2>
-          <p class="mt-2 max-w-2xl text-sm leading-relaxed text-stone-600">{t('home.categoriesDesc', { n: categories.length, names: categoryNames.join(lang === 'zh' ? '、' : ', ') })}</p>
+          <p class="mt-2 max-w-2xl text-sm leading-relaxed text-slate-600">{t('home.categoriesDesc', { n: categories.length, names: categoryNames.join(lang === 'zh' ? '、' : ', ') })}</p>
         </div>
         <a href={localePath(lang, '/products/')} class="hidden shrink-0 text-sm font-medium text-brand-600 sm:block">
           {t('btn.all')} →
@@ -123,12 +123,12 @@ const stats = (aboutCopy?.data.stats ?? []).map((s) => [s.value[lang], s.label[l
           categories.map((c) => (
             <a
               href={localePath(lang, `/products/${c.id}/`)}
-              class="card group flex flex-col overflow-hidden bg-stone-50 shadow-none transition hover:shadow-card"
+              class="card group flex flex-col overflow-hidden bg-slate-50 shadow-none transition hover:shadow-card"
             >
               <div class="flex flex-1 flex-col p-5">
-                <h3 class="text-sm font-medium text-stone-900 group-hover:text-brand-600">{c.name[lang]}</h3>
-                <p class="mt-1.5 text-xs leading-relaxed text-stone-500 line-clamp-2">{c.desc[lang]}</p>
-                <p class="mt-3 text-xs font-medium text-brand-600">
+                <h3 class="text-sm font-medium text-slate-900 group-hover:text-brand-600">{c.name[lang]}</h3>
+                <p class="mt-1.5 text-sm leading-relaxed text-slate-500 line-clamp-2">{c.desc[lang]}</p>
+                <p class="mt-3 text-sm font-medium text-brand-600">
                   {t('products.count', { n: productsIn(all, c.id).length })}
                   <span aria-hidden="true" class="ml-1 inline-block transition group-hover:translate-x-0.5">→</span>
                 </p>
@@ -140,13 +140,13 @@ const stats = (aboutCopy?.data.stats ?? []).map((s) => [s.value[lang], s.label[l
     </div>
   </section>
 
-  {/* 常用产品与底部 CTA 已按需求去掉；why 改为白底，与上方 stone-100 分类带拉开层次 */}
+  {/* 常用产品与底部 CTA 已按需求去掉；why 改为白底，与上方 slate-100 分类带拉开层次 */}
   <section class="bg-white py-section">
     <div class="container-x">
       <div class="grid gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:items-start">
         <div>
           <h2 class="section-title">{t('home.why')}</h2>
-          <p class="mt-4 text-sm leading-relaxed text-stone-600">{t('home.whyDesc')}</p>
+          <p class="mt-4 text-sm leading-relaxed text-slate-600">{t('home.whyDesc')}</p>
           <a
             href={localePath(lang, '/contact/')}
             class="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-brand-600 hover:text-brand-700"
@@ -162,8 +162,8 @@ const stats = (aboutCopy?.data.stats ?? []).map((s) => [s.value[lang], s.label[l
                 <div class="flex h-9 w-9 items-center justify-center bg-brand-600 text-sm font-bold tabular-nums text-white">
                   {String(i + 1).padStart(2, '0')}
                 </div>
-                <h3 class="mt-4 font-medium text-stone-900">{title}</h3>
-                <p class="mt-2 text-sm leading-relaxed text-stone-600">{desc}</p>
+                <h3 class="mt-4 font-medium text-slate-900">{title}</h3>
+                <p class="mt-2 text-sm leading-relaxed text-slate-600">{desc}</p>
               </li>
             ))
           }

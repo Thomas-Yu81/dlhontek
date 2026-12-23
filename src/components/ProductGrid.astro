@@ -20,7 +20,7 @@ const total = groups.reduce((n, g) => n + g.items.length, 0);
 ---
 
 <div data-product-grid class="space-y-10">
-  <div class="flex flex-col gap-4 border-b border-stone-300 lg:flex-row lg:items-end lg:justify-between">
+  <div class="flex flex-col gap-4 border-b border-slate-300 lg:flex-row lg:items-end lg:justify-between">
     <nav class="-mb-px flex flex-wrap gap-x-6 gap-y-1" aria-label={t('nav.products')}>
       <a
         href={localePath(lang, '/products/')}
@@ -48,12 +48,12 @@ const total = groups.reduce((n, g) => n + g.items.length, 0);
         data-keyword
         aria-label={t('products.keyword')}
         placeholder={t('products.keyword')}
-        class="w-full rounded-control border border-stone-300 bg-white px-3 py-2 text-sm focus:border-stone-900 focus-visible:border-stone-900 lg:w-72"
+        class="w-full rounded-control border border-slate-300 bg-white px-3 py-2 text-sm focus:border-slate-900 focus-visible:border-slate-900 lg:w-72"
       />
     </div>
   </div>
 
-  <p class="-mt-4 text-sm text-stone-500" data-count data-template={t('products.count', { n: '{n}' })}>
+  <p class="-mt-4 text-sm text-slate-500" data-count data-template={t('products.count', { n: '{n}' })}>
     {t('products.count', { n: total })}
   </p>
 
@@ -62,10 +62,10 @@ const total = groups.reduce((n, g) => n + g.items.length, 0);
       <section data-group class="scroll-mt-24" id={c.id}>
         {!current && (
           <div class="mb-5 flex items-end justify-between gap-4 border-l-4 border-brand-600 pl-3">
-            <h2 class="text-lg font-medium text-stone-900 sm:text-xl">{c.name[lang]}</h2>
+            <h2 class="text-lg font-medium text-slate-900 sm:text-xl">{c.name[lang]}</h2>
             <a
               href={localePath(lang, `/products/${c.id}/`)}
-              class="shrink-0 text-sm text-stone-500 hover:text-brand-600"
+              class="shrink-0 text-sm text-slate-500 hover:text-brand-600"
             >
               {t('products.viewCategory')} →
             </a>
@@ -79,19 +79,19 @@ const total = groups.reduce((n, g) => n + g.items.length, 0);
       </section>
     ))
   }
-  <p class="hidden py-block text-center text-stone-500" data-empty>{t('products.empty')}</p>
+  <p class="hidden py-block text-center text-slate-500" data-empty>{t('products.empty')}</p>
 </div>
 
 <style>
   @reference '../styles/global.css';
   .tab {
-    @apply flex items-center gap-1.5 border-b-2 border-transparent py-3 text-sm text-stone-600 transition hover:text-stone-900 sm:text-base;
+    @apply flex items-center gap-1.5 border-b-2 border-transparent py-3 text-sm text-slate-600 transition hover:text-slate-900 sm:text-base;
   }
   .tab[aria-current='page'] {
-    @apply border-brand-600 font-medium text-stone-900;
+    @apply border-brand-600 font-medium text-slate-900;
   }
   .tab-n {
-    @apply text-xs tabular-nums text-stone-400;
+    @apply text-xs tabular-nums text-slate-400;
   }
 </style>
 

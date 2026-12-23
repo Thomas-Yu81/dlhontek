@@ -91,12 +91,12 @@ npm run import:docx -- ./en/DH-LDE.docx --category flow --lang en   # 英文版�
 | 规则 | 说明 |
 |---|---|
 | 直角 | `--radius-*` 全部为 `0px`，按钮、卡片、输入框、图片一律直角。需要圆形（如列表圆点）时直接用 `rounded-full`，不要改这些变量 |
-| 中性色 | 统一用 Tailwind 的 `stone` 暖灰，**不要用 `slate` 冷灰**，否则和暖色底混在一起会发脏 |
+| 中性色 | 统一用 Tailwind 的 `slate` 冷灰，和深蓝主色、横幅色调一致，**不要混用 `stone` 暖灰** |
 | 主色 | `brand-*` 为工业深蓝（`brand-600` = `#0057a8`），用于主按钮、链接、导航选中下划线、序号色块、焦点框。换主色只改 `@theme` 里的 `--color-brand-*` |
-| 字体 | 展示级标题（`.section-title`、`.display-title`）用衬线 `font-serif`、常规字重；正文和小标题用无衬线 |
+| 字体 | 全站统一黑体（苹方 / 微软雅黑），不用宋体。展示级标题（`.section-title`、`.display-title`）半粗 `font-semibold`；正文不小于 14px，12px 只用于面包屑、版权等辅助信息 |
 | 按钮 | `.btn` + `.btn-primary`（深蓝底白字）/ `.btn-outline`（灰描边）/ `.btn-invert`（深底反白），均为直角、最小 44px 高 |
-| 卡片 | `.card` = 1px `stone-300` 灰边 + 白底 + 柔和阴影 `shadow-card`；浮层（下拉菜单、悬浮客服）用 `shadow-pop` |
-| 分区 | 底色挂在 `<section>` 上（满幅贯通），`container-x` 只负责内边距。相邻区块用「白 → `stone-100`」交替，不靠描边分割 |
+| 卡片 | `.card` = 1px `slate-300` 灰边 + 白底 + 柔和阴影 `shadow-card`；浮层（下拉菜单、悬浮客服）用 `shadow-pop` |
+| 分区 | 底色挂在 `<section>` 上（满幅贯通），`container-x` 只负责内边距。相邻区块用「白 → `slate-100`」交替，不靠描边分割 |
 | 焦点 | 全局 `:focus-visible` 有 2px 主色（深蓝）描边，Tab 键可见；鼠标点击不显示 |
 
 ## 可选功能（环境变量，见 .env.example）

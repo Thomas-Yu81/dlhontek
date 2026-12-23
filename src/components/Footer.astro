@@ -12,8 +12,8 @@ const categories = activeCategories(await getProducts());
 const year = new Date().getFullYear();
 ---
 
-{/* 比 CTA 带（stone-900）再深一档，并加一条细线，避免两块深色连成一片 */}
-<footer class="border-t border-stone-800 bg-stone-950 text-stone-300">
+{/* 深藏青 brand-950，和 CTA 带（slate-900）区分开，加一条细线避免两块深色连成一片 */}
+<footer class="border-t border-white/10 bg-brand-950 text-slate-300">
   <div class="container-x grid gap-8 py-block md:grid-cols-4">
     <div class="md:col-span-2">
       <div class="text-lg font-bold text-white">{site.company[lang]}</div>

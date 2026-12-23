@@ -20,24 +20,24 @@ const t = useT(lang);
       <div class="mt-6"><InquiryForm lang={lang} /></div>
     </div>
     {/* 联系方式改成带分隔线的条目，电话不再挤成一行 */}
-    <div class="divide-y divide-stone-200 border-t border-stone-200 text-sm">
+    <div class="divide-y divide-slate-200 border-t border-slate-200 text-sm">
       <div class="py-4">
-        <div class="text-xs font-medium uppercase tracking-wider text-stone-500">{t('contact.phone')}</div>
+        <div class="text-xs font-medium uppercase tracking-wider text-slate-500">{t('contact.phone')}</div>
         <a href={`tel:${site.phone}`} class="mt-1.5 block font-medium text-brand-600 hover:text-brand-700">{site.phone}</a>
-        <div class="text-stone-600">{site.tel}</div>
-        <div class="mt-1 text-xs text-stone-500">{t('contact.fax')}: {site.fax}</div>
+        <div class="text-slate-600">{site.tel}</div>
+        <div class="mt-1 text-sm text-slate-500">{t('contact.fax')}: {site.fax}</div>
       </div>
       <div class="py-4">
-        <div class="text-xs font-medium uppercase tracking-wider text-stone-500">{t('contact.email')}</div>
+        <div class="text-xs font-medium uppercase tracking-wider text-slate-500">{t('contact.email')}</div>
         <a href={`mailto:${site.email}`} class="mt-1.5 block font-medium text-brand-600 hover:text-brand-700">{site.email}</a>
       </div>
       <div class="py-4">
-        <div class="text-xs font-medium uppercase tracking-wider text-stone-500">{t('contact.address')}</div>
-        <div class="mt-1.5 text-stone-700">{site.address[lang]}</div>
+        <div class="text-xs font-medium uppercase tracking-wider text-slate-500">{t('contact.address')}</div>
+        <div class="mt-1.5 text-slate-700">{site.address[lang]}</div>
       </div>
       <div class="py-4">
-        <div class="text-xs font-medium uppercase tracking-wider text-stone-500">{t('contact.wechat')}</div>
-        <img src={site.wechatQr} alt="WeChat QR" class="mt-2 h-32 w-32 border border-stone-300" />
+        <div class="text-xs font-medium uppercase tracking-wider text-slate-500">{t('contact.wechat')}</div>
+        <img src={site.wechatQr} alt="WeChat QR" class="mt-2 h-32 w-32 border border-slate-300" />
       </div>
     </div>
   </section>

@@ -64,8 +64,8 @@ const jsonLd = [
   image={images[0]}
   jsonLd={jsonLd}
 >
-  <div class="border-b border-stone-200 bg-stone-100">
-    <nav class="container-x py-3 text-xs text-stone-500">
+  <div class="border-b border-slate-200 bg-slate-100">
+    <nav class="container-x py-3 text-xs text-slate-500">
       {
         crumbs.map((c) => (
           <>
@@ -76,14 +76,14 @@ const jsonLd = [
           </>
         ))
       }
-      <span class="text-stone-700">{d.model}</span>
+      <span class="text-slate-700">{d.model}</span>
     </nav>
   </div>
 
   <article class="container-x py-band" data-pagefind-body>
     <div class="grid gap-10 lg:grid-cols-2">
       <div data-gallery>
-        <div class="relative aspect-[4/3] overflow-hidden border border-stone-300 bg-white">
+        <div class="relative aspect-[4/3] overflow-hidden border border-slate-300 bg-white">
           <ProductImage
             src={images[0]}
             alt={d.name[lang]}
@@ -101,7 +101,7 @@ const jsonLd = [
                   type="button"
                   data-thumb={src}
                   data-thumb-webp={webpFor(src) ?? ''}
-                  class="h-16 w-16 overflow-hidden border border-stone-300 hover:border-stone-900"
+                  class="h-16 w-16 overflow-hidden border border-slate-300 hover:border-slate-900"
                 >
                   <ProductImage src={src} alt="" class="h-full w-full object-contain" />
                 </button>
@@ -112,12 +112,12 @@ const jsonLd = [
       </div>
       <div>
         <div class="text-sm font-medium text-brand-600">{t('product.model')}: {d.model}</div>
-        <h1 class="mt-2 text-2xl font-normal text-stone-900 sm:text-3xl" data-pagefind-meta="title">{d.name[lang]}</h1>
-        <p class="mt-4 text-stone-600">{d.summary[lang]}</p>
+        <h1 class="mt-2 text-3xl font-semibold text-slate-900 sm:text-4xl" data-pagefind-meta="title">{d.name[lang]}</h1>
+        <p class="mt-4 text-slate-600">{d.summary[lang]}</p>
         {
           d.features[lang].length > 0 && (
             <>
-              <h2 class="mt-6 font-medium text-stone-900">{t('product.features')}</h2>
+              <h2 class="mt-6 font-medium text-slate-900">{t('product.features')}</h2>
               <ul class="mt-2 space-y-1.5 text-sm">
                 {d.features[lang].map((f) => (
                   <li class="flex gap-2">
@@ -134,7 +134,7 @@ const jsonLd = [
           {docs.map((doc) => (
             <a href={doc.href} class="btn btn-outline" target="_blank" rel="noopener">
               {doc.label}
-              <span class="ml-1.5 text-xs font-normal text-stone-500">PDF{doc.size && ` · ${doc.size}`}</span>
+              <span class="ml-1.5 text-xs font-normal text-slate-500">PDF{doc.size && ` · ${doc.size}`}</span>
             </a>
           ))}
         </div>
@@ -150,11 +150,11 @@ const jsonLd = [
               <tbody>
                 {
                   d.specs.map((s, i) => (
-                    <tr class={i % 2 ? 'bg-white' : 'bg-stone-100'}>
-                      <th class="w-1/3 border border-stone-300 px-4 py-2.5 text-left font-medium text-stone-700">
+                    <tr class={i % 2 ? 'bg-white' : 'bg-slate-100'}>
+                      <th class="w-1/3 border border-slate-300 px-4 py-2.5 text-left font-medium text-slate-700">
                         {s.label[lang]}
                       </th>
-                      <td class="border border-stone-300 px-4 py-2.5">
+                      <td class="border border-slate-300 px-4 py-2.5">
                         {typeof s.value === 'string' ? s.value : s.value[lang]}
                       </td>
                     </tr>
@@ -173,7 +173,7 @@ const jsonLd = [
       d.applications[lang].length > 0 && (
         <section class="mt-12">
           <h2 class="section-title text-xl">{t('product.applications')}</h2>
-          <ul class="mt-4 space-y-1.5 text-sm text-stone-700">
+          <ul class="mt-4 space-y-1.5 text-sm text-slate-700">
             {d.applications[lang].map((a) => (
               <li class="flex gap-2">
                 <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-500" />
@@ -186,7 +186,7 @@ const jsonLd = [
     }
   </article>
 
-  <section id="inquiry" class="bg-stone-100 py-block">
+  <section id="inquiry" class="bg-slate-100 py-block">
     <div class="container-x max-w-3xl">
       <h2 class="section-title text-xl">{t('form.title')}</h2>
       <div class="mt-6 card p-6">
