@@ -28,11 +28,11 @@ const items = solutionsCopy.data.items.map((it) => ({
     {
       items.map((s) => (
         <div class="card p-6">
-          <h2 class="text-lg font-medium text-stone-900">{s.title}</h2>
-          <p class="mt-2 text-sm text-stone-600">{s.desc}</p>
+          <h2 class="text-lg font-medium text-slate-900">{s.title}</h2>
+          <p class="mt-2 text-sm text-slate-600">{s.desc}</p>
           <div class="mt-4 flex flex-wrap gap-2">
             {s.cats.map((c) => (
-              <a href={localePath(lang, `/products/${c}/`)} class="border border-stone-300 px-3 py-1 text-sm text-stone-700 hover:border-stone-900 hover:text-stone-900">
+              <a href={localePath(lang, `/products/${c}/`)} class="border border-slate-300 px-3 py-1 text-sm text-slate-700 hover:border-slate-900 hover:text-slate-900">
                 {getCategory(c).name[lang]}
               </a>
             ))}
